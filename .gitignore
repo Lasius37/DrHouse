@@ -1,0 +1,27 @@
+# Documents internes de conception
+/GDD/
+
+# Environnements de développement
+/.idea/
+/.vscode/
+/.venv/
+
+# Fichiers générés par Jekyll
+/_site/
+/.sass-cache/
+/.jekyll-cache/
+/.jekyll-metadata
+
+# Dépendances JavaScript
+/node_modules/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Fichiers de sauvegarde du jeu
+*.drmaison
+
+# Fichiers système
+Thumbs.db
+.DS_Store
