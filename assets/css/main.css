@@ -1,0 +1,39 @@
+/* Réinitialisation générale */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Structure principale du jeu */
+
+#game {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#game-world,
+#game-ui {
+    position: absolute;
+    inset: 0;
+}
+
+#game-world {
+    z-index: 0;
+}
+
+#game-ui {
+    z-index: 1;
+    pointer-events: none;
+}
