@@ -1,0 +1,34 @@
+
+# Informations générales
+title: Dr Maison
+description: Serious game pédagogique de SVT
+lang: fr
+encoding: UTF-8
+
+# Adresse du site
+url: "https://lasius37.github.io"
+baseurl: "/DrHouse"
+
+# Serveur local
+host: 127.0.0.1
+port: 4000
+
+# Dossier de génération
+destination: _site
+
+# Fichiers et dossiers exclus de la génération
+exclude:
+  - GDD
+  - docs
+  - tools
+  - tests
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .idea
+  - .vscode
+  - .venv
+  - node_modules
+  - vendor
+  - "**/*.drmaison"
+  - "**/.gitkeep"
