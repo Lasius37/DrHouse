@@ -173,6 +173,7 @@ Décisions retenues :
 - Utilisation des points-virgules.
 - Utilisation privilégiée des exports nommés.
 - Création d'un fichier .editorconfig.
+- Création d'un fichier .gitattributes pour normaliser les fins de ligne au format LF, sauf exception.
 
 Actions réalisées :
 
@@ -417,8 +418,8 @@ chantiers :
 - [x] Tests locaux réalisés.
 - [x] Site public accessible.
 - [x] Tests du déploiement réalisés.
-- [ ] Documentation technique finalisée.
-- [ ] Documentation technique publiée.
+- [x] Documentation technique finalisée.
+- [x] Documentation technique publiée.
 
 ## 8. Chantier suivant
 
