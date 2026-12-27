@@ -1,11 +1,5 @@
-// Point d'entrée de Dr Maison
+import { APP_CONFIG } from "./config/appConfig.js";
 
-console.info("Dr Maison : initialisation de l'application.");
+// Point d'entrée de l'application
 
-const game = document.getElementById("game");
-const gameWorld = document.getElementById("game-world");
-const gameUI = document.getElementById("game-ui");
-
-console.log(game);
-console.log(gameWorld);
-console.log(gameUI);
+console.info(`${APP_CONFIG.name} — v${APP_CONFIG.version}`);
