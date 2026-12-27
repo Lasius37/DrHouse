@@ -7,6 +7,8 @@ export class BootScene extends Phaser.Scene {
     }
 
     create() {
+        console.info("BootScene : create");
+
         this.add.text(40, 40, "Dr Maison", {
             fontSize: "32px",
             color: "#ffffff"
@@ -14,3 +16,4 @@ export class BootScene extends Phaser.Scene {
     }
 
 }
+
