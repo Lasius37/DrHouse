@@ -6,7 +6,7 @@
 - Projet : Dr Maison
 - Référence : D01
 - Intitulé : Structure et initialisation du projet
-- Date de clôture prévue : 27 décembre 2026
+- Date de clôture : 27 décembre 2026
 - Version de l'application : 0.1.0
 
 ## 2. Objectifs
@@ -221,7 +221,7 @@ Configuration graphique initiale :
 - Centrage : Phaser.Scale.CENTER_BOTH.
 
 Le favicon utilise une icône issue de Bootstrap Icons.
-La notice de licence correspondante doit être conservée.
+La notice de licence correspondante est conservée.
 
 La configuration graphique reste provisoire.
 
@@ -277,7 +277,7 @@ Résultat : validé.
 
 ### D01.13 — Documentation
 
-Documents prévus :
+Documents réalisés :
 
 - README.md
 - docs/architecture/architecture.md
@@ -368,9 +368,8 @@ reste à vérifier.
 
 ### 5.4. Licences
 
-- Conserver la licence de Phaser.
-- Ajouter la notice de licence de Bootstrap Icons.
-- Vérifier les droits d'utilisation des futures ressources.
+- Licence de Phaser conservée.
+- Notice de licence de Bootstrap Icons ajoutée.
 - Définir ultérieurement la licence générale du projet.
 
 ### 5.5. Avertissements techniques
