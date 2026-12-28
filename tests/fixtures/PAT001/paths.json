@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "patientId": "PAT001",
+    "patientVersion": 6,
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Patient_001.xlsx",
+        "sha256": "D1E02DD5710D5AC08F9A8CBEA8222B22DA8EB8AA209529B6EF231CD893CE1B68"
+      }
+    ]
+  },
+  "tests": {
+    "P01": {
+      "actionText": "MAL01 + MAL07 + MAL05",
+      "chapterId": "C1",
+      "expectedText": "Accepté",
+      "rationale": "3 recevables distinctes, dont la vraie (R01)."
+    },
+    "P02": {
+      "actionText": "MAL07 + MAL05 + MAL08",
+      "chapterId": "C1",
+      "expectedText": "Refusé",
+      "rationale": "Vraie maladie absente ; légionellose également non recevable en C1."
+    },
+    "P03": {
+      "actionText": "MAL01 + MAL07 + MAL09",
+      "chapterId": "C1",
+      "expectedText": "Refusé",
+      "rationale": "Deux recevables ; la troisième doit aussi être plausible."
+    },
+    "P04": {
+      "actionText": "12 indices collectés, puis MAL01 parmi les 3 hypothèses",
+      "chapterId": "C3",
+      "expectedText": "Accepté",
+      "rationale": "Maladie correcte ; collecte intégrale, aucun marqueur imposé."
+    },
+    "P05": {
+      "actionText": "MAL01 + MAL07 + MAL08",
+      "chapterId": "C1",
+      "expectedText": "Refusé",
+      "rationale": "Légionellose non recevable comme hypothèse distincte (R12.04.01)."
+    },
+    "P06": {
+      "actionText": "ANA001 + PRL008 (selles)",
+      "chapterId": "C5",
+      "expectedText": "Résultat non interprétable ; 1 h",
+      "rationale": "Ne bloque pas."
+    },
+    "P07": {
+      "actionText": "ANA003 + PRL001 (sang)",
+      "chapterId": "C5",
+      "expectedText": "44 % ; 1 h",
+      "rationale": "Non contributif. Une consultation supplémentaire est gratuite."
+    },
+    "P08": {
+      "actionText": "ANA004 + PRL003 (urine)",
+      "chapterId": "C5",
+      "expectedText": "Antigène positif ; 2 h",
+      "rationale": "Contributif."
+    },
+    "P09": {
+      "actionText": "BAC01 déclaré",
+      "chapterId": "C6",
+      "expectedText": "Profil Spneu-S03",
+      "rationale": "Souche réelle."
+    },
+    "P10": {
+      "actionText": "BAC02 déclaré",
+      "chapterId": "C6",
+      "expectedText": "Profil Hinf-S01",
+      "rationale": "Souche de substitution."
+    },
+    "P11": {
+      "actionText": "Hinf-S01 déclarée, TRT006 testé",
+      "chapterId": "C7",
+      "expectedText": "Niveau ludique 2 observé",
+      "rationale": "Au verdict, le traitement a un niveau ludique 3 pour la variante effective ; diagnostic erroné."
+    },
+    "P12": {
+      "actionText": "TRT001, TRT002, TRT003, TRT004 testés",
+      "chapterId": "C7",
+      "expectedText": "24 h",
+      "rationale": "Une seule série, même prix pour 1 à 4."
+    },
+    "P13": {
+      "actionText": "Sélection de cinq traitements fictifs",
+      "chapterId": "C7",
+      "expectedText": "Refus de validation",
+      "rationale": "Maximum 4 distincts ; pas de coût avant validation."
+    },
+    "P14": {
+      "actionText": "ANA009 une deuxième fois",
+      "chapterId": "C7",
+      "expectedText": "Déjà réalisé",
+      "rationale": "Consultation gratuite ; aucune seconde série."
+    },
+    "P15": {
+      "actionText": "Espèce déclarée sans culture réalisée",
+      "chapterId": "C5",
+      "expectedText": "Validation C5 refusée",
+      "rationale": "Demander de réaliser la culture simulée ; ne pas révéler l’espèce correcte."
+    },
+    "P16": {
+      "actionText": "ANA006 + PRL008 (selles), puis BAC02 déclaré",
+      "chapterId": "C5",
+      "expectedText": "24 h ; validation C5 acceptée",
+      "rationale": "Culture non contributive. Le choix de prélèvement et l’exactitude de l’espèce ne bloquent pas."
+    },
+    "P17": {
+      "actionText": "ANA006 + PRL001 (sang), puis BAC01 déclaré",
+      "chapterId": "C5",
+      "expectedText": "24 h ; validation C5 acceptée",
+      "rationale": "Culture non interprétable ; l’activité a néanmoins été effectuée."
+    },
+    "P18": {
+      "actionText": "MAL01 + MAL07 + MAL07",
+      "chapterId": "C1",
+      "expectedText": "Refusé",
+      "rationale": "Trois maladies distinctes obligatoires."
+    },
+    "P19": {
+      "actionText": "MAL01 choisie après collecte de 11 indices sur 12",
+      "chapterId": "C3",
+      "expectedText": "Objectif non accompli",
+      "rationale": "Tous les indices doivent être découverts."
+    },
+    "P20": {
+      "actionText": "Culture réalisée, puis espèce hors des six associées à MAL01",
+      "chapterId": "C5",
+      "expectedText": "Accepté après S1",
+      "rationale": "Catalogue complet ; test bloqué tant que les profils S1 manquent."
+    }
+  }
+}

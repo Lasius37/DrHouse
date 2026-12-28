@@ -1,0 +1,1094 @@
+{
+  "analyses": {
+    "ANA001": {
+      "chapterId": "C5",
+      "costHours": 1,
+      "documentaryExamId": "EXA14",
+      "name": "Numération leucocytaire",
+      "objective": "Compter les leucocytes dans la simulation.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "number",
+      "resultSource": "patient",
+      "unit": "leucocytes/mm³"
+    },
+    "ANA002": {
+      "chapterId": "C5",
+      "costHours": 1,
+      "documentaryExamId": "EXA02",
+      "name": "Observation microscopique",
+      "objective": "Observer les éléments du prélèvement ; EXA02 est le repère documentaire respiratoire, pas un examen générique de tous les prélèvements.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "observation",
+      "resultSource": "patientAndActualSpecies"
+    },
+    "ANA003": {
+      "chapterId": "C5",
+      "costHours": 1,
+      "documentaryExamId": "EXA14",
+      "name": "Centrifugation : hématocrite",
+      "objective": "Séparer visuellement les fractions et lire le pourcentage d’hématies.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "number",
+      "resultSource": "patient",
+      "unit": "%"
+    },
+    "ANA004": {
+      "chapterId": "C5",
+      "costHours": 2,
+      "documentaryExamId": "EXA13",
+      "name": "Recherche d’antigène pneumococcique",
+      "objective": "Recherche ciblée du pneumocoque.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "qualitative",
+      "resultSource": "patient"
+    },
+    "ANA005": {
+      "chapterId": "C5",
+      "costHours": 2,
+      "documentaryExamId": "EXA13",
+      "name": "Recherche d’antigène de légionelle",
+      "objective": "Recherche ciblée ; un résultat négatif ne suffit pas à exclure la légionellose.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "qualitative",
+      "resultSource": "patient"
+    },
+    "ANA006": {
+      "chapterId": "C5",
+      "costHours": 24,
+      "documentaryExamId": "EXA02",
+      "name": "Culture bactérienne simulée",
+      "objective": "Culture simulée obligatoire avant validation C5, même si non contributive ou non interprétable ; ne vaut pas preuve diagnostique. EXA02 : exemple respiratoire uniquement.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "qualitative",
+      "resultSource": "patientAndActualSpecies"
+    },
+    "ANA007": {
+      "chapterId": "C5",
+      "costHours": 24,
+      "documentaryExamId": "EXA03",
+      "name": "Hémoculture simulée",
+      "objective": "Recherche d’un agent dans le sang.",
+      "repeatPolicy": "oncePerSampleType",
+      "resultKind": "qualitative",
+      "resultSource": "patient"
+    },
+    "ANA008": {
+      "chapterId": "C6",
+      "costHours": 2,
+      "name": "Comparaison de réactifs fictifs",
+      "objective": "Une seule étude pour les six réactifs génériques.",
+      "repeatPolicy": "oncePerGame",
+      "resultKind": "binaryProfile",
+      "resultSource": "effectiveVariant"
+    },
+    "ANA009": {
+      "chapterId": "C7",
+      "costHours": 24,
+      "documentaryExamId": "EXA08",
+      "name": "Test d’efficacité simulé",
+      "objective": "Forfait unique quel que soit le nombre choisi (1 à 4).",
+      "repeatPolicy": "oncePerGame",
+      "resultKind": "treatmentLevels",
+      "resultSource": "declaredVariant"
+    }
+  },
+  "analysisSampleTypes": [
+    {
+      "analysisId": "ANA001",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL002"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL004"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL005"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL006"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL007"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL009"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL010"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL011"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL012"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL013"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL014"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL015"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL016"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL017"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL018"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL019"
+    },
+    {
+      "analysisId": "ANA002",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL020"
+    },
+    {
+      "analysisId": "ANA003",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "analysisId": "ANA004",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "analysisId": "ANA005",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL002"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL004"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL005"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL006"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL007"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL009"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL010"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL011"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL012"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL013"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL014"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL015"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL016"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL017"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL018"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL019"
+    },
+    {
+      "analysisId": "ANA006",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL020"
+    },
+    {
+      "analysisId": "ANA007",
+      "interpretability": "contextDependent",
+      "sampleTypeId": "PRL001"
+    }
+  ],
+  "diseaseCoverage": {
+    "MAL01": {
+      "status": "validatedForPAT001"
+    },
+    "MAL02": {
+      "status": "documentary"
+    },
+    "MAL03": {
+      "status": "documentary"
+    },
+    "MAL04": {
+      "status": "pendingValidation"
+    },
+    "MAL05": {
+      "status": "pendingValidation"
+    },
+    "MAL06": {
+      "status": "pendingValidation"
+    },
+    "MAL07": {
+      "status": "pendingValidation"
+    },
+    "MAL08": {
+      "status": "pendingValidation"
+    },
+    "MAL09": {
+      "status": "pendingValidation"
+    },
+    "MAL10": {
+      "status": "pendingValidation"
+    },
+    "MAL11": {
+      "status": "pendingValidation"
+    },
+    "MAL12": {
+      "status": "documentary"
+    },
+    "MAL13": {
+      "status": "pendingValidation"
+    },
+    "MAL14": {
+      "status": "pendingValidation"
+    },
+    "MAL15": {
+      "status": "pendingValidation"
+    },
+    "MAL16": {
+      "status": "pendingValidation"
+    },
+    "MAL17": {
+      "status": "pendingValidation"
+    },
+    "MAL18": {
+      "status": "pendingValidation"
+    },
+    "MAL19": {
+      "status": "pendingValidation"
+    },
+    "MAL20": {
+      "status": "pendingValidation"
+    },
+    "MAL21": {
+      "status": "pendingValidation"
+    },
+    "MAL22": {
+      "status": "pendingValidation"
+    },
+    "MAL23": {
+      "status": "pendingValidation"
+    },
+    "MAL24": {
+      "status": "pendingValidation"
+    },
+    "MAL25": {
+      "status": "pendingValidation"
+    },
+    "MAL26": {
+      "status": "pendingValidation"
+    },
+    "MAL27": {
+      "status": "pendingValidation"
+    },
+    "MAL28": {
+      "status": "documentary"
+    },
+    "MAL29": {
+      "status": "documentary"
+    },
+    "MAL30": {
+      "status": "documentary"
+    },
+    "MAL31": {
+      "status": "pendingValidation"
+    },
+    "MAL32": {
+      "status": "pendingValidation"
+    },
+    "MAL33": {
+      "status": "pendingValidation"
+    },
+    "MAL34": {
+      "status": "pendingValidation"
+    },
+    "MAL35": {
+      "status": "pendingValidation"
+    },
+    "MAL36": {
+      "status": "pendingValidation"
+    },
+    "MAL37": {
+      "status": "pendingValidation"
+    },
+    "MAL38": {
+      "status": "documentary"
+    },
+    "MAL39": {
+      "status": "pendingValidation"
+    },
+    "MAL40": {
+      "status": "documentary"
+    }
+  },
+  "diseaseSampleTypes": [
+    {
+      "diseaseId": "MAL01",
+      "relevance": "primary",
+      "sampleTypeId": "PRL002"
+    },
+    {
+      "diseaseId": "MAL01",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL01",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL04",
+      "relevance": "primary",
+      "sampleTypeId": "PRL006"
+    },
+    {
+      "diseaseId": "MAL05",
+      "relevance": "primary",
+      "sampleTypeId": "PRL005"
+    },
+    {
+      "diseaseId": "MAL06",
+      "relevance": "primary",
+      "sampleTypeId": "PRL006"
+    },
+    {
+      "diseaseId": "MAL07",
+      "relevance": "primary",
+      "sampleTypeId": "PRL002"
+    },
+    {
+      "diseaseId": "MAL08",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL08",
+      "relevance": "primary",
+      "sampleTypeId": "PRL002"
+    },
+    {
+      "diseaseId": "MAL09",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL09",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL013"
+    },
+    {
+      "diseaseId": "MAL10",
+      "relevance": "primary",
+      "sampleTypeId": "PRL012"
+    },
+    {
+      "diseaseId": "MAL10",
+      "relevance": "primary",
+      "sampleTypeId": "PRL013"
+    },
+    {
+      "diseaseId": "MAL11",
+      "relevance": "primary",
+      "sampleTypeId": "PRL014"
+    },
+    {
+      "diseaseId": "MAL13",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL14",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL14",
+      "relevance": "primary",
+      "sampleTypeId": "PRL017"
+    },
+    {
+      "diseaseId": "MAL14",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL15",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL16",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL17",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL17",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL18",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL19",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL20",
+      "relevance": "primary",
+      "sampleTypeId": "PRL008"
+    },
+    {
+      "diseaseId": "MAL20",
+      "relevance": "primary",
+      "sampleTypeId": "PRL009"
+    },
+    {
+      "diseaseId": "MAL21",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL22",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL22",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL23",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL24",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL24",
+      "relevance": "primary",
+      "sampleTypeId": "PRL010"
+    },
+    {
+      "diseaseId": "MAL24",
+      "relevance": "primary",
+      "sampleTypeId": "PRL011"
+    },
+    {
+      "diseaseId": "MAL25",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL25",
+      "relevance": "primary",
+      "sampleTypeId": "PRL010"
+    },
+    {
+      "diseaseId": "MAL25",
+      "relevance": "primary",
+      "sampleTypeId": "PRL011"
+    },
+    {
+      "diseaseId": "MAL26",
+      "relevance": "primary",
+      "sampleTypeId": "PRL017"
+    },
+    {
+      "diseaseId": "MAL26",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL27",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL31",
+      "relevance": "primary",
+      "sampleTypeId": "PRL018"
+    },
+    {
+      "diseaseId": "MAL31",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL32",
+      "relevance": "primary",
+      "sampleTypeId": "PRL020"
+    },
+    {
+      "diseaseId": "MAL32",
+      "relevance": "complementary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL33",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL34",
+      "relevance": "primary",
+      "sampleTypeId": "PRL015"
+    },
+    {
+      "diseaseId": "MAL35",
+      "relevance": "primary",
+      "sampleTypeId": "PRL016"
+    },
+    {
+      "diseaseId": "MAL36",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    },
+    {
+      "diseaseId": "MAL37",
+      "relevance": "primary",
+      "sampleTypeId": "PRL006"
+    },
+    {
+      "diseaseId": "MAL39",
+      "relevance": "primary",
+      "sampleTypeId": "PRL001"
+    },
+    {
+      "diseaseId": "MAL39",
+      "relevance": "primary",
+      "sampleTypeId": "PRL003"
+    }
+  ],
+  "labels": {
+    "reagentResults": {
+      "0": "Négatif",
+      "1": "Positif"
+    },
+    "resultStatuses": {
+      "contributory": "Contributif",
+      "nonContributory": "Non contributif",
+      "uninterpretable": "Non interprétable"
+    },
+    "specialOutcomes": {
+      "complications": "Complications",
+      "fictionalDeath": "Décès fictif"
+    },
+    "treatmentLevels": {
+      "0": "Inefficace",
+      "1": "Peu efficace",
+      "2": "Assez efficace",
+      "3": "Efficace"
+    },
+    "verdicts": {
+      "failure": "Échec",
+      "success": "Réussite"
+    }
+  },
+  "manifestations": {
+    "SYM89": {
+      "category": "measurement",
+      "name": "Fréquence cardiaque",
+      "unit": "battements/min",
+      "valueType": "number"
+    },
+    "SYM90": {
+      "category": "measurement",
+      "name": "Fréquence respiratoire",
+      "unit": "cycles/min",
+      "valueType": "number"
+    },
+    "SYM91": {
+      "category": "measurement",
+      "name": "Saturation en oxygène",
+      "unit": "%",
+      "valueType": "number"
+    },
+    "SYM92": {
+      "category": "measurement",
+      "name": "Pression artérielle systolique",
+      "unit": "mmHg",
+      "valueType": "number"
+    },
+    "SYM93": {
+      "category": "measurement",
+      "name": "Pression artérielle diastolique",
+      "unit": "mmHg",
+      "valueType": "number"
+    },
+    "SYM94": {
+      "category": "observableSign",
+      "name": "Expectorations",
+      "valueType": "boolean"
+    },
+    "SYM95": {
+      "category": "observableSign",
+      "name": "Transpiration",
+      "valueType": "boolean"
+    },
+    "SYM96": {
+      "category": "observableSign",
+      "name": "Respiration accélérée",
+      "valueType": "boolean"
+    },
+    "SYM97": {
+      "category": "observableSign",
+      "name": "Fatigue apparente",
+      "valueType": "boolean"
+    },
+    "SYM98": {
+      "category": "observableSign",
+      "name": "Bruits respiratoires anormaux",
+      "valueType": "text"
+    }
+  },
+  "metadata": {
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Referentiels_medicaux.xlsx",
+        "sha256": "423474A06F343CCBB7BE4E3E330D054256A66F79B8CF719C03409EC38F25FCD9"
+      }
+    ]
+  },
+  "reagents": {
+    "EXP001": {
+      "fictional": true,
+      "name": "Réactif A"
+    },
+    "EXP002": {
+      "fictional": true,
+      "name": "Réactif B"
+    },
+    "EXP003": {
+      "fictional": true,
+      "name": "Réactif C"
+    },
+    "EXP004": {
+      "fictional": true,
+      "name": "Réactif D"
+    },
+    "EXP005": {
+      "fictional": true,
+      "name": "Réactif E"
+    },
+    "EXP006": {
+      "fictional": true,
+      "name": "Réactif F"
+    }
+  },
+  "sampleTypes": {
+    "PRL001": {
+      "category": "blood",
+      "name": "Sang"
+    },
+    "PRL002": {
+      "category": "respiratory",
+      "name": "Expectorations"
+    },
+    "PRL003": {
+      "category": "urinary",
+      "name": "Urine"
+    },
+    "PRL004": {
+      "category": "respiratory",
+      "name": "Prélèvement nasal"
+    },
+    "PRL005": {
+      "category": "respiratory",
+      "name": "Prélèvement nasopharyngé"
+    },
+    "PRL006": {
+      "category": "respiratory",
+      "name": "Prélèvement de gorge"
+    },
+    "PRL007": {
+      "category": "respiratory",
+      "name": "Salive"
+    },
+    "PRL008": {
+      "category": "digestive",
+      "name": "Selles"
+    },
+    "PRL009": {
+      "category": "digestive",
+      "name": "Liquide gastrique"
+    },
+    "PRL010": {
+      "category": "genital",
+      "name": "Prélèvement vaginal"
+    },
+    "PRL011": {
+      "category": "genital",
+      "name": "Prélèvement urétral"
+    },
+    "PRL012": {
+      "category": "cutaneous",
+      "name": "Prélèvement cutané"
+    },
+    "PRL013": {
+      "category": "cutaneous",
+      "name": "Prélèvement de plaie"
+    },
+    "PRL014": {
+      "category": "cutaneous",
+      "name": "Pus"
+    },
+    "PRL015": {
+      "category": "sensory",
+      "name": "Prélèvement oculaire"
+    },
+    "PRL016": {
+      "category": "sensory",
+      "name": "Sécrétions auriculaires"
+    },
+    "PRL017": {
+      "category": "deep",
+      "name": "Liquide céphalorachidien"
+    },
+    "PRL018": {
+      "category": "deep",
+      "name": "Liquide articulaire"
+    },
+    "PRL019": {
+      "category": "deep",
+      "name": "Liquide pleural"
+    },
+    "PRL020": {
+      "category": "deep",
+      "name": "Prélèvement osseux"
+    }
+  },
+  "speciesDescriptions": {
+    "BAC01": {
+      "description": "Coques souvent associées par deux, parfois en courtes chaînes."
+    },
+    "BAC02": {
+      "description": "Petits bacilles courts (coccobacilles)."
+    },
+    "BAC03": {
+      "description": "Coques souvent regroupées en amas."
+    },
+    "BAC04": {
+      "description": "Très petite bactérie dépourvue de paroi."
+    },
+    "BAC05": {
+      "description": "Bactérie associée aux cellules hôtes."
+    },
+    "BAC06": {
+      "description": "Bactérie de forme allongée ; observation spécialisée."
+    },
+    "BAC07": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC08": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC09": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC10": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC11": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC12": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC13": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC14": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC15": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC16": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC17": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC18": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC19": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC20": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC21": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC22": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC23": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC24": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC25": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC26": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC27": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC28": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC29": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC30": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC31": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC32": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC33": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC34": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC35": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC36": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC37": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC38": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC39": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC40": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC41": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC42": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC43": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC44": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC45": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC46": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC47": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    },
+    "BAC48": {
+      "description": "Voir fiche documentaire de l’espèce dans l’encyclopédie."
+    }
+  },
+  "treatmentGroups": {
+    "GRP001": {
+      "fictional": true,
+      "name": "Groupe A"
+    },
+    "GRP002": {
+      "fictional": true,
+      "name": "Groupe B"
+    },
+    "GRP003": {
+      "fictional": true,
+      "name": "Groupe C"
+    },
+    "GRP004": {
+      "fictional": true,
+      "name": "Groupe D"
+    },
+    "GRP005": {
+      "fictional": true,
+      "name": "Groupe E"
+    },
+    "GRP006": {
+      "fictional": true,
+      "name": "Groupe F"
+    }
+  },
+  "treatments": {
+    "TRT001": {
+      "fictional": true,
+      "groupId": "GRP001",
+      "name": "Traitement A"
+    },
+    "TRT002": {
+      "fictional": true,
+      "groupId": "GRP002",
+      "name": "Traitement B"
+    },
+    "TRT003": {
+      "fictional": true,
+      "groupId": "GRP003",
+      "name": "Traitement C"
+    },
+    "TRT004": {
+      "fictional": true,
+      "groupId": "GRP004",
+      "name": "Traitement D"
+    },
+    "TRT005": {
+      "fictional": true,
+      "groupId": "GRP005",
+      "name": "Traitement E"
+    },
+    "TRT006": {
+      "fictional": true,
+      "groupId": "GRP006",
+      "name": "Traitement F"
+    }
+  }
+}

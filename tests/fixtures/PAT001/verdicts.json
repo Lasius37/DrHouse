@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "patientId": "PAT001",
+    "patientVersion": 6,
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Patient_001.xlsx",
+        "sha256": "D1E02DD5710D5AC08F9A8CBEA8222B22DA8EB8AA209529B6EF231CD893CE1B68"
+      }
+    ]
+  },
+  "tests": {
+    "T01": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "recovery",
+        "verdict": "success",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T02": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "recovery",
+        "verdict": "success",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 71,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T03": {
+      "expected": {
+        "nuanced": true,
+        "outcome": "improvement",
+        "verdict": "success",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 72,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T04": {
+      "expected": {
+        "nuanced": true,
+        "outcome": "improvement",
+        "verdict": "success",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 83,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T05": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "fictionalDeath",
+        "verdict": "failure",
+        "zone": "fatal"
+      },
+      "input": {
+        "consumedHours": 84,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T06": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "complications",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT001"
+      }
+    },
+    "T07": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "fictionalDeath",
+        "verdict": "failure",
+        "zone": "fatal"
+      },
+      "input": {
+        "consumedHours": 84,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT001"
+      }
+    },
+    "T08": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "recovery",
+        "verdict": "success",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT004"
+      }
+    },
+    "T09": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "limitedImprovement",
+        "verdict": "failure",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 72,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT002"
+      }
+    },
+    "T10": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "stable",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT005"
+      }
+    },
+    "T11": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "deterioration",
+        "verdict": "failure",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 72,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT005"
+      }
+    },
+    "T12": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "deterioration",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT003"
+      }
+    },
+    "T13": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "recovery",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC02",
+        "declaredVariantId": "Hinf-S01",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T14": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "recovery",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S01",
+        "treatmentId": "TRT006"
+      }
+    },
+    "T15": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "complications",
+        "verdict": "failure",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 72,
+        "declaredSpeciesId": "BAC04",
+        "declaredVariantId": "Mpneu-S01",
+        "treatmentId": "TRT001"
+      }
+    },
+    "T16": {
+      "expected": {
+        "nuanced": false,
+        "outcome": "improvement",
+        "verdict": "failure",
+        "zone": "normal"
+      },
+      "input": {
+        "consumedHours": 54,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT002"
+      }
+    },
+    "T17": {
+      "expected": {
+        "nuanced": true,
+        "outcome": "improvement",
+        "verdict": "success",
+        "zone": "critical"
+      },
+      "input": {
+        "consumedHours": 72,
+        "declaredSpeciesId": "BAC01",
+        "declaredVariantId": "Spneu-S03",
+        "treatmentId": "TRT004"
+      }
+    }
+  }
+}

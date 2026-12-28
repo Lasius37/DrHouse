@@ -1,0 +1,1195 @@
+{
+  "c5Results": [
+    {
+      "analysisId": "ANA001",
+      "content": "Numération leucocytaire élevée.",
+      "resultKind": "number",
+      "sampleTypeId": "PRL001",
+      "status": "contributory",
+      "unit": "leucocytes/mm³",
+      "value": 14800
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL003",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA001",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Cellules sanguines observables ; aucun argument d’identification de l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL001",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Bactéries sphériques principalement associées par deux.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "contributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL003",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA002",
+      "content": "Observation sans caractère permettant d’identifier l’agent pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Hématocrite : proportions visualisables après centrifugation.",
+      "resultKind": "number",
+      "sampleTypeId": "PRL001",
+      "status": "nonContributory",
+      "unit": "%",
+      "value": 44
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL003",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA003",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL001",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Positif pour l’antigène pneumococcique recherché.",
+      "resultKind": "qualitative",
+      "sampleTypeId": "PRL003",
+      "status": "contributory"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA004",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL001",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Négatif pour l’antigène de légionelle recherché.",
+      "resultKind": "qualitative",
+      "sampleTypeId": "PRL003",
+      "status": "contributory"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA005",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL001",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Présence de colonies bactériennes (simulation).",
+      "resultKind": "qualitative",
+      "sampleTypeId": "PRL002",
+      "status": "contributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL003",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA006",
+      "content": "Résultat de culture ne permettant pas de relier une bactérie à l’infection pulmonaire.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Hémoculture négative.",
+      "resultKind": "qualitative",
+      "sampleTypeId": "PRL001",
+      "status": "nonContributory"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL002",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL003",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL004",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL005",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL006",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL007",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL008",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL009",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL010",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL011",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL012",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL013",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL014",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL015",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL016",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL017",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL018",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL019",
+      "status": "uninterpretable"
+    },
+    {
+      "analysisId": "ANA007",
+      "content": "Analyse non interprétable avec ce type de prélèvement.",
+      "resultKind": "text",
+      "sampleTypeId": "PRL020",
+      "status": "uninterpretable"
+    }
+  ],
+  "clueAnnotations": {
+    "IND001": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "decisive"
+    },
+    "IND002": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "decisive"
+    },
+    "IND003": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "complementary"
+    },
+    "IND004": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "complementary"
+    },
+    "IND005": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "complementary"
+    },
+    "IND006": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "complementary"
+    },
+    "IND007": {
+      "associatedDiseaseId": "MAL01",
+      "relevance": "complementary"
+    },
+    "IND008": {
+      "associatedDiseaseId": "MAL08",
+      "relevance": "distractor"
+    },
+    "IND009": {
+      "relevance": "distractor"
+    },
+    "IND010": {
+      "relevance": "distractor"
+    },
+    "IND011": {
+      "associatedDiseaseId": "MAL08",
+      "relevance": "distractor"
+    },
+    "IND012": {
+      "relevance": "distractor"
+    }
+  },
+  "hypotheses": {
+    "MAL01": {
+      "acceptableInC1": true
+    },
+    "MAL05": {
+      "acceptableInC1": true
+    },
+    "MAL07": {
+      "acceptableInC1": true
+    },
+    "MAL08": {
+      "acceptableInC1": false
+    }
+  },
+  "metadata": {
+    "patientId": "PAT001",
+    "patientVersion": 6,
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Patient_001.xlsx",
+        "sha256": "D1E02DD5710D5AC08F9A8CBEA8222B22DA8EB8AA209529B6EF231CD893CE1B68"
+      }
+    ]
+  },
+  "parameters": {
+    "maxTreatmentsPerTest": 4,
+    "requiredHypothesisCount": 3,
+    "timeBudget": {
+      "criticalConsumedHours": 72,
+      "fatalConsumedHours": 84,
+      "initialHours": 84
+    },
+    "truth": {
+      "diseaseId": "MAL01",
+      "variantId": "Spneu-S03"
+    }
+  },
+  "sampleTypes": {
+    "PRL001": {
+      "relevance": "complementary",
+      "selectable": true
+    },
+    "PRL002": {
+      "relevance": "primary",
+      "selectable": true
+    },
+    "PRL003": {
+      "relevance": "primary",
+      "selectable": true
+    },
+    "PRL004": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL005": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL006": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL007": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL008": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL009": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL010": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL011": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL012": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL013": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL014": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL015": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL016": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL017": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL018": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL019": {
+      "relevance": "nonContributory",
+      "selectable": true
+    },
+    "PRL020": {
+      "relevance": "nonContributory",
+      "selectable": true
+    }
+  },
+  "speciesAssociations": {
+    "BAC01": {
+      "chapterId": "C5"
+    },
+    "BAC02": {
+      "chapterId": "C5"
+    },
+    "BAC03": {
+      "chapterId": "C5"
+    },
+    "BAC04": {
+      "chapterId": "C5"
+    },
+    "BAC05": {
+      "chapterId": "C5"
+    },
+    "BAC06": {
+      "chapterId": "C5"
+    }
+  },
+  "testableTreatments": {
+    "TRT001": {
+      "testableInC7": true
+    },
+    "TRT002": {
+      "testableInC7": true
+    },
+    "TRT003": {
+      "testableInC7": true
+    },
+    "TRT004": {
+      "testableInC7": true
+    },
+    "TRT005": {
+      "testableInC7": true
+    },
+    "TRT006": {
+      "testableInC7": true
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "clues": {
+    "IND001": {
+      "category": "document",
+      "content": "Zone anormale à la base du poumon droit. Radiographie faite avant l’hospitalisation ; compte rendu resté au domicile.",
+      "room": "Salon",
+      "title": "Compte rendu de radiographie"
+    },
+    "IND002": {
+      "category": "testimony",
+      "content": "La fièvre est apparue brutalement.",
+      "room": "Salon",
+      "title": "Témoignage de sa compagne"
+    },
+    "IND003": {
+      "category": "testimony",
+      "content": "Sa compagne indique qu’il avait été enrhumé récemment.",
+      "room": "Salon",
+      "title": "Rhume récent"
+    },
+    "IND004": {
+      "category": "object",
+      "content": "Plusieurs mouchoirs usagés se trouvent près du lit.",
+      "room": "Chambre",
+      "title": "Mouchoirs usagés"
+    },
+    "IND005": {
+      "category": "object",
+      "content": "Le thermomètre a mémorisé une température élevée.",
+      "room": "Chambre",
+      "title": "Thermomètre"
+    },
+    "IND006": {
+      "category": "document",
+      "content": "Une photographie montre une réunion familiale récente.",
+      "room": "Bureau",
+      "title": "Photographie familiale"
+    },
+    "IND007": {
+      "category": "document",
+      "content": "Un ancien carnet de vaccination est rangé dans le bureau.",
+      "room": "Bureau",
+      "title": "Carnet de vaccination"
+    },
+    "IND008": {
+      "category": "object",
+      "content": "Un humidificateur neuf est encore emballé.",
+      "room": "Salle de bains",
+      "title": "Humidificateur"
+    },
+    "IND009": {
+      "category": "object",
+      "content": "Une boîte de pansements est rangée dans le placard.",
+      "room": "Salle de bains",
+      "title": "Pansements"
+    },
+    "IND010": {
+      "category": "object",
+      "content": "Un plat de restes est conservé dans la cuisine.",
+      "room": "Cuisine",
+      "title": "Restes de repas"
+    },
+    "IND011": {
+      "category": "document",
+      "content": "Une brochure annonce un séjour thermal ; aucun séjour effectué n’est indiqué.",
+      "room": "Bureau",
+      "title": "Brochure thermale"
+    },
+    "IND012": {
+      "category": "object",
+      "content": "Des aliments périmés sont présents dans la cuisine.",
+      "room": "Cuisine",
+      "title": "Aliments périmés"
+    }
+  },
+  "hints": {
+    "AID001": {
+      "activity": "hypotheses",
+      "chapterId": "C1",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Consultez les informations du dossier médical et comparez les manifestations du patient avec les symptômes décrits dans l’encyclopédie.",
+      "trigger": "onRequest"
+    },
+    "AID002": {
+      "activity": "home",
+      "chapterId": "C3",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Intéressez-vous aux circonstances d’apparition des symptômes et aux voies de contamination possibles.",
+      "trigger": "onRequest"
+    },
+    "AID003": {
+      "activity": "sampling",
+      "chapterId": "C5",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Réalisez un prélèvement cohérent avec la pathologie.",
+      "trigger": "onRequest"
+    },
+    "AID004": {
+      "activity": "speciesIdentification",
+      "chapterId": "C5",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Croisez les résultats des analyses avec les caractéristiques des bactéries de l’encyclopédie.",
+      "trigger": "onRequest"
+    },
+    "AID005": {
+      "activity": "variantIdentification",
+      "chapterId": "C6",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Comparez les réponses aux différents réactifs fictifs. Un seul caractère ne suffit pas nécessairement.",
+      "trigger": "onRequest"
+    },
+    "AID006": {
+      "activity": "treatmentChoice",
+      "chapterId": "C7",
+      "costHours": 0,
+      "difficulty": "intermediate",
+      "text": "Proposez un traitement fictif dont l’efficacité est démontrée dans la simulation.",
+      "trigger": "onRequest"
+    }
+  },
+  "incompatibilities": {
+    "TRT001": {
+      "dossierText": "Allergie fictive connue au Traitement A.",
+      "known": true
+    }
+  },
+  "interview": {
+    "INT001": {
+      "answer": "Je suis épuisé et j’ai des frissons.",
+      "question": "Que ressentez-vous ?"
+    },
+    "INT002": {
+      "answer": "J’ai mal à la poitrine, surtout du côté droit, quand je tousse ou que je respire profondément.",
+      "question": "Avez-vous mal quelque part ?"
+    },
+    "INT003": {
+      "answer": "Oui, surtout quand je fais un effort.",
+      "question": "Avez-vous du mal à respirer ?"
+    },
+    "INT004": {
+      "answer": "Depuis quelques jours. La fièvre est apparue brutalement.",
+      "question": "Depuis combien de temps êtes-vous malade ?"
+    },
+    "INT005": {
+      "answer": "Non, rien de particulier.",
+      "question": "Avez-vous d’autres symptômes ?"
+    }
+  },
+  "manifestations": {
+    "SYM01": {
+      "detail": "Motif d’hospitalisation : fièvre.",
+      "obtainedBy": "read",
+      "value": true
+    },
+    "SYM02": {
+      "detail": "Toux avec expectorations.",
+      "obtainedBy": "observe",
+      "value": true
+    },
+    "SYM03": {
+      "detail": "Essoufflement, surtout à l’effort.",
+      "obtainedBy": "interview",
+      "value": true
+    },
+    "SYM04": {
+      "detail": "Frissons.",
+      "obtainedBy": "interview",
+      "value": true
+    },
+    "SYM05": {
+      "detail": "Douleur surtout à droite, accentuée par la toux ou les inspirations profondes.",
+      "obtainedBy": "interview",
+      "value": true
+    },
+    "SYM06": {
+      "detail": "Se sent très affaibli.",
+      "obtainedBy": "interview",
+      "value": true
+    },
+    "SYM18": {
+      "detail": "Température.",
+      "obtainedBy": "measure",
+      "value": 39.1
+    },
+    "SYM30": {
+      "detail": "Épuisement.",
+      "obtainedBy": "interview",
+      "value": true
+    },
+    "SYM89": {
+      "detail": "Fréquence cardiaque.",
+      "obtainedBy": "measure",
+      "value": 105
+    },
+    "SYM90": {
+      "detail": "Fréquence respiratoire.",
+      "obtainedBy": "measure",
+      "value": 24
+    },
+    "SYM91": {
+      "detail": "Saturation en oxygène.",
+      "obtainedBy": "measure",
+      "value": 93
+    },
+    "SYM92": {
+      "detail": "Pression artérielle : première valeur.",
+      "obtainedBy": "measure",
+      "value": 125
+    },
+    "SYM93": {
+      "detail": "Pression artérielle : seconde valeur.",
+      "obtainedBy": "measure",
+      "value": 80
+    },
+    "SYM94": {
+      "detail": "Expectorations associées à la toux.",
+      "obtainedBy": "observe",
+      "value": true
+    },
+    "SYM95": {
+      "detail": "Transpiration.",
+      "obtainedBy": "observe",
+      "value": true
+    },
+    "SYM96": {
+      "detail": "Respiration accélérée.",
+      "obtainedBy": "observe",
+      "value": true
+    },
+    "SYM97": {
+      "detail": "Fatigue apparente.",
+      "obtainedBy": "observe",
+      "value": true
+    },
+    "SYM98": {
+      "detail": "Compte rendu d’auscultation à l’admission.",
+      "obtainedBy": "read",
+      "value": "Bruits respiratoires anormaux à la base du poumon droit."
+    }
+  },
+  "metadata": {
+    "patientId": "PAT001",
+    "patientVersion": 6,
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Patient_001.xlsx",
+        "sha256": "D1E02DD5710D5AC08F9A8CBEA8222B22DA8EB8AA209529B6EF231CD893CE1B68"
+      }
+    ]
+  },
+  "profile": {
+    "admissionReason": "Fièvre et gêne respiratoire",
+    "ageYears": 64,
+    "consciousness": "Normale",
+    "difficulty": "intermediate",
+    "familySituation": "Vit avec sa compagne",
+    "firstName": "Jean",
+    "habits": "Ancien fumeur",
+    "housing": "Maison individuelle",
+    "knownChronicCondition": "Aucune",
+    "lastName": "Peuplu",
+    "medicalHistory": "Ancien fumeur",
+    "occupation": "Chauffeur de bus à la retraite",
+    "presentation": "Jean Peuplu, 64 ans, vient d’être hospitalisé à la suite d’une dégradation de son état de santé. Il est conscient et peut répondre aux questions des internes.",
+    "regularTreatment": "Aucun",
+    "sex": "Masculin"
+  }
+}

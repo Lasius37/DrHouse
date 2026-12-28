@@ -1,0 +1,5680 @@
+{
+  "diseaseExams": [
+    {
+      "diseaseId": "MAL01",
+      "examId": "EXA01",
+      "role": "Confirmation de la pneumonie",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "examId": "EXA02",
+      "role": "Identification éventuelle de l’agent",
+      "sourceIds": [
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "examId": "EXA03",
+      "role": "Dans certaines situations",
+      "sourceIds": [
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "examId": "EXA04",
+      "role": "Diagnostic clinique ; pas de test de laboratoire confirmatoire",
+      "sourceIds": [
+        "SRC11",
+        "SRC13"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "examId": "EXA05",
+      "role": "Recherche d’indices d’infection",
+      "sourceIds": [
+        "SRC07"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "examId": "EXA06",
+      "role": "Confirmation et identification",
+      "sourceIds": [
+        "SRC07"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "examId": "EXA07",
+      "role": "Bilan complémentaire selon contexte",
+      "sourceIds": [
+        "SRC07"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "examId": "EXA08",
+      "role": "Évaluation de la sensibilité",
+      "sourceIds": [
+        "SRC07"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "examId": "EXA09",
+      "role": "Imagerie selon le contexte",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "examId": "EXA10",
+      "role": "Examen du conduit auditif et du tympan",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "examId": "EXA11",
+      "role": "Recherche de streptocoque A",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "examId": "EXA01",
+      "role": "Examen d’imagerie",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "examId": "EXA01",
+      "role": "Examen d’imagerie",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "examId": "EXA13",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "examId": "EXA14",
+      "role": "Bilan selon le contexte",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "examId": "EXA15",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "examId": "EXA15",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "examId": "EXA16",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL15",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    {
+      "diseaseId": "MAL15",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "examId": "EXA16",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "examId": "EXA17",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "examId": "EXA18",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "examId": "EXA19",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "examId": "EXA20",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "examId": "EXA05",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "examId": "EXA06",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL23",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    {
+      "diseaseId": "MAL23",
+      "examId": "EXA21",
+      "role": "Appui diagnostique selon le contexte",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "examId": "EXA08",
+      "role": "Étude de la sensibilité aux antibiotiques",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL25",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC44"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "examId": "EXA22",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "examId": "EXA03",
+      "role": "Recherche de bactéries dans le sang",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "examId": "EXA21",
+      "role": "Appui diagnostique selon le contexte",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL29",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    {
+      "diseaseId": "MAL29",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    {
+      "diseaseId": "MAL30",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    {
+      "diseaseId": "MAL30",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "examId": "EXA23",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "examId": "EXA03",
+      "role": "Recherche de bactéries dans le sang",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "examId": "EXA14",
+      "role": "Bilan selon le contexte",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "examId": "EXA24",
+      "role": "Imagerie selon le contexte",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "examId": "EXA03",
+      "role": "Recherche de bactéries dans le sang",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "examId": "EXA25",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "examId": "EXA10",
+      "role": "Examen du conduit auditif et du tympan",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "examId": "EXA06",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "examId": "EXA11",
+      "role": "Recherche de streptocoque A",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "examId": "EXA21",
+      "role": "Appui diagnostique selon le contexte",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "examId": "EXA21",
+      "role": "Appui diagnostique selon le contexte",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "examId": "EXA12",
+      "role": "Confirmation biologique spécialisée selon le contexte",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "examId": "EXA04",
+      "role": "Observations et examen médical",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "examId": "EXA26",
+      "role": "Examen pertinent selon le contexte médical",
+      "sourceIds": [
+        "SRC66"
+      ]
+    }
+  ],
+  "diseaseManifestations": [
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM02",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM03",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM05",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "frequent",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC02",
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC05"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "unspecified",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC05"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC05"
+      ]
+    },
+    {
+      "diseaseId": "MAL01",
+      "frequency": "unspecified",
+      "manifestationId": "SYM17",
+      "sourceIds": [
+        "SRC03"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "frequent",
+      "manifestationId": "SYM13",
+      "sourceIds": [
+        "SRC12",
+        "SRC13"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "frequent",
+      "manifestationId": "SYM14",
+      "sourceIds": [
+        "SRC12",
+        "SRC13"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "frequent",
+      "manifestationId": "SYM15",
+      "sourceIds": [
+        "SRC12",
+        "SRC13"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "frequent",
+      "manifestationId": "SYM16",
+      "sourceIds": [
+        "SRC12",
+        "SRC13"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "diseaseId": "MAL12",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC11"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC07",
+        "SRC09"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "frequent",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC07",
+        "SRC09"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "frequent",
+      "manifestationId": "SYM10",
+      "sourceIds": [
+        "SRC07",
+        "SRC09"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "frequent",
+      "manifestationId": "SYM11",
+      "sourceIds": [
+        "SRC07",
+        "SRC09"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "frequent",
+      "manifestationId": "SYM12",
+      "sourceIds": [
+        "SRC07",
+        "SRC09"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "unspecified",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC07",
+        "SRC08"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "unspecified",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC07",
+        "SRC08"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC07",
+        "SRC08"
+      ]
+    },
+    {
+      "diseaseId": "MAL22",
+      "frequency": "unspecified",
+      "manifestationId": "SYM17",
+      "sourceIds": [
+        "SRC07"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "frequency": "frequent",
+      "manifestationId": "SYM19",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "frequency": "frequent",
+      "manifestationId": "SYM20",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "frequency": "frequent",
+      "manifestationId": "SYM21",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL02",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "frequency": "frequent",
+      "manifestationId": "SYM22",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "frequency": "unspecified",
+      "manifestationId": "SYM23",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL03",
+      "frequency": "unspecified",
+      "manifestationId": "SYM24",
+      "sourceIds": [
+        "SRC18"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "frequent",
+      "manifestationId": "SYM25",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "frequent",
+      "manifestationId": "SYM16",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "frequent",
+      "manifestationId": "SYM26",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "unspecified",
+      "manifestationId": "SYM27",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL04",
+      "frequency": "unspecified",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "frequency": "frequent",
+      "manifestationId": "SYM21",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "frequency": "frequent",
+      "manifestationId": "SYM29",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "frequency": "frequent",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL05",
+      "frequency": "unspecified",
+      "manifestationId": "SYM03",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "frequent",
+      "manifestationId": "SYM25",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "frequent",
+      "manifestationId": "SYM27",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "frequent",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "unspecified",
+      "manifestationId": "SYM31",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "unspecified",
+      "manifestationId": "SYM16",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL06",
+      "frequency": "unspecified",
+      "manifestationId": "SYM03",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "frequent",
+      "manifestationId": "SYM32",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "frequent",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "frequent",
+      "manifestationId": "SYM33",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "frequent",
+      "manifestationId": "SYM34",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "unspecified",
+      "manifestationId": "SYM35",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL07",
+      "frequency": "unspecified",
+      "manifestationId": "SYM05",
+      "sourceIds": [
+        "SRC23"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "frequent",
+      "manifestationId": "SYM02",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "frequent",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "frequent",
+      "manifestationId": "SYM36",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "unspecified",
+      "manifestationId": "SYM37",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "unspecified",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL08",
+      "frequency": "unspecified",
+      "manifestationId": "SYM17",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "frequent",
+      "manifestationId": "SYM39",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "frequent",
+      "manifestationId": "SYM40",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "frequent",
+      "manifestationId": "SYM41",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "frequent",
+      "manifestationId": "SYM42",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL09",
+      "frequency": "unspecified",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "frequency": "frequent",
+      "manifestationId": "SYM43",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "frequency": "frequent",
+      "manifestationId": "SYM44",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "frequency": "unspecified",
+      "manifestationId": "SYM45",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL10",
+      "frequency": "unspecified",
+      "manifestationId": "SYM40",
+      "sourceIds": [
+        "SRC28"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "frequent",
+      "manifestationId": "SYM40",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "frequent",
+      "manifestationId": "SYM39",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "frequent",
+      "manifestationId": "SYM41",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "frequent",
+      "manifestationId": "SYM42",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "frequent",
+      "manifestationId": "SYM46",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL11",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "frequency": "frequent",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "frequency": "frequent",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "frequency": "frequent",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL13",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC31"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "frequency": "frequent",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL14",
+      "frequency": "frequent",
+      "manifestationId": "SYM37",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    {
+      "diseaseId": "MAL15",
+      "frequency": "frequent",
+      "manifestationId": "SYM47",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    {
+      "diseaseId": "MAL15",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    {
+      "diseaseId": "MAL15",
+      "frequency": "unspecified",
+      "manifestationId": "SYM48",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "frequency": "frequent",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "frequency": "frequent",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL16",
+      "frequency": "unspecified",
+      "manifestationId": "SYM49",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "frequent",
+      "manifestationId": "SYM50",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "frequent",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "frequent",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "unspecified",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "unspecified",
+      "manifestationId": "SYM51",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "unspecified",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL17",
+      "frequency": "unspecified",
+      "manifestationId": "SYM52",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "frequent",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL18",
+      "frequency": "unspecified",
+      "manifestationId": "SYM49",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "frequency": "frequent",
+      "manifestationId": "SYM38",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "frequency": "frequent",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "frequency": "rare",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "frequency": "rare",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL19",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "frequency": "unspecified",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "frequency": "unspecified",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL20",
+      "frequency": "unspecified",
+      "manifestationId": "SYM53",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "frequency": "frequent",
+      "manifestationId": "SYM11",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "frequency": "frequent",
+      "manifestationId": "SYM12",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "frequency": "frequent",
+      "manifestationId": "SYM54",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "frequency": "unspecified",
+      "manifestationId": "SYM55",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL21",
+      "frequency": "unspecified",
+      "manifestationId": "SYM56",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    {
+      "diseaseId": "MAL23",
+      "frequency": "unspecified",
+      "manifestationId": "SYM57",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    {
+      "diseaseId": "MAL23",
+      "frequency": "unspecified",
+      "manifestationId": "SYM52",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    {
+      "diseaseId": "MAL23",
+      "frequency": "unspecified",
+      "manifestationId": "SYM58",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "frequency": "frequent",
+      "manifestationId": "SYM59",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "frequency": "unspecified",
+      "manifestationId": "SYM11",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "frequency": "unspecified",
+      "manifestationId": "SYM60",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL24",
+      "frequency": "unspecified",
+      "manifestationId": "SYM55",
+      "sourceIds": [
+        "SRC43"
+      ]
+    },
+    {
+      "diseaseId": "MAL25",
+      "frequency": "frequent",
+      "manifestationId": "SYM11",
+      "sourceIds": [
+        "SRC44"
+      ]
+    },
+    {
+      "diseaseId": "MAL25",
+      "frequency": "unspecified",
+      "manifestationId": "SYM59",
+      "sourceIds": [
+        "SRC44"
+      ]
+    },
+    {
+      "diseaseId": "MAL25",
+      "frequency": "unspecified",
+      "manifestationId": "SYM60",
+      "sourceIds": [
+        "SRC44"
+      ]
+    },
+    {
+      "diseaseId": "MAL25",
+      "frequency": "unspecified",
+      "manifestationId": "SYM55",
+      "sourceIds": [
+        "SRC44"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM61",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM17",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM62",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "frequent",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "infrequent",
+      "manifestationId": "SYM63",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL26",
+      "frequency": "infrequent",
+      "manifestationId": "SYM64",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "frequency": "frequent",
+      "manifestationId": "SYM65",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "frequency": "unspecified",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL27",
+      "frequency": "unspecified",
+      "manifestationId": "SYM66",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "frequency": "frequent",
+      "manifestationId": "SYM67",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "frequency": "frequent",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL28",
+      "frequency": "frequent",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    {
+      "diseaseId": "MAL29",
+      "frequency": "frequent",
+      "manifestationId": "SYM68",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    {
+      "diseaseId": "MAL29",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    {
+      "diseaseId": "MAL29",
+      "frequency": "unspecified",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    {
+      "diseaseId": "MAL30",
+      "frequency": "frequent",
+      "manifestationId": "SYM69",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    {
+      "diseaseId": "MAL30",
+      "frequency": "frequent",
+      "manifestationId": "SYM70",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    {
+      "diseaseId": "MAL30",
+      "frequency": "unspecified",
+      "manifestationId": "SYM71",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "frequency": "frequent",
+      "manifestationId": "SYM66",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "frequency": "frequent",
+      "manifestationId": "SYM72",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "frequency": "frequent",
+      "manifestationId": "SYM73",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "frequency": "frequent",
+      "manifestationId": "SYM74",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL31",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "frequency": "frequent",
+      "manifestationId": "SYM75",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "frequency": "unspecified",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "frequency": "unspecified",
+      "manifestationId": "SYM42",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL32",
+      "frequency": "unspecified",
+      "manifestationId": "SYM41",
+      "sourceIds": [
+        "SRC55"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "frequent",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "unspecified",
+      "manifestationId": "SYM33",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "unspecified",
+      "manifestationId": "SYM34",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "unspecified",
+      "manifestationId": "SYM76",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL33",
+      "frequency": "unspecified",
+      "manifestationId": "SYM77",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "frequency": "frequent",
+      "manifestationId": "SYM78",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "frequency": "frequent",
+      "manifestationId": "SYM79",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "frequency": "frequent",
+      "manifestationId": "SYM80",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL34",
+      "frequency": "frequent",
+      "manifestationId": "SYM81",
+      "sourceIds": [
+        "SRC59"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "frequency": "frequent",
+      "manifestationId": "SYM22",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "frequency": "frequent",
+      "manifestationId": "SYM24",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "frequency": "unspecified",
+      "manifestationId": "SYM23",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL35",
+      "frequency": "unspecified",
+      "manifestationId": "SYM45",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "frequent",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "frequent",
+      "manifestationId": "SYM82",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "frequent",
+      "manifestationId": "SYM11",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "frequent",
+      "manifestationId": "SYM12",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "unspecified",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "unspecified",
+      "manifestationId": "SYM37",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL36",
+      "frequency": "unspecified",
+      "manifestationId": "SYM83",
+      "sourceIds": [
+        "SRC61"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "frequent",
+      "manifestationId": "SYM25",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "frequent",
+      "manifestationId": "SYM16",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "frequent",
+      "manifestationId": "SYM52",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "frequent",
+      "manifestationId": "SYM27",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "unspecified",
+      "manifestationId": "SYM08",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "unspecified",
+      "manifestationId": "SYM09",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL37",
+      "frequency": "unspecified",
+      "manifestationId": "SYM28",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "frequent",
+      "manifestationId": "SYM30",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "frequent",
+      "manifestationId": "SYM06",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "frequent",
+      "manifestationId": "SYM33",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "unspecified",
+      "manifestationId": "SYM34",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "unspecified",
+      "manifestationId": "SYM66",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "unspecified",
+      "manifestationId": "SYM37",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL38",
+      "frequency": "unspecified",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM01",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM04",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM07",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM37",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM66",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "frequent",
+      "manifestationId": "SYM78",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "unspecified",
+      "manifestationId": "SYM02",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL39",
+      "frequency": "unspecified",
+      "manifestationId": "SYM84",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "frequent",
+      "manifestationId": "SYM71",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "frequent",
+      "manifestationId": "SYM85",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "frequent",
+      "manifestationId": "SYM16",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "frequent",
+      "manifestationId": "SYM86",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "unspecified",
+      "manifestationId": "SYM87",
+      "sourceIds": [
+        "SRC66"
+      ]
+    },
+    {
+      "diseaseId": "MAL40",
+      "frequency": "unspecified",
+      "manifestationId": "SYM88",
+      "sourceIds": [
+        "SRC66"
+      ]
+    }
+  ],
+  "diseaseSpecies": [
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ],
+      "speciesId": "BAC02"
+    },
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC03"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent courant selon le contexte",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ],
+      "speciesId": "BAC04"
+    },
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC03"
+      ],
+      "speciesId": "BAC05"
+    },
+    {
+      "diseaseId": "MAL01",
+      "role": "Agent possible ; légionellose",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ],
+      "speciesId": "BAC06"
+    },
+    {
+      "diseaseId": "MAL12",
+      "role": "Agent unique",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ],
+      "speciesId": "BAC07"
+    },
+    {
+      "diseaseId": "MAL22",
+      "role": "Agent principal",
+      "sourceIds": [
+        "SRC06",
+        "SRC09"
+      ],
+      "speciesId": "BAC08"
+    },
+    {
+      "diseaseId": "MAL22",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC09"
+      ],
+      "speciesId": "BAC09"
+    },
+    {
+      "diseaseId": "MAL22",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC09",
+        "SRC10"
+      ],
+      "speciesId": "BAC10"
+    },
+    {
+      "diseaseId": "MAL02",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL02",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ],
+      "speciesId": "BAC02"
+    },
+    {
+      "diseaseId": "MAL02",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ],
+      "speciesId": "BAC11"
+    },
+    {
+      "diseaseId": "MAL02",
+      "role": "Agent possible selon contexte",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL03",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC18"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL03",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC18"
+      ],
+      "speciesId": "BAC02"
+    },
+    {
+      "diseaseId": "MAL03",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC18"
+      ],
+      "speciesId": "BAC11"
+    },
+    {
+      "diseaseId": "MAL03",
+      "role": "Agent moins fréquent chez l’enfant",
+      "sourceIds": [
+        "SRC18"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL04",
+      "role": "Agent de la forme décrite",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL05",
+      "role": "Agent de la coqueluche classique",
+      "sourceIds": [
+        "SRC21"
+      ],
+      "speciesId": "BAC13"
+    },
+    {
+      "diseaseId": "MAL06",
+      "role": "Agent classique (toxigène)",
+      "sourceIds": [
+        "SRC22"
+      ],
+      "speciesId": "BAC14"
+    },
+    {
+      "diseaseId": "MAL07",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC23"
+      ],
+      "speciesId": "BAC15"
+    },
+    {
+      "diseaseId": "MAL08",
+      "role": "Agent principal",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ],
+      "speciesId": "BAC06"
+    },
+    {
+      "diseaseId": "MAL09",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL09",
+      "role": "Agent possible selon contexte",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL10",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC28"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL10",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC28"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL11",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL11",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL13",
+      "role": "Sérotypes non typhiques",
+      "sourceIds": [
+        "SRC31"
+      ],
+      "speciesId": "BAC16"
+    },
+    {
+      "diseaseId": "MAL14",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC32"
+      ],
+      "speciesId": "BAC17"
+    },
+    {
+      "diseaseId": "MAL15",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC33"
+      ],
+      "speciesId": "BAC18"
+    },
+    {
+      "diseaseId": "MAL16",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC34"
+      ],
+      "speciesId": "BAC19"
+    },
+    {
+      "diseaseId": "MAL16",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC34"
+      ],
+      "speciesId": "BAC20"
+    },
+    {
+      "diseaseId": "MAL16",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC34"
+      ],
+      "speciesId": "BAC21"
+    },
+    {
+      "diseaseId": "MAL16",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC34"
+      ],
+      "speciesId": "BAC22"
+    },
+    {
+      "diseaseId": "MAL17",
+      "role": "Sérotype Typhi",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ],
+      "speciesId": "BAC16"
+    },
+    {
+      "diseaseId": "MAL18",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC37"
+      ],
+      "speciesId": "BAC23"
+    },
+    {
+      "diseaseId": "MAL18",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC37"
+      ],
+      "speciesId": "BAC24"
+    },
+    {
+      "diseaseId": "MAL19",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC38"
+      ],
+      "speciesId": "BAC25"
+    },
+    {
+      "diseaseId": "MAL20",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC39"
+      ],
+      "speciesId": "BAC26"
+    },
+    {
+      "diseaseId": "MAL21",
+      "role": "Agent principal",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ],
+      "speciesId": "BAC08"
+    },
+    {
+      "diseaseId": "MAL21",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ],
+      "speciesId": "BAC09"
+    },
+    {
+      "diseaseId": "MAL21",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ],
+      "speciesId": "BAC10"
+    },
+    {
+      "diseaseId": "MAL21",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ],
+      "speciesId": "BAC27"
+    },
+    {
+      "diseaseId": "MAL23",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ],
+      "speciesId": "BAC28"
+    },
+    {
+      "diseaseId": "MAL24",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC43"
+      ],
+      "speciesId": "BAC29"
+    },
+    {
+      "diseaseId": "MAL25",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC44"
+      ],
+      "speciesId": "BAC30"
+    },
+    {
+      "diseaseId": "MAL26",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ],
+      "speciesId": "BAC31"
+    },
+    {
+      "diseaseId": "MAL26",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL26",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ],
+      "speciesId": "BAC02"
+    },
+    {
+      "diseaseId": "MAL26",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ],
+      "speciesId": "BAC32"
+    },
+    {
+      "diseaseId": "MAL27",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ],
+      "speciesId": "BAC33"
+    },
+    {
+      "diseaseId": "MAL27",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ],
+      "speciesId": "BAC34"
+    },
+    {
+      "diseaseId": "MAL28",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC49"
+      ],
+      "speciesId": "BAC35"
+    },
+    {
+      "diseaseId": "MAL29",
+      "role": "Agent du charbon",
+      "sourceIds": [
+        "SRC50"
+      ],
+      "speciesId": "BAC36"
+    },
+    {
+      "diseaseId": "MAL30",
+      "role": "Agent principal",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ],
+      "speciesId": "BAC37"
+    },
+    {
+      "diseaseId": "MAL30",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ],
+      "speciesId": "BAC38"
+    },
+    {
+      "diseaseId": "MAL31",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL31",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL31",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL31",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ],
+      "speciesId": "BAC29"
+    },
+    {
+      "diseaseId": "MAL32",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC55"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL32",
+      "role": "Forme tuberculeuse particulière",
+      "sourceIds": [
+        "SRC55"
+      ],
+      "speciesId": "BAC15"
+    },
+    {
+      "diseaseId": "MAL33",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL33",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ],
+      "speciesId": "BAC39"
+    },
+    {
+      "diseaseId": "MAL33",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ],
+      "speciesId": "BAC40"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC01"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC02"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC11"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Forme particulière",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC30"
+    },
+    {
+      "diseaseId": "MAL34",
+      "role": "Forme particulière",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "speciesId": "BAC29"
+    },
+    {
+      "diseaseId": "MAL35",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC60"
+      ],
+      "speciesId": "BAC41"
+    },
+    {
+      "diseaseId": "MAL35",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC60"
+      ],
+      "speciesId": "BAC03"
+    },
+    {
+      "diseaseId": "MAL35",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC60"
+      ],
+      "speciesId": "BAC42"
+    },
+    {
+      "diseaseId": "MAL35",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC60"
+      ],
+      "speciesId": "BAC08"
+    },
+    {
+      "diseaseId": "MAL36",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC61"
+      ],
+      "speciesId": "BAC08"
+    },
+    {
+      "diseaseId": "MAL36",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC61"
+      ],
+      "speciesId": "BAC09"
+    },
+    {
+      "diseaseId": "MAL36",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC61"
+      ],
+      "speciesId": "BAC10"
+    },
+    {
+      "diseaseId": "MAL37",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ],
+      "speciesId": "BAC12"
+    },
+    {
+      "diseaseId": "MAL38",
+      "role": "Agent courant",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ],
+      "speciesId": "BAC43"
+    },
+    {
+      "diseaseId": "MAL38",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ],
+      "speciesId": "BAC44"
+    },
+    {
+      "diseaseId": "MAL38",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ],
+      "speciesId": "BAC45"
+    },
+    {
+      "diseaseId": "MAL38",
+      "role": "Agent possible",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ],
+      "speciesId": "BAC46"
+    },
+    {
+      "diseaseId": "MAL39",
+      "role": "Exemple d’espèce pathogène",
+      "sourceIds": [
+        "SRC65"
+      ],
+      "speciesId": "BAC47"
+    },
+    {
+      "diseaseId": "MAL40",
+      "role": "Agent renseigné",
+      "sourceIds": [
+        "SRC66"
+      ],
+      "speciesId": "BAC48"
+    }
+  ],
+  "diseases": {
+    "MAL01": {
+      "complications": "Difficultés respiratoires graves ; infection généralisée.",
+      "contamination": "Voies respiratoires : des bactéries atteignent les poumons.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable selon la bactérie et le contexte ; pas de durée unique.",
+      "name": "Pneumonie bactérienne",
+      "organsAndSystems": "Poumons",
+      "prevention": "Vaccins contre certaines bactéries, hygiène des mains, limitation du tabagisme.",
+      "riskFactors": "Âge avancé ou très jeune ; tabagisme ; maladie respiratoire chronique ; infection virale respiratoire récente.",
+      "sourceIds": [
+        "SRC01",
+        "SRC02",
+        "SRC03",
+        "SRC04",
+        "SRC05",
+        "SRC15"
+      ],
+      "synonyms": [
+        "Pneumopathie bactérienne"
+      ],
+      "transmission": "Selon la bactérie : transmission respiratoire ou bactéries déjà présentes dans les voies respiratoires. L’origine exacte n’est pas toujours connue.",
+      "treatmentPrinciples": "Antibiotiques adaptés à la bactérie et prise en charge respiratoire si nécessaire."
+    },
+    "MAL02": {
+      "complications": "Extension vers l’œil ou, plus rarement, vers le cerveau.",
+      "contamination": "Muqueuse du nez et des sinus.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique : souvent une surinfection après un rhume.",
+      "name": "Sinusite bactérienne",
+      "organsAndSystems": "Sinus",
+      "prevention": "Hygiène respiratoire ; suivi des infections dentaires.",
+      "riskFactors": "Rhume récent ; difficulté de drainage des sinus ; infection dentaire.",
+      "sourceIds": [
+        "SRC16",
+        "SRC17"
+      ],
+      "synonyms": [
+        "Sinusite aiguë bactérienne"
+      ],
+      "transmission": "Bactéries présentes dans les voies respiratoires ; parfois infection dentaire voisine.",
+      "treatmentPrinciples": "Antibiotiques lorsqu’ils sont indiqués ; soulagement des symptômes."
+    },
+    "MAL03": {
+      "complications": "Perforation du tympan ; extension de l’infection.",
+      "contamination": "Remontée vers l’oreille moyenne par la trompe auditive.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable ; souvent après un rhume.",
+      "name": "Otite moyenne aiguë bactérienne",
+      "organsAndSystems": "Oreille moyenne",
+      "prevention": "Hygiène respiratoire ; vaccination contre certaines bactéries ; éviter le tabagisme passif.",
+      "riskFactors": "Jeune âge ; infections respiratoires ; exposition à la fumée du tabac.",
+      "sourceIds": [
+        "SRC18"
+      ],
+      "synonyms": [
+        "Otite moyenne bactérienne"
+      ],
+      "transmission": "Bactéries issues des voies respiratoires supérieures.",
+      "treatmentPrinciples": "Prise en charge de la douleur ; antibiotiques selon la situation médicale."
+    },
+    "MAL04": {
+      "complications": "Abcès près des amygdales ; complications inflammatoires possibles.",
+      "contamination": "Muqueuse de la gorge.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Environ 2 à 5 jours pour le streptocoque A.",
+      "name": "Angine bactérienne",
+      "organsAndSystems": "Gorge et amygdales",
+      "prevention": "Hygiène des mains et gestes barrières.",
+      "riskFactors": "Contact avec un malade ; fréquent chez les enfants d’âge scolaire.",
+      "sourceIds": [
+        "SRC19",
+        "SRC20"
+      ],
+      "synonyms": [
+        "Pharyngite streptococcique"
+      ],
+      "transmission": "Contact étroit avec une personne infectée ; sécrétions respiratoires.",
+      "treatmentPrinciples": "Antibiotiques adaptés après confirmation médicale."
+    },
+    "MAL05": {
+      "complications": "Difficultés respiratoires graves, surtout chez le nourrisson.",
+      "contamination": "Voies respiratoires.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "7 jours à 3 semaines, souvent autour de 10 jours.",
+      "name": "Coqueluche",
+      "organsAndSystems": "Voies respiratoires",
+      "prevention": "Vaccination et gestes barrières.",
+      "riskFactors": "Vaccination insuffisante ou protection diminuée ; contact rapproché ; nourrisson vulnérable.",
+      "sourceIds": [
+        "SRC21"
+      ],
+      "synonyms": [],
+      "transmission": "Gouttelettes respiratoires d’une personne infectée.",
+      "treatmentPrinciples": "Antibiotiques adaptés et soins en fonction de la gravité."
+    },
+    "MAL06": {
+      "complications": "Obstruction respiratoire ; atteintes cardiaques ou nerveuses.",
+      "contamination": "Muqueuse des voies respiratoires.",
+      "geographicDistribution": "Mondiale ; foyers surtout dans les populations insuffisamment vaccinées.",
+      "incubation": "Habituellement 2 à 5 jours.",
+      "name": "Diphtérie",
+      "organsAndSystems": "Gorge ; parfois cœur et nerfs",
+      "prevention": "Vaccination et mesures de santé publique.",
+      "riskFactors": "Vaccination absente ou incomplète ; contact avec une personne infectée.",
+      "sourceIds": [
+        "SRC22"
+      ],
+      "synonyms": [
+        "Diphtérie respiratoire"
+      ],
+      "transmission": "Sécrétions respiratoires au contact d’une personne infectée.",
+      "treatmentPrinciples": "Prise en charge hospitalière, traitement antitoxine et antibiotiques."
+    },
+    "MAL07": {
+      "complications": "Lésions pulmonaires ; dissémination dans d’autres organes.",
+      "contamination": "Voies respiratoires.",
+      "geographicDistribution": "Mondiale ; charge particulièrement élevée dans certaines régions d’Asie et d’Afrique.",
+      "incubation": "Très variable : la maladie peut apparaître des mois ou des années après l’infection.",
+      "name": "Tuberculose pulmonaire",
+      "organsAndSystems": "Poumons",
+      "prevention": "Dépistage et traitement ; aération ; vaccination BCG selon le contexte.",
+      "riskFactors": "Contact prolongé ; immunité affaiblie ; conditions de vie favorisant la transmission.",
+      "sourceIds": [
+        "SRC23"
+      ],
+      "synonyms": [
+        "Tuberculose des poumons"
+      ],
+      "transmission": "Particules respiratoires émises par des personnes atteintes de tuberculose pulmonaire contagieuse.",
+      "treatmentPrinciples": "Association de médicaments antituberculeux sur une durée prolongée, sous suivi spécialisé."
+    },
+    "MAL08": {
+      "complications": "Difficultés respiratoires graves.",
+      "contamination": "Voies respiratoires.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Habituellement 2 à 10 jours pour la forme pulmonaire.",
+      "name": "Légionellose",
+      "organsAndSystems": "Poumons",
+      "prevention": "Surveillance et entretien sanitaire des réseaux d’eau.",
+      "riskFactors": "Âge avancé ; tabagisme ; maladie respiratoire ; immunité affaiblie ; exposition à des installations d’eau contaminées.",
+      "sourceIds": [
+        "SRC24",
+        "SRC25"
+      ],
+      "synonyms": [
+        "Maladie des légionnaires"
+      ],
+      "transmission": "Exposition à de fines gouttelettes d’eau contaminée ; transmission interhumaine exceptionnelle.",
+      "treatmentPrinciples": "Antibiotiques adaptés, prise en charge respiratoire si nécessaire."
+    },
+    "MAL09": {
+      "complications": "Extension locale ; récidive ; infection généralisée.",
+      "contamination": "Rupture de la barrière cutanée.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique.",
+      "name": "Dermohypodermite bactérienne",
+      "organsAndSystems": "Peau et tissus sous-cutanés",
+      "prevention": "Soins appropriés des plaies et prévention des lésions cutanées.",
+      "riskFactors": "Plaie ; mycose entre les orteils ; œdème ; diabète ; immunité affaiblie.",
+      "sourceIds": [
+        "SRC26",
+        "SRC27"
+      ],
+      "synonyms": [
+        "Érysipèle",
+        "cellulite infectieuse"
+      ],
+      "transmission": "Bactéries de la peau ou de l’environnement pénétrant par une lésion.",
+      "treatmentPrinciples": "Antibiotiques adaptés ; prise en charge de la porte d’entrée."
+    },
+    "MAL10": {
+      "complications": "Extension des lésions ; complications rénales rares.",
+      "contamination": "Peau fragilisée ou lésée ; parfois peau intacte.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable selon la bactérie et le contexte.",
+      "name": "Impétigo",
+      "organsAndSystems": "Peau",
+      "prevention": "Hygiène des mains ; hygiène du linge ; soins des lésions cutanées.",
+      "riskFactors": "Enfance ; vie en collectivité ; grattage ou lésion de la peau.",
+      "sourceIds": [
+        "SRC28"
+      ],
+      "synonyms": [],
+      "transmission": "Contact avec une lésion, linge contaminé ou propagation sur le corps.",
+      "treatmentPrinciples": "Soins cutanés ; antibiotiques locaux ou généraux selon la situation."
+    },
+    "MAL11": {
+      "complications": "Propagation aux tissus voisins ; infection généralisée.",
+      "contamination": "Lésion cutanée ou follicule pileux.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique.",
+      "name": "Abcès cutané",
+      "organsAndSystems": "Peau",
+      "prevention": "Hygiène ; soins des lésions cutanées.",
+      "riskFactors": "Lésion cutanée ; frottements ; diabète ; immunité affaiblie.",
+      "sourceIds": [
+        "SRC29",
+        "SRC30"
+      ],
+      "synonyms": [
+        "Furoncle (forme particulière)"
+      ],
+      "transmission": "Bactéries de la peau ou de muqueuses proches, pénétrant dans les tissus.",
+      "treatmentPrinciples": "Drainage par un professionnel ; antibiotiques si indiqués."
+    },
+    "MAL12": {
+      "complications": "Troubles respiratoires graves ; décès possible.",
+      "contamination": "Entrée par une lésion de la peau.",
+      "geographicDistribution": "Mondiale ; davantage de cas là où la vaccination est insuffisante.",
+      "incubation": "Habituellement 3 à 21 jours.",
+      "name": "Tétanos",
+      "organsAndSystems": "Système nerveux et muscles",
+      "prevention": "Vaccination et soins appropriés des plaies.",
+      "riskFactors": "Vaccination absente ou incomplète ; plaie.",
+      "sourceIds": [
+        "SRC11",
+        "SRC12",
+        "SRC13"
+      ],
+      "synonyms": [
+        "Tétanos non néonatal"
+      ],
+      "transmission": "Contact avec un environnement contaminé ; pas de transmission entre personnes.",
+      "treatmentPrinciples": "Soins hospitaliers spécialisés, neutralisation de la toxine, antibiotiques et contrôle des spasmes."
+    },
+    "MAL13": {
+      "complications": "Déshydratation ; infection généralisée.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "6 à 72 heures, souvent 12 à 36 heures.",
+      "name": "Salmonellose non typhique",
+      "organsAndSystems": "Intestin",
+      "prevention": "Hygiène alimentaire, cuisson suffisante et lavage des mains.",
+      "riskFactors": "Aliments insuffisamment cuits ; manipulation d’aliments contaminés ; contact avec animaux porteurs.",
+      "sourceIds": [
+        "SRC31"
+      ],
+      "synonyms": [
+        "Gastro-entérite à salmonelles"
+      ],
+      "transmission": "Aliments contaminés ; contact avec un animal porteur ; contamination des mains.",
+      "treatmentPrinciples": "Réhydratation ; antibiotiques réservés à certaines formes ou situations."
+    },
+    "MAL14": {
+      "complications": "Infection généralisée, méningite ; complications de grossesse.",
+      "contamination": "Voie digestive ; passage possible vers le fœtus.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Quelques jours pour la forme digestive ; parfois plusieurs semaines pour la forme invasive.",
+      "name": "Listériose",
+      "organsAndSystems": "Intestin ; sang ; système nerveux",
+      "prevention": "Hygiène alimentaire et respect des recommandations destinées aux personnes à risque.",
+      "riskFactors": "Grossesse ; âge avancé ; immunité affaiblie ; aliments à risque.",
+      "sourceIds": [
+        "SRC32"
+      ],
+      "synonyms": [],
+      "transmission": "Consommation d’aliments contaminés ; transmission possible pendant la grossesse.",
+      "treatmentPrinciples": "Prise en charge médicale ; antibiotiques pour les formes invasives."
+    },
+    "MAL15": {
+      "complications": "Déshydratation grave.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale ; surtout régions où l’accès à l’eau potable et à l’assainissement est insuffisant.",
+      "incubation": "12 heures à 5 jours.",
+      "name": "Choléra",
+      "organsAndSystems": "Intestin",
+      "prevention": "Eau potable, hygiène, assainissement et vaccination dans certains contextes.",
+      "riskFactors": "Eau non potable ; assainissement insuffisant ; contexte d’épidémie.",
+      "sourceIds": [
+        "SRC33"
+      ],
+      "synonyms": [],
+      "transmission": "Eau ou aliments contaminés.",
+      "treatmentPrinciples": "Réhydratation ; antibiotiques dans certaines formes graves."
+    },
+    "MAL16": {
+      "complications": "Déshydratation ; complications intestinales possibles.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale ; davantage de cas dans les contextes d’assainissement insuffisant.",
+      "incubation": "Souvent quelques jours.",
+      "name": "Shigellose",
+      "organsAndSystems": "Intestin",
+      "prevention": "Lavage des mains, eau potable et hygiène alimentaire.",
+      "riskFactors": "Contact avec un malade ; vie en collectivité ; accès insuffisant à l’hygiène.",
+      "sourceIds": [
+        "SRC34"
+      ],
+      "synonyms": [
+        "Dysenterie bacillaire"
+      ],
+      "transmission": "Transmission féco-orale, notamment par les mains, l’eau ou les aliments contaminés.",
+      "treatmentPrinciples": "Réhydratation ; antibiotiques adaptés dans certaines situations."
+    },
+    "MAL17": {
+      "complications": "Hémorragie ou perforation intestinale ; infection grave.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale ; surtout régions où l’assainissement est insuffisant, notamment certaines régions d’Asie.",
+      "incubation": "Habituellement 6 à 30 jours.",
+      "name": "Fièvre typhoïde",
+      "organsAndSystems": "Intestin et autres organes",
+      "prevention": "Eau potable, hygiène alimentaire et vaccination dans les situations indiquées.",
+      "riskFactors": "Voyage ou séjour en zone où la maladie circule ; eau ou aliments non sûrs.",
+      "sourceIds": [
+        "SRC35",
+        "SRC36"
+      ],
+      "synonyms": [
+        "Typhoïde"
+      ],
+      "transmission": "Eau ou aliments contaminés par une personne porteuse.",
+      "treatmentPrinciples": "Antibiotiques adaptés et soins médicaux."
+    },
+    "MAL18": {
+      "complications": "Déshydratation ; rares troubles articulaires ou neurologiques.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Habituellement 2 à 5 jours.",
+      "name": "Campylobactériose",
+      "organsAndSystems": "Intestin",
+      "prevention": "Cuisson suffisante, hygiène des mains et prévention de la contamination croisée.",
+      "riskFactors": "Aliments contaminés ; hygiène alimentaire insuffisante.",
+      "sourceIds": [
+        "SRC37"
+      ],
+      "synonyms": [
+        "Gastro-entérite à Campylobacter"
+      ],
+      "transmission": "Aliments contaminés, notamment volailles insuffisamment cuites ; eau ou contact animal.",
+      "treatmentPrinciples": "Réhydratation ; antibiotiques dans certaines situations."
+    },
+    "MAL19": {
+      "complications": "Colite grave ; récidive.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable ; survient souvent pendant ou après un traitement antibiotique.",
+      "name": "Infection à Clostridioides difficile",
+      "organsAndSystems": "Côlon",
+      "prevention": "Usage raisonné des antibiotiques ; hygiène des mains et de l’environnement.",
+      "riskFactors": "Antibiotiques récents ; hospitalisation ; âge avancé.",
+      "sourceIds": [
+        "SRC38"
+      ],
+      "synonyms": [
+        "Colite à C. difficile"
+      ],
+      "transmission": "Contact avec un environnement contaminé ; bactérie parfois déjà présente dans l’intestin.",
+      "treatmentPrinciples": "Antibiotiques spécifiquement adaptés ; prise en charge spécialisée en cas de récidive."
+    },
+    "MAL20": {
+      "complications": "Ulcère de l’estomac ; risque de cancer gastrique accru.",
+      "contamination": "Voie digestive.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique ; l’infection peut durer des années sans symptôme.",
+      "name": "Infection à Helicobacter pylori",
+      "organsAndSystems": "Estomac",
+      "prevention": "Hygiène des mains et eau potable.",
+      "riskFactors": "Contacts étroits ; conditions d’hygiène insuffisantes ; infection souvent acquise pendant l’enfance.",
+      "sourceIds": [
+        "SRC39"
+      ],
+      "synonyms": [
+        "Infection à H. pylori"
+      ],
+      "transmission": "Transmission entre personnes, souvent durant l’enfance ; les voies exactes de transmission ne sont pas toujours établies.",
+      "treatmentPrinciples": "Association de médicaments contre la bactérie et l’acidité de l’estomac, sous suivi médical."
+    },
+    "MAL21": {
+      "complications": "Extension vers un rein.",
+      "contamination": "Entrée par l’urètre puis remontée vers la vessie.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique.",
+      "name": "Cystite bactérienne",
+      "organsAndSystems": "Vessie",
+      "prevention": "Réduction des facteurs favorisant les infections urinaires.",
+      "riskFactors": "Anatomie urinaire féminine ; antécédents d’infection urinaire ; anomalies urinaires.",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ],
+      "synonyms": [
+        "Infection de la vessie"
+      ],
+      "transmission": "Le plus souvent, remontée de bactéries du microbiote intestinal de la personne vers la vessie ; il ne s’agit pas habituellement d’une transmission entre personnes.",
+      "treatmentPrinciples": "Antibiotiques adaptés à la situation médicale."
+    },
+    "MAL22": {
+      "complications": "Abcès du rein ; infection généralisée.",
+      "contamination": "Voies urinaires : les bactéries remontent vers le rein, généralement depuis la vessie.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique : l’infection peut suivre une cystite, parfois passée inaperçue.",
+      "name": "Pyélonéphrite",
+      "organsAndSystems": "Reins et voies urinaires",
+      "prevention": "Réduction du risque d’infections urinaires ; prise en charge des anomalies urinaires.",
+      "riskFactors": "Infection urinaire récente ; anomalies des voies urinaires ; calculs urinaires ; grossesse ; diabète.",
+      "sourceIds": [
+        "SRC06",
+        "SRC07",
+        "SRC08",
+        "SRC09",
+        "SRC10",
+        "SRC14"
+      ],
+      "synonyms": [
+        "Infection rénale",
+        "pyélonéphrite aiguë"
+      ],
+      "transmission": "Les bactéries proviennent le plus souvent du microbiote intestinal de la personne et remontent les voies urinaires ; pas de transmission interhumaine habituelle.",
+      "treatmentPrinciples": "Antibiotiques adaptés à la bactérie, avec prise en charge des complications si nécessaire."
+    },
+    "MAL23": {
+      "complications": "Atteintes neurologiques ou cardiaques ; complications pour le fœtus.",
+      "contamination": "Muqueuse ou petites lésions cutanées.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Souvent autour de 3 semaines pour le premier stade.",
+      "name": "Syphilis",
+      "organsAndSystems": "Peau, muqueuses ; autres organes selon le stade",
+      "prevention": "Préservatif et dépistage ; prévention de la transmission pendant la grossesse.",
+      "riskFactors": "Rapport sexuel sans protection adaptée ; absence de dépistage.",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ],
+      "synonyms": [],
+      "transmission": "Contact sexuel avec une personne infectée ; passage de la mère au fœtus possible.",
+      "treatmentPrinciples": "Antibiotique adapté et suivi médical."
+    },
+    "MAL24": {
+      "complications": "Infection des organes reproducteurs ; infertilité.",
+      "contamination": "Muqueuses.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable, souvent quelques jours chez les personnes symptomatiques.",
+      "name": "Gonococcie",
+      "organsAndSystems": "Muqueuses génitales ; parfois gorge, rectum ou yeux",
+      "prevention": "Préservatif et dépistage.",
+      "riskFactors": "Rapport sexuel sans protection adaptée ; absence de dépistage.",
+      "sourceIds": [
+        "SRC43"
+      ],
+      "synonyms": [
+        "Gonorrhée",
+        "infection à gonocoque"
+      ],
+      "transmission": "Contact sexuel ; transmission possible au nouveau-né.",
+      "treatmentPrinciples": "Antibiotiques adaptés en tenant compte des résistances."
+    },
+    "MAL25": {
+      "complications": "Atteintes des organes reproducteurs ; infertilité.",
+      "contamination": "Muqueuses.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Les signes, s’ils apparaissent, peuvent survenir jusqu’à trois semaines après le contact.",
+      "name": "Chlamydiose",
+      "organsAndSystems": "Muqueuses génitales ; autres muqueuses possibles",
+      "prevention": "Préservatif et dépistage.",
+      "riskFactors": "Rapport sexuel sans protection adaptée ; absence de dépistage.",
+      "sourceIds": [
+        "SRC44"
+      ],
+      "synonyms": [
+        "Infection à Chlamydia trachomatis"
+      ],
+      "transmission": "Contact sexuel ; transmission possible au nouveau-né.",
+      "treatmentPrinciples": "Antibiotiques adaptés et suivi médical."
+    },
+    "MAL26": {
+      "complications": "Séquelles neurologiques ou auditives ; infection grave.",
+      "contamination": "Voies respiratoires, puis atteinte des méninges ; autres voies selon le contexte.",
+      "geographicDistribution": "Mondiale ; certaines régions d’Afrique sont particulièrement exposées aux épidémies de méningite à méningocoque.",
+      "incubation": "Variable selon l’espèce et le mode de contamination.",
+      "name": "Méningite bactérienne",
+      "organsAndSystems": "Méninges",
+      "prevention": "Vaccination contre certaines bactéries et prévention adaptée aux contacts.",
+      "riskFactors": "Contact rapproché ; jeune âge ; vaccination insuffisante contre certaines bactéries ; immunité affaiblie.",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ],
+      "synonyms": [],
+      "transmission": "Variable selon l’espèce bactérienne ; certaines se transmettent par sécrétions respiratoires.",
+      "treatmentPrinciples": "Prise en charge hospitalière urgente avec antibiotiques adaptés."
+    },
+    "MAL27": {
+      "complications": "Atteintes articulaires ou neurologiques.",
+      "contamination": "Peau lors de la morsure.",
+      "geographicDistribution": "Surtout régions tempérées de l’hémisphère Nord : Europe, Amérique du Nord et Asie.",
+      "incubation": "Variable ; les premières manifestations peuvent survenir après quelques jours ou semaines.",
+      "name": "Maladie de Lyme",
+      "organsAndSystems": "Peau ; articulations ; système nerveux",
+      "prevention": "Protection contre les tiques et inspection de la peau après exposition.",
+      "riskFactors": "Activités dans les zones herbeuses et boisées ; morsure de tique.",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ],
+      "synonyms": [
+        "Borréliose de Lyme"
+      ],
+      "transmission": "Morsure d’une tique infectée ; pas de transmission habituelle entre personnes.",
+      "treatmentPrinciples": "Antibiotiques adaptés au stade de la maladie."
+    },
+    "MAL28": {
+      "complications": "Infection généralisée ou pulmonaire.",
+      "contamination": "Peau dans la forme bubonique.",
+      "geographicDistribution": "Foyers dans plusieurs régions du monde, notamment certaines régions d’Afrique, d’Asie et d’Amérique.",
+      "incubation": "Habituellement 1 à 7 jours.",
+      "name": "Peste",
+      "organsAndSystems": "Ganglions lymphatiques ; autres organes possibles",
+      "prevention": "Mesures de prévention des contacts à risque et surveillance sanitaire.",
+      "riskFactors": "Séjour dans une région où la maladie circule ; exposition à des animaux ou à leurs parasites.",
+      "sourceIds": [
+        "SRC49"
+      ],
+      "synonyms": [
+        "Peste bubonique"
+      ],
+      "transmission": "Transmission zoonotique, notamment par piqûre de puce infectée.",
+      "treatmentPrinciples": "Prise en charge spécialisée urgente et antibiotiques."
+    },
+    "MAL29": {
+      "complications": "Infection généralisée.",
+      "contamination": "Principalement peau lésée dans la forme cutanée.",
+      "geographicDistribution": "Foyers dans plusieurs régions du monde où la maladie animale persiste.",
+      "incubation": "Variable selon la forme ; de quelques jours à plusieurs semaines.",
+      "name": "Maladie du charbon",
+      "organsAndSystems": "Peau ; autres organes selon la forme",
+      "prevention": "Surveillance sanitaire des animaux et protection lors des expositions professionnelles.",
+      "riskFactors": "Exposition professionnelle ou environnementale en zone concernée.",
+      "sourceIds": [
+        "SRC50"
+      ],
+      "synonyms": [
+        "Charbon bactéridien",
+        "anthrax (anglais)"
+      ],
+      "transmission": "Contact avec des animaux ou produits animaux contaminés.",
+      "treatmentPrinciples": "Prise en charge médicale spécialisée ; antibiotiques adaptés."
+    },
+    "MAL30": {
+      "complications": "Perte de sensibilité et incapacités en l’absence de soins.",
+      "contamination": "Voies respiratoires principalement.",
+      "geographicDistribution": "Mondiale ; nouveaux cas plus nombreux en Asie du Sud-Est.",
+      "incubation": "Très longue, parfois plusieurs années.",
+      "name": "Lèpre",
+      "organsAndSystems": "Peau ; nerfs périphériques",
+      "prevention": "Diagnostic précoce et traitement ; suivi des contacts.",
+      "riskFactors": "Contact étroit prolongé avec un cas non traité.",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ],
+      "synonyms": [
+        "Maladie de Hansen"
+      ],
+      "transmission": "Contacts étroits et répétés avec une personne atteinte non traitée.",
+      "treatmentPrinciples": "Association prolongée de médicaments antibactériens sous suivi spécialisé."
+    },
+    "MAL31": {
+      "complications": "Destruction articulaire ; infection généralisée.",
+      "contamination": "Articulation atteinte directement ou via le sang.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable selon la voie et la bactérie.",
+      "name": "Arthrite septique",
+      "organsAndSystems": "Articulations",
+      "prevention": "Soins des lésions et prévention des infections associées aux soins.",
+      "riskFactors": "Lésion ou chirurgie articulaire ; infection ailleurs dans l’organisme ; immunité affaiblie.",
+      "sourceIds": [
+        "SRC53",
+        "SRC54"
+      ],
+      "synonyms": [
+        "Arthrite infectieuse bactérienne"
+      ],
+      "transmission": "Bactéries provenant du sang, d’un foyer voisin ou d’une lésion.",
+      "treatmentPrinciples": "Antibiotiques adaptés ; drainage médical de l’articulation si nécessaire."
+    },
+    "MAL32": {
+      "complications": "Lésion osseuse ; infection chronique.",
+      "contamination": "Os atteint directement ou via le sang.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable ; certaines formes restent longtemps discrètes.",
+      "name": "Ostéomyélite",
+      "organsAndSystems": "Os",
+      "prevention": "Soins des plaies et prévention des infections associées aux soins.",
+      "riskFactors": "Fracture ouverte ; chirurgie osseuse ; infection voisine ; immunité affaiblie.",
+      "sourceIds": [
+        "SRC55"
+      ],
+      "synonyms": [],
+      "transmission": "Propagation par le sang, infection voisine ou lésion ouverte.",
+      "treatmentPrinciples": "Antibiotiques adaptés ; chirurgie dans certaines situations."
+    },
+    "MAL33": {
+      "complications": "Valve cardiaque endommagée ; embolie.",
+      "contamination": "Circulation sanguine, puis valve cardiaque.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable ; évolution aiguë ou progressive.",
+      "name": "Endocardite bactérienne",
+      "organsAndSystems": "Cœur et valves cardiaques",
+      "prevention": "Hygiène bucco-dentaire et suivi médical des personnes à risque.",
+      "riskFactors": "Maladie ou prothèse valvulaire ; infection dans l’organisme ; certains gestes invasifs.",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ],
+      "synonyms": [
+        "Endocardite infectieuse bactérienne"
+      ],
+      "transmission": "Bactéries atteignant le cœur par la circulation sanguine à partir d’un autre site.",
+      "treatmentPrinciples": "Antibiotiques adaptés sur une durée prolongée ; chirurgie parfois nécessaire."
+    },
+    "MAL34": {
+      "complications": "Atteinte de la cornée dans certains cas.",
+      "contamination": "Muqueuse de l’œil.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable selon l’agent.",
+      "name": "Conjonctivite bactérienne",
+      "organsAndSystems": "Conjonctive",
+      "prevention": "Hygiène des mains ; éviter de partager le linge ; hygiène des lentilles.",
+      "riskFactors": "Contact avec une personne infectée ; mains contaminées ; lentilles de contact.",
+      "sourceIds": [
+        "SRC59"
+      ],
+      "synonyms": [
+        "Conjonctivite infectieuse bactérienne"
+      ],
+      "transmission": "Contact avec des sécrétions oculaires contaminées ou avec les mains.",
+      "treatmentPrinciples": "Soins oculaires et antibiotiques adaptés si indiqués."
+    },
+    "MAL35": {
+      "complications": "Extension de l’infection, surtout chez les personnes fragiles.",
+      "contamination": "Peau du conduit auditif fragilisée.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Variable.",
+      "name": "Otite externe bactérienne",
+      "organsAndSystems": "Conduit auditif externe",
+      "prevention": "Éviter de blesser le conduit ; protection adaptée en cas d’exposition à l’eau.",
+      "riskFactors": "Baignades ; humidité dans l’oreille ; petites lésions du conduit.",
+      "sourceIds": [
+        "SRC60"
+      ],
+      "synonyms": [
+        "Otite du nageur"
+      ],
+      "transmission": "Bactéries déjà présentes ou introduites dans le conduit auditif.",
+      "treatmentPrinciples": "Soins locaux et antibiotiques adaptés selon la situation."
+    },
+    "MAL36": {
+      "complications": "Abcès de la prostate ; infection généralisée.",
+      "contamination": "Voies urinaires ; mécanisme exact variable.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Pas de durée unique.",
+      "name": "Prostatite bactérienne",
+      "organsAndSystems": "Prostate",
+      "prevention": "Prévention et suivi des infections urinaires.",
+      "riskFactors": "Infection urinaire ; anomalies des voies urinaires ; gestes médicaux urinaires.",
+      "sourceIds": [
+        "SRC61"
+      ],
+      "synonyms": [
+        "Prostatite aiguë bactérienne"
+      ],
+      "transmission": "Bactéries responsables d’infections urinaires.",
+      "treatmentPrinciples": "Antibiotiques adaptés ; prise en charge des complications."
+    },
+    "MAL37": {
+      "complications": "Abcès de la gorge ; complications inflammatoires possibles.",
+      "contamination": "Muqueuse de la gorge.",
+      "geographicDistribution": "Mondiale",
+      "incubation": "Habituellement 1 à 4 jours.",
+      "name": "Scarlatine",
+      "organsAndSystems": "Gorge et peau",
+      "prevention": "Hygiène des mains et gestes barrières.",
+      "riskFactors": "Enfants d’âge scolaire ; contact avec une personne infectée.",
+      "sourceIds": [
+        "SRC62",
+        "SRC20"
+      ],
+      "synonyms": [],
+      "transmission": "Contact rapproché ; sécrétions respiratoires.",
+      "treatmentPrinciples": "Antibiotiques adaptés."
+    },
+    "MAL38": {
+      "complications": "Infection prolongée ; atteintes articulaires ou d’autres organes.",
+      "contamination": "Voie digestive ou contact d’exposition.",
+      "geographicDistribution": "Mondiale ; surtout régions où la brucellose animale reste présente.",
+      "incubation": "Variable : d’environ une semaine à plusieurs mois.",
+      "name": "Brucellose",
+      "organsAndSystems": "Plusieurs organes",
+      "prevention": "Contrôle vétérinaire, protection professionnelle ; produits alimentaires sûrs.",
+      "riskFactors": "Contact professionnel avec les animaux ; produits laitiers non pasteurisés provenant de zones concernées.",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ],
+      "synonyms": [],
+      "transmission": "Contact avec des animaux infectés ou consommation de produits animaux contaminés.",
+      "treatmentPrinciples": "Association d’antibiotiques sous suivi spécialisé."
+    },
+    "MAL39": {
+      "complications": "Atteintes rénales, hépatiques et parfois d’autres organes.",
+      "contamination": "Peau lésée ou muqueuses.",
+      "geographicDistribution": "Mondiale ; plus fréquente en zones tropicales et humides.",
+      "incubation": "Souvent 5 à 14 jours.",
+      "name": "Leptospirose",
+      "organsAndSystems": "Plusieurs organes ; reins et foie notamment",
+      "prevention": "Protection lors des activités exposées et lutte contre les risques sanitaires.",
+      "riskFactors": "Activités en eau douce ou zones boueuses ; exposition professionnelle ; inondations.",
+      "sourceIds": [
+        "SRC65"
+      ],
+      "synonyms": [],
+      "transmission": "Exposition à un environnement souillé par les urines d’animaux infectés.",
+      "treatmentPrinciples": "Antibiotiques adaptés et soins spécialisés si forme grave."
+    },
+    "MAL40": {
+      "complications": "Paralysie des muscles respiratoires.",
+      "contamination": "Voie digestive dans la forme alimentaire.",
+      "geographicDistribution": "Mondiale ; maladie rare.",
+      "incubation": "Variable, généralement de quelques heures à quelques jours.",
+      "name": "Botulisme",
+      "organsAndSystems": "Système nerveux et muscles",
+      "prevention": "Respect des règles de sécurité alimentaire.",
+      "riskFactors": "Consommation d’aliments mal conservés.",
+      "sourceIds": [
+        "SRC66"
+      ],
+      "synonyms": [
+        "Botulisme alimentaire"
+      ],
+      "transmission": "Consommation d’un aliment contaminé par la toxine ; pas de transmission entre personnes.",
+      "treatmentPrinciples": "Prise en charge hospitalière urgente, antitoxine et soutien respiratoire si nécessaire."
+    }
+  },
+  "exams": {
+    "EXA01": {
+      "category": "imaging",
+      "name": "Radiographie thoracique",
+      "objective": "Visualiser les poumons."
+    },
+    "EXA02": {
+      "category": "microbiology",
+      "name": "Analyse microbiologique des sécrétions respiratoires",
+      "objective": "Rechercher un agent infectieux."
+    },
+    "EXA03": {
+      "category": "microbiology",
+      "name": "Hémoculture",
+      "objective": "Rechercher une bactérie dans le sang."
+    },
+    "EXA04": {
+      "category": "clinical",
+      "name": "Examen clinique",
+      "objective": "Observer les signes, interroger le patient."
+    },
+    "EXA05": {
+      "category": "biochemistry",
+      "name": "Bandelette urinaire",
+      "objective": "Rechercher des indices d’infection dans les urines."
+    },
+    "EXA06": {
+      "category": "microbiology",
+      "name": "ECBU (examen cytobactériologique des urines)",
+      "objective": "Rechercher des cellules et bactéries dans les urines ; le résultat s’interprète avec les manifestations du patient."
+    },
+    "EXA07": {
+      "category": "imaging",
+      "name": "Échographie rénale",
+      "objective": "Visualiser les reins et les voies urinaires."
+    },
+    "EXA08": {
+      "category": "microbiology",
+      "name": "Antibiogramme",
+      "objective": "Évaluer la sensibilité d’une bactérie à plusieurs antibiotiques."
+    },
+    "EXA09": {
+      "category": "imaging",
+      "name": "Scanner",
+      "objective": "Produire des images en coupe d’une partie du corps."
+    },
+    "EXA10": {
+      "category": "clinical",
+      "name": "Otoscopie",
+      "objective": "Observer le conduit auditif et le tympan."
+    },
+    "EXA11": {
+      "category": "immunology",
+      "name": "Test rapide angine",
+      "objective": "Rechercher un antigène du streptocoque A."
+    },
+    "EXA12": {
+      "category": "microbiology",
+      "name": "Recherche microbiologique spécialisée",
+      "objective": "Recherche d’un agent infectieux par un laboratoire habilité."
+    },
+    "EXA13": {
+      "category": "immunology",
+      "name": "Recherche d’antigènes urinaires",
+      "objective": "Rechercher dans les urines des éléments caractéristiques d’un agent infectieux."
+    },
+    "EXA14": {
+      "category": "biology",
+      "name": "Analyse sanguine",
+      "objective": "Rechercher des indices d’inflammation ou de dysfonctionnement."
+    },
+    "EXA15": {
+      "category": "microbiology",
+      "name": "Analyse microbiologique de lésion",
+      "objective": "Rechercher un agent infectieux associé à une lésion."
+    },
+    "EXA16": {
+      "category": "microbiology",
+      "name": "Analyse microbiologique des selles",
+      "objective": "Rechercher un agent infectieux dans les selles."
+    },
+    "EXA17": {
+      "category": "biology",
+      "name": "Recherche de toxines dans les selles",
+      "objective": "Rechercher des toxines bactériennes dans les selles."
+    },
+    "EXA18": {
+      "category": "biochemistry",
+      "name": "Test respiratoire à l’urée",
+      "objective": "Rechercher indirectement une activité de la bactérie H. pylori."
+    },
+    "EXA19": {
+      "category": "immunology",
+      "name": "Recherche d’antigènes dans les selles",
+      "objective": "Rechercher des éléments caractéristiques d’un agent infectieux dans les selles."
+    },
+    "EXA20": {
+      "category": "endoscopy",
+      "name": "Endoscopie digestive",
+      "objective": "Observer l’intérieur du tube digestif."
+    },
+    "EXA21": {
+      "category": "immunology",
+      "name": "Sérologie",
+      "objective": "Rechercher des anticorps dirigés contre un agent infectieux."
+    },
+    "EXA22": {
+      "category": "biology",
+      "name": "Analyse du liquide cérébrospinal",
+      "objective": "Examiner le liquide entourant le système nerveux central."
+    },
+    "EXA23": {
+      "category": "biology",
+      "name": "Analyse du liquide articulaire",
+      "objective": "Rechercher des signes d’infection dans le liquide d’une articulation."
+    },
+    "EXA24": {
+      "category": "imaging",
+      "name": "IRM",
+      "objective": "Créer des images détaillées des tissus du corps."
+    },
+    "EXA25": {
+      "category": "imaging",
+      "name": "Échocardiographie",
+      "objective": "Observer le cœur et ses valves par ultrasons."
+    },
+    "EXA26": {
+      "category": "biology",
+      "name": "Recherche de toxine spécialisée",
+      "objective": "Recherche de toxine par un laboratoire habilité."
+    }
+  },
+  "manifestations": {
+    "SYM01": {
+      "category": "observableSign",
+      "description": "Température corporelle élevée.",
+      "name": "Fièvre",
+      "valueType": "boolean"
+    },
+    "SYM02": {
+      "category": "observableSign",
+      "description": "Expiration brusque, souvent réflexe ; la toux peut être observée ou rapportée.",
+      "name": "Toux",
+      "valueType": "boolean"
+    },
+    "SYM03": {
+      "category": "reportedSymptom",
+      "description": "Sensation de manquer d’air.",
+      "name": "Essoufflement",
+      "valueType": "boolean"
+    },
+    "SYM04": {
+      "category": "reportedSymptom",
+      "description": "Tremblements accompagnés d’une sensation de froid.",
+      "name": "Frissons",
+      "valueType": "boolean"
+    },
+    "SYM05": {
+      "category": "reportedSymptom",
+      "description": "Douleur dans la poitrine.",
+      "name": "Douleur thoracique",
+      "valueType": "boolean"
+    },
+    "SYM06": {
+      "category": "reportedSymptom",
+      "description": "Sensation de faiblesse ou d’inconfort.",
+      "name": "Malaise général",
+      "valueType": "boolean"
+    },
+    "SYM07": {
+      "category": "reportedSymptom",
+      "description": "Douleur au niveau de la tête.",
+      "name": "Maux de tête",
+      "valueType": "boolean"
+    },
+    "SYM08": {
+      "category": "reportedSymptom",
+      "description": "Sensation de vouloir vomir.",
+      "name": "Nausées",
+      "valueType": "boolean"
+    },
+    "SYM09": {
+      "category": "observableSign",
+      "description": "Expulsion du contenu de l’estomac.",
+      "name": "Vomissements",
+      "valueType": "boolean"
+    },
+    "SYM10": {
+      "category": "reportedSymptom",
+      "description": "Douleur dans le bas du dos, parfois d’un seul côté.",
+      "name": "Douleur lombaire",
+      "valueType": "boolean"
+    },
+    "SYM11": {
+      "category": "reportedSymptom",
+      "description": "Douleur ou brûlure en urinant.",
+      "name": "Brûlures urinaires",
+      "valueType": "boolean"
+    },
+    "SYM12": {
+      "category": "reportedSymptom",
+      "description": "Besoin d’uriner plus souvent que d’habitude.",
+      "name": "Envies fréquentes d’uriner",
+      "valueType": "boolean"
+    },
+    "SYM13": {
+      "category": "observableSign",
+      "description": "Difficulté à ouvrir la bouche à cause de muscles contractés.",
+      "name": "Trismus",
+      "valueType": "boolean"
+    },
+    "SYM14": {
+      "category": "observableSign",
+      "description": "Contractions musculaires involontaires et douloureuses.",
+      "name": "Spasmes musculaires douloureux",
+      "valueType": "boolean"
+    },
+    "SYM15": {
+      "category": "observableSign",
+      "description": "Muscles contractés et difficiles à détendre.",
+      "name": "Raideur musculaire",
+      "valueType": "boolean"
+    },
+    "SYM16": {
+      "category": "reportedSymptom",
+      "description": "Gêne lors de la déglutition.",
+      "name": "Difficulté à avaler",
+      "valueType": "boolean"
+    },
+    "SYM17": {
+      "category": "observableSign",
+      "description": "Difficulté à comprendre ou à s’orienter.",
+      "name": "Confusion",
+      "valueType": "boolean"
+    },
+    "SYM18": {
+      "category": "measurement",
+      "description": "Mesure de la température du corps.",
+      "name": "Température corporelle",
+      "unit": "°C",
+      "valueType": "number"
+    },
+    "SYM19": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie autour du nez, du front ou des joues.",
+      "name": "Douleur du visage",
+      "valueType": "boolean"
+    },
+    "SYM20": {
+      "category": "reportedSymptom",
+      "description": "Difficulté à respirer par le nez.",
+      "name": "Nez bouché",
+      "valueType": "boolean"
+    },
+    "SYM21": {
+      "category": "observableSign",
+      "description": "Liquide ou mucus s’écoulant du nez.",
+      "name": "Écoulement nasal",
+      "valueType": "boolean"
+    },
+    "SYM22": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie dans une oreille.",
+      "name": "Douleur de l’oreille",
+      "valueType": "boolean"
+    },
+    "SYM23": {
+      "category": "reportedSymptom",
+      "description": "Difficulté à entendre comme habituellement.",
+      "name": "Diminution de l’audition",
+      "valueType": "boolean"
+    },
+    "SYM24": {
+      "category": "observableSign",
+      "description": "Liquide s’écoulant du conduit auditif.",
+      "name": "Écoulement de l’oreille",
+      "valueType": "boolean"
+    },
+    "SYM25": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie au fond de la gorge.",
+      "name": "Mal de gorge",
+      "valueType": "boolean"
+    },
+    "SYM26": {
+      "category": "observableSign",
+      "description": "Inflammation visible des amygdales.",
+      "name": "Amygdales rouges ou gonflées",
+      "valueType": "boolean"
+    },
+    "SYM27": {
+      "category": "observableSign",
+      "description": "Augmentation du volume des ganglions lymphatiques du cou.",
+      "name": "Ganglions du cou gonflés",
+      "valueType": "boolean"
+    },
+    "SYM28": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie au niveau du ventre.",
+      "name": "Douleur abdominale",
+      "valueType": "boolean"
+    },
+    "SYM29": {
+      "category": "reportedSymptom",
+      "description": "Accès répétés de toux rapprochés.",
+      "name": "Quintes de toux",
+      "valueType": "boolean"
+    },
+    "SYM30": {
+      "category": "reportedSymptom",
+      "description": "Sensation de manque d’énergie.",
+      "name": "Fatigue",
+      "valueType": "boolean"
+    },
+    "SYM31": {
+      "category": "observableSign",
+      "description": "Enduit épais visible au fond de la gorge.",
+      "name": "Membrane grisâtre dans la gorge",
+      "valueType": "boolean"
+    },
+    "SYM32": {
+      "category": "reportedSymptom",
+      "description": "Toux qui persiste dans le temps.",
+      "name": "Toux prolongée",
+      "valueType": "boolean"
+    },
+    "SYM33": {
+      "category": "observableSign",
+      "description": "Diminution involontaire de la masse corporelle.",
+      "name": "Perte de poids",
+      "valueType": "boolean"
+    },
+    "SYM34": {
+      "category": "reportedSymptom",
+      "description": "Transpiration excessive pendant le sommeil.",
+      "name": "Sueurs nocturnes",
+      "valueType": "boolean"
+    },
+    "SYM35": {
+      "category": "observableSign",
+      "description": "Présence de sang dans les sécrétions expectorées.",
+      "name": "Crachats sanglants",
+      "valueType": "boolean"
+    },
+    "SYM36": {
+      "category": "reportedSymptom",
+      "description": "Diminution de l’envie de manger.",
+      "name": "Perte d’appétit",
+      "valueType": "boolean"
+    },
+    "SYM37": {
+      "category": "reportedSymptom",
+      "description": "Douleurs ressenties dans les muscles.",
+      "name": "Douleurs musculaires",
+      "valueType": "boolean"
+    },
+    "SYM38": {
+      "category": "reportedSymptom",
+      "description": "Selles anormalement liquides et/ou fréquentes.",
+      "name": "Diarrhée",
+      "valueType": "boolean"
+    },
+    "SYM39": {
+      "category": "observableSign",
+      "description": "Zone de peau rouge.",
+      "name": "Rougeur cutanée localisée",
+      "valueType": "boolean"
+    },
+    "SYM40": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie au niveau de la peau.",
+      "name": "Douleur cutanée",
+      "valueType": "boolean"
+    },
+    "SYM41": {
+      "category": "observableSign",
+      "description": "Zone du corps anormalement chaude au toucher.",
+      "name": "Chaleur locale",
+      "valueType": "boolean"
+    },
+    "SYM42": {
+      "category": "observableSign",
+      "description": "Augmentation de volume d’une zone du corps.",
+      "name": "Gonflement local",
+      "valueType": "boolean"
+    },
+    "SYM43": {
+      "category": "observableSign",
+      "description": "Dépôts secs jaunâtres sur une lésion cutanée.",
+      "name": "Croûtes jaunâtres",
+      "valueType": "boolean"
+    },
+    "SYM44": {
+      "category": "observableSign",
+      "description": "Petites cloques contenant du liquide.",
+      "name": "Lésions cutanées en vésicules",
+      "valueType": "boolean"
+    },
+    "SYM45": {
+      "category": "reportedSymptom",
+      "description": "Sensation qui donne envie de se gratter.",
+      "name": "Démangeaisons",
+      "valueType": "boolean"
+    },
+    "SYM46": {
+      "category": "observableSign",
+      "description": "Présence d’un liquide épais associé à une inflammation.",
+      "name": "Présence de pus",
+      "valueType": "boolean"
+    },
+    "SYM47": {
+      "category": "reportedSymptom",
+      "description": "Selles très liquides.",
+      "name": "Diarrhée aqueuse",
+      "valueType": "boolean"
+    },
+    "SYM48": {
+      "category": "observableSign",
+      "description": "Perte excessive d’eau par l’organisme.",
+      "name": "Déshydratation",
+      "valueType": "boolean"
+    },
+    "SYM49": {
+      "category": "observableSign",
+      "description": "Présence visible de sang dans les selles.",
+      "name": "Sang dans les selles",
+      "valueType": "boolean"
+    },
+    "SYM50": {
+      "category": "observableSign",
+      "description": "Température corporelle élevée qui persiste.",
+      "name": "Fièvre prolongée",
+      "valueType": "boolean"
+    },
+    "SYM51": {
+      "category": "reportedSymptom",
+      "description": "Selles difficiles ou moins fréquentes que d’habitude.",
+      "name": "Constipation",
+      "valueType": "boolean"
+    },
+    "SYM52": {
+      "category": "observableSign",
+      "description": "Apparition de lésions ou plaques sur la peau.",
+      "name": "Éruption cutanée",
+      "valueType": "boolean"
+    },
+    "SYM53": {
+      "category": "reportedSymptom",
+      "description": "Sensation de ventre gonflé.",
+      "name": "Ballonnements",
+      "valueType": "boolean"
+    },
+    "SYM54": {
+      "category": "reportedSymptom",
+      "description": "Besoin soudain et difficile à différer d’uriner.",
+      "name": "Envie urgente d’uriner",
+      "valueType": "boolean"
+    },
+    "SYM55": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie sous le nombril.",
+      "name": "Douleur du bas-ventre",
+      "valueType": "boolean"
+    },
+    "SYM56": {
+      "category": "observableSign",
+      "description": "Présence de sang dans l’urine.",
+      "name": "Sang dans les urines",
+      "valueType": "boolean"
+    },
+    "SYM57": {
+      "category": "observableSign",
+      "description": "Petite plaie de peau ou muqueuse sans douleur.",
+      "name": "Ulcération indolore",
+      "valueType": "boolean"
+    },
+    "SYM58": {
+      "category": "observableSign",
+      "description": "Augmentation de volume de ganglions lymphatiques.",
+      "name": "Ganglions gonflés",
+      "valueType": "boolean"
+    },
+    "SYM59": {
+      "category": "observableSign",
+      "description": "Écoulement inhabituel provenant de l’urètre.",
+      "name": "Écoulement urétral",
+      "valueType": "boolean"
+    },
+    "SYM60": {
+      "category": "observableSign",
+      "description": "Sécrétions vaginales d’aspect ou quantité inhabituels.",
+      "name": "Pertes vaginales inhabituelles",
+      "valueType": "boolean"
+    },
+    "SYM61": {
+      "category": "observableSign",
+      "description": "Difficulté à mobiliser le cou.",
+      "name": "Raideur de la nuque",
+      "valueType": "boolean"
+    },
+    "SYM62": {
+      "category": "reportedSymptom",
+      "description": "Sensibilité inhabituelle à la lumière.",
+      "name": "Gêne à la lumière",
+      "valueType": "boolean"
+    },
+    "SYM63": {
+      "category": "observableSign",
+      "description": "Contractions involontaires liées à une activité cérébrale anormale.",
+      "name": "Convulsions",
+      "valueType": "boolean"
+    },
+    "SYM64": {
+      "category": "observableSign",
+      "description": "Perte profonde de conscience.",
+      "name": "Coma",
+      "valueType": "boolean"
+    },
+    "SYM65": {
+      "category": "observableSign",
+      "description": "Plaque rouge qui s’étend progressivement après une morsure de tique.",
+      "name": "Érythème migrant",
+      "valueType": "boolean"
+    },
+    "SYM66": {
+      "category": "reportedSymptom",
+      "description": "Douleur d’une articulation.",
+      "name": "Douleur articulaire",
+      "valueType": "boolean"
+    },
+    "SYM67": {
+      "category": "observableSign",
+      "description": "Ganglions lymphatiques augmentés de volume et sensibles.",
+      "name": "Ganglions gonflés douloureux",
+      "valueType": "boolean"
+    },
+    "SYM68": {
+      "category": "observableSign",
+      "description": "Lésion de la peau dont le centre devient sombre.",
+      "name": "Lésion cutanée à croûte noire",
+      "valueType": "boolean"
+    },
+    "SYM69": {
+      "category": "observableSign",
+      "description": "Zones cutanées modifiées où le toucher est moins bien perçu.",
+      "name": "Taches cutanées avec perte de sensibilité",
+      "valueType": "boolean"
+    },
+    "SYM70": {
+      "category": "reportedSymptom",
+      "description": "Diminution de la perception du toucher ou de la douleur.",
+      "name": "Perte de sensibilité",
+      "valueType": "boolean"
+    },
+    "SYM71": {
+      "category": "reportedSymptom",
+      "description": "Diminution de la force des muscles.",
+      "name": "Faiblesse musculaire",
+      "valueType": "boolean"
+    },
+    "SYM72": {
+      "category": "observableSign",
+      "description": "Augmentation du volume d’une articulation.",
+      "name": "Gonflement articulaire",
+      "valueType": "boolean"
+    },
+    "SYM73": {
+      "category": "observableSign",
+      "description": "Rougeur de la peau au niveau d’une articulation.",
+      "name": "Rougeur articulaire",
+      "valueType": "boolean"
+    },
+    "SYM74": {
+      "category": "reportedSymptom",
+      "description": "Mobilité d’une articulation diminuée.",
+      "name": "Difficulté à bouger une articulation",
+      "valueType": "boolean"
+    },
+    "SYM75": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie dans un os.",
+      "name": "Douleur osseuse",
+      "valueType": "boolean"
+    },
+    "SYM76": {
+      "category": "observableSign",
+      "description": "Bruit cardiaque inhabituel entendu à l’auscultation.",
+      "name": "Souffle cardiaque",
+      "valueType": "boolean"
+    },
+    "SYM77": {
+      "category": "observableSign",
+      "description": "Cœur qui bat plus rapidement que d’habitude.",
+      "name": "Rythme cardiaque accéléré",
+      "valueType": "boolean"
+    },
+    "SYM78": {
+      "category": "observableSign",
+      "description": "Rougeur visible de l’œil.",
+      "name": "Œil rouge",
+      "valueType": "boolean"
+    },
+    "SYM79": {
+      "category": "observableSign",
+      "description": "Sécrétions inhabituelles au niveau de l’œil.",
+      "name": "Écoulement oculaire",
+      "valueType": "boolean"
+    },
+    "SYM80": {
+      "category": "reportedSymptom",
+      "description": "Sensation d’inconfort ou de brûlure dans l’œil.",
+      "name": "Irritation oculaire",
+      "valueType": "boolean"
+    },
+    "SYM81": {
+      "category": "observableSign",
+      "description": "Écoulement excessif de larmes.",
+      "name": "Larmoiement",
+      "valueType": "boolean"
+    },
+    "SYM82": {
+      "category": "reportedSymptom",
+      "description": "Douleur ressentie dans la région située entre les organes génitaux et l’anus.",
+      "name": "Douleur du périnée",
+      "valueType": "boolean"
+    },
+    "SYM83": {
+      "category": "reportedSymptom",
+      "description": "Difficulté à évacuer l’urine.",
+      "name": "Difficulté à uriner",
+      "valueType": "boolean"
+    },
+    "SYM84": {
+      "category": "observableSign",
+      "description": "Coloration jaune de la peau ou du blanc des yeux.",
+      "name": "Jaunisse",
+      "valueType": "boolean"
+    },
+    "SYM85": {
+      "category": "reportedSymptom",
+      "description": "Difficulté à voir nettement.",
+      "name": "Vision trouble",
+      "valueType": "boolean"
+    },
+    "SYM86": {
+      "category": "reportedSymptom",
+      "description": "Sensation de bouche insuffisamment humide.",
+      "name": "Bouche sèche",
+      "valueType": "boolean"
+    },
+    "SYM87": {
+      "category": "reportedSymptom",
+      "description": "Sensation de rotation ou d’instabilité.",
+      "name": "Vertiges",
+      "valueType": "boolean"
+    },
+    "SYM88": {
+      "category": "reportedSymptom",
+      "description": "Difficulté à articuler les mots.",
+      "name": "Difficulté à parler",
+      "valueType": "boolean"
+    }
+  },
+  "metadata": {
+    "schemaVersion": "1.0",
+    "sourceFiles": [
+      {
+        "name": "Dr_Maison_Encyclopedie.xlsx",
+        "sha256": "A5FEA3D4D29ED1C90B66DFBB4630EDC0892A71044410674119357E7E1DC968EF"
+      }
+    ]
+  },
+  "sources": {
+    "SRC01": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Pneumonie : définition et facteurs de risque",
+      "url": "https://www.ameli.fr/assure/sante/themes/pneumonie/definition-facteurs-risque"
+    },
+    "SRC02": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Pneumonie : symptômes, diagnostic et évolution",
+      "url": "https://www.ameli.fr/assure/sante/themes/pneumonie/symptomes-diagnostic-evolution"
+    },
+    "SRC03": {
+      "accessedOn": "2026-12-23",
+      "organization": "Manuels MSD",
+      "title": "Pneumonie communautaire",
+      "url": "https://www.msdmanuals.com/fr/accueil/troubles-pulmonaires-et-des-voies-a%C3%A9riennes/pneumonie/pneumonie-communautaire"
+    },
+    "SRC04": {
+      "accessedOn": "2026-12-23",
+      "organization": "CDC",
+      "title": "Pink Book : pneumococcal disease",
+      "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-17-pneumococcal-disease.html"
+    },
+    "SRC05": {
+      "accessedOn": "2026-12-23",
+      "organization": "CDC",
+      "title": "Clinical features of pneumococcal disease",
+      "url": "https://www.cdc.gov/pneumococcal/hcp/clinical-signs/index.html"
+    },
+    "SRC06": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Comprendre la pyélonéphrite aiguë",
+      "url": "https://www.ameli.fr/node/1141"
+    },
+    "SRC07": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Pyélonéphrite : symptômes et diagnostic",
+      "url": "https://www.ameli.fr/assure/sante/themes/pyelonephrite/symptomes-diagnostic"
+    },
+    "SRC08": {
+      "accessedOn": "2026-12-23",
+      "organization": "Manuels MSD",
+      "title": "Infection des reins",
+      "url": "https://www.msdmanuals.com/fr/accueil/infections/infections-des-voies-urinaires-ivu/infection-des-reins"
+    },
+    "SRC09": {
+      "accessedOn": "2026-12-23",
+      "organization": "AAFP",
+      "title": "Acute pyelonephritis in adults: rapid evidence review",
+      "url": "https://www.aafp.org/afp/2020/0801/p173"
+    },
+    "SRC10": {
+      "accessedOn": "2026-12-23",
+      "organization": "Manuels MSD",
+      "title": "Infections bactériennes des voies urinaires",
+      "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-urinaires/infections-bact%C3%A9riennes-des-voies-urinaires"
+    },
+    "SRC11": {
+      "accessedOn": "2026-12-23",
+      "organization": "OMS",
+      "title": "Tétanos : principaux repères",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tetanus"
+    },
+    "SRC12": {
+      "accessedOn": "2026-12-23",
+      "organization": "OMS",
+      "title": "Tétanos non néonatal : normes de surveillance",
+      "url": "https://www.who.int/fr/publications/m/item/vaccine-preventable-diseases-surveillance-standards-non-neonatal-tetanus"
+    },
+    "SRC13": {
+      "accessedOn": "2026-12-23",
+      "organization": "CDC",
+      "title": "Clinical features of tetanus",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-signs/index.html"
+    },
+    "SRC14": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Réduire le risque d’infection urinaire",
+      "url": "https://www.ameli.fr/assure/sante/themes/pyelonephrite/reduire-risque-infection-urinaire"
+    },
+    "SRC15": {
+      "accessedOn": "2026-12-23",
+      "organization": "Assurance maladie",
+      "title": "Pneumonie : prévention et vaccination",
+      "url": "https://www.ameli.fr/assure/sante/themes/pneumonie/mesures-hygiene-vaccination"
+    },
+    "SRC16": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Sinusite",
+      "url": "https://www.msdmanuals.com/fr/professional/affections-de-l-oreille%2C-du-nez-et-de-la-gorge/pathologies-du-nez-et-des-sinus/sinusite?media=print"
+    },
+    "SRC17": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Reconnaître une sinusite aiguë",
+      "url": "https://www.ameli.fr/assure/sante/themes/sinusite/reconnaitre-sinusite-aigue"
+    },
+    "SRC18": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Otite moyenne (aiguë)",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-orl/pathologies-de-l-oreille-moyenne-et-du-tympan/otite-moyenne-aigu%C3%AB"
+    },
+    "SRC19": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Définition, symptômes et diagnostic de l'angine",
+      "url": "https://www.ameli.fr/assure/sante/themes/angine/definition-symptomes-diagnostic"
+    },
+    "SRC20": {
+      "accessedOn": "2026-12-24",
+      "organization": "CDC",
+      "title": "Clinical Guidance for Group A Streptococcal Pharyngitis | Group A Strep | CDC",
+      "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+    },
+    "SRC21": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Coqueluche : définition, transmission et symptômes",
+      "url": "https://www.ameli.fr/assure/sante/themes/coqueluche/definition-transmission-symptomes"
+    },
+    "SRC22": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Diphtérie",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diphtheria"
+    },
+    "SRC23": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Tuberculose",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tuberculosis"
+    },
+    "SRC24": {
+      "accessedOn": "2026-12-24",
+      "organization": "Santé publique France",
+      "title": "La maladie",
+      "url": "https://www.santepubliquefrance.fr/legionellose/la-maladie"
+    },
+    "SRC25": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Légionellose",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/legionellosis"
+    },
+    "SRC26": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Reconnaître un érysipèle",
+      "url": "https://www.ameli.fr/assure/sante/themes/erysipele/definition-symptomes-evolution"
+    },
+    "SRC27": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Cellulite",
+      "url": "https://www.msdmanuals.com/fr/accueil/troubles-cutan%C3%A9s/infections-bact%C3%A9riennes-de-la-peau/cellulite"
+    },
+    "SRC28": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Reconnaître l'impétigo",
+      "url": "https://www.ameli.fr/assure/sante/themes/impetigo/reconnaitre-impetigo"
+    },
+    "SRC29": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Folliculite et abcès cutanés",
+      "url": "https://www.msdmanuals.com/fr/accueil/infections/infections-bact%C3%A9riennes-de-la-peau/folliculite-et-abc%C3%A8s-cutan%C3%A9s"
+    },
+    "SRC30": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Abcès cutané",
+      "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-cutan%C3%A9es-bact%C3%A9riennes/abc%C3%A8s-cutan%C3%A9?autoredirectid=43931&client=vin"
+    },
+    "SRC31": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Salmonella (infections à, non typhiques)",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/salmonella-%28non-typhoidal%29"
+    },
+    "SRC32": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Listériose",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/listeriosis"
+    },
+    "SRC33": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Choléra",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/cholera"
+    },
+    "SRC34": {
+      "accessedOn": "2026-12-24",
+      "organization": "Institut Pasteur",
+      "title": "Shigellose : symptômes, traitement, prévention",
+      "url": "https://www.pasteur.fr/fr/votre-sante/comprendre-les-maladies/les-maladies-de-z/shigellose"
+    },
+    "SRC35": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Fièvre typhoïde",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/typhoid"
+    },
+    "SRC36": {
+      "accessedOn": "2026-12-24",
+      "organization": "CDC",
+      "title": "Typhoid and Paratyphoid Fever — CDC Yellow Book",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html"
+    },
+    "SRC37": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Campylobacter",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/campylobacter"
+    },
+    "SRC38": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Infection par Clostridioides difficile",
+      "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/bact%C3%A9ries-ana%C3%A9robies/infection-par-clostridioides-difficile"
+    },
+    "SRC39": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Infection par Helicobacter pylori",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastrite-et-ulc%C3%A8re-gastroduod%C3%A9nal/infection-par-helicobacter-pylori?media=hybrid"
+    },
+    "SRC40": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Cystite (infection urinaire) : symptômes et causes",
+      "url": "https://www.ameli.fr/assure/sante/themes/cystite/reconnaitre-cystite"
+    },
+    "SRC41": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Syphilis﻿",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/syphilis"
+    },
+    "SRC42": {
+      "accessedOn": "2026-12-24",
+      "organization": "CDC",
+      "title": "CDC Laboratory Recommendations for Syphilis Testing, United States, 2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm"
+    },
+    "SRC43": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Gonorrhée (infection à Neisseria gonorrhoeae)",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/gonorrhoea-%28neisseria-gonorrhoeae-infection%29"
+    },
+    "SRC44": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Chlamydiose (infection à Chlamydia)",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/chlamydia"
+    },
+    "SRC45": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Méningite",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/meningitis"
+    },
+    "SRC46": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Morsure de tique et prévention de la maladie de Lyme : que faire ?",
+      "url": "https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-tique-maladie-de-lyme-que-faire"
+    },
+    "SRC47": {
+      "accessedOn": "2026-12-24",
+      "organization": "Institut Pasteur",
+      "title": "Maladie de Lyme — Institut Pasteur",
+      "url": "https://www.pasteur.fr/fr/votre-sante/comprendre-les-maladies/les-maladies-de-z/maladie-de-lyme-borreliose-de-lyme"
+    },
+    "SRC48": {
+      "accessedOn": "2026-12-24",
+      "organization": "Institut Pasteur",
+      "title": "Monoclonal antibodies for identification of Borrelia afzelii — Institut Pasteur",
+      "url": "https://research.pasteur.fr/fr/publication/monoclonal-antibodies-for-identification-of-borrelia-afzelii-sp-nov-associated-with-late-cutaneous-manifestations-of-lyme-borreliosis/"
+    },
+    "SRC49": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Peste",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/plague"
+    },
+    "SRC50": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Maladie du charbon – Zambie",
+      "url": "https://www.who.int/fr//emergencies/disease-outbreak-news/item/2023-DON497"
+    },
+    "SRC51": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Lèpre",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/leprosy"
+    },
+    "SRC52": {
+      "accessedOn": "2026-12-24",
+      "organization": "CDC",
+      "title": "About Leprosy (Hansen’s Disease) — CDC",
+      "url": "https://www.cdc.gov/leprosy/about/"
+    },
+    "SRC53": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Les faits en bref:Arthrite infectieuse",
+      "url": "https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-osseux-articulaires-et-musculaires/infections-de-l-os-et-des-articulations/arthrite-infectieuse?media=hybrid"
+    },
+    "SRC54": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Arthrite septique aiguë",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-musculosquelettiques-et-du-tissu-conjonctif/infections-des-articulations-et-des-os/arthrite-septique-aigu%C3%AB"
+    },
+    "SRC55": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Ostéomyélite",
+      "url": "https://www.msdmanuals.com/fr/accueil/troubles-osseux-articulaires-et-musculaires/infections-de-l-os-et-des-articulations/ost%C3%A9omy%C3%A9lite?media=full"
+    },
+    "SRC56": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Endocardite infectieuse",
+      "url": "https://www.msdmanuals.com/fr/accueil/troubles-cardiaques-et-vasculaires/endocardite/endocardite-infectieuse"
+    },
+    "SRC57": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Endocardite infectieuse",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/endocardite/endocardite-infectieuse"
+    },
+    "SRC58": {
+      "accessedOn": "2026-12-24",
+      "organization": "Publication scientifique",
+      "title": "Epidemiology and antibiotic treatment of infective endocarditis: an update (article scientifique)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1861255/"
+    },
+    "SRC59": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Conjonctivite bactérienne aiguë",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-oculaires/troubles-conjonctivaux-et-scl%C3%A9raux/conjonctivite-bact%C3%A9rienne-aigu%C3%AB?media=print"
+    },
+    "SRC60": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Otite externe (aiguë)",
+      "url": "https://www.msdmanuals.com/fr/professional/affections-de-l-oreille%2C-du-nez-et-de-la-gorge/troubles-de-oreille-externe/otite-externe-aigu%C3%AB"
+    },
+    "SRC61": {
+      "accessedOn": "2026-12-24",
+      "organization": "Manuels MSD",
+      "title": "Prostatite",
+      "url": "https://www.msdmanuals.com/fr/professional/troubles-g%C3%A9nito-urinaires/maladies-b%C3%A9nignes-de-la-prostate/prostatite?media=hybrid"
+    },
+    "SRC62": {
+      "accessedOn": "2026-12-24",
+      "organization": "Assurance maladie",
+      "title": "Scarlatine : définition, transmission et symptômes",
+      "url": "https://www.ameli.fr/assure/sante/themes/scarlatine/definition-symptomes-modes-transmission"
+    },
+    "SRC63": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Brucellose",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/brucellosis"
+    },
+    "SRC64": {
+      "accessedOn": "2026-12-24",
+      "organization": "CDC",
+      "title": "Clinical Overview of Brucellosis — CDC",
+      "url": "https://www.cdc.gov/brucellosis/hcp/clinical-overview/index.html"
+    },
+    "SRC65": {
+      "accessedOn": "2026-12-24",
+      "organization": "Institut Pasteur",
+      "title": "Leptospirose : symptômes, traitement, prévention",
+      "url": "https://www.pasteur.fr/fr/votre-sante/comprendre-les-maladies/les-maladies-de-z/leptospirose?language=fr"
+    },
+    "SRC66": {
+      "accessedOn": "2026-12-24",
+      "organization": "OMS",
+      "title": "Botulisme",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/botulism"
+    }
+  },
+  "species": {
+    "BAC01": {
+      "commonNames": [
+        "Pneumocoque"
+      ],
+      "scientificName": "Streptococcus pneumoniae",
+      "sourceIds": [
+        "SRC01",
+        "SRC02",
+        "SRC03",
+        "SRC04",
+        "SRC05"
+      ]
+    },
+    "BAC02": {
+      "commonNames": [],
+      "scientificName": "Haemophilus influenzae",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ]
+    },
+    "BAC03": {
+      "commonNames": [
+        "Staphylocoque doré"
+      ],
+      "scientificName": "Staphylococcus aureus",
+      "sourceIds": [
+        "SRC03"
+      ]
+    },
+    "BAC04": {
+      "commonNames": [
+        "Mycoplasmoides pneumoniae"
+      ],
+      "scientificName": "Mycoplasma pneumoniae",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ]
+    },
+    "BAC05": {
+      "commonNames": [
+        "Chlamydophila pneumoniae"
+      ],
+      "scientificName": "Chlamydia pneumoniae",
+      "sourceIds": [
+        "SRC03"
+      ]
+    },
+    "BAC06": {
+      "commonNames": [
+        "Légionelle"
+      ],
+      "scientificName": "Legionella pneumophila",
+      "sourceIds": [
+        "SRC01",
+        "SRC03"
+      ]
+    },
+    "BAC07": {
+      "commonNames": [],
+      "scientificName": "Clostridium tetani",
+      "sourceIds": [
+        "SRC11",
+        "SRC12"
+      ]
+    },
+    "BAC08": {
+      "commonNames": [
+        "E. coli"
+      ],
+      "scientificName": "Escherichia coli",
+      "sourceIds": [
+        "SRC06",
+        "SRC09"
+      ]
+    },
+    "BAC09": {
+      "commonNames": [],
+      "scientificName": "Klebsiella pneumoniae",
+      "sourceIds": [
+        "SRC09",
+        "SRC10"
+      ]
+    },
+    "BAC10": {
+      "commonNames": [],
+      "scientificName": "Proteus mirabilis",
+      "sourceIds": [
+        "SRC09",
+        "SRC10"
+      ]
+    },
+    "BAC11": {
+      "commonNames": [],
+      "scientificName": "Moraxella catarrhalis",
+      "sourceIds": [
+        "SRC16",
+        "SRC17",
+        "SRC18",
+        "SRC59"
+      ]
+    },
+    "BAC12": {
+      "commonNames": [
+        "Streptocoque du groupe A"
+      ],
+      "scientificName": "Streptococcus pyogenes",
+      "sourceIds": [
+        "SRC18",
+        "SRC19",
+        "SRC20",
+        "SRC26",
+        "SRC27",
+        "SRC28",
+        "SRC29",
+        "SRC30",
+        "SRC53",
+        "SRC54",
+        "SRC62"
+      ]
+    },
+    "BAC13": {
+      "commonNames": [
+        "Bacille de la coqueluche"
+      ],
+      "scientificName": "Bordetella pertussis",
+      "sourceIds": [
+        "SRC21"
+      ]
+    },
+    "BAC14": {
+      "commonNames": [
+        "Bacille diphtérique"
+      ],
+      "scientificName": "Corynebacterium diphtheriae",
+      "sourceIds": [
+        "SRC22"
+      ]
+    },
+    "BAC15": {
+      "commonNames": [
+        "Bacille de Koch"
+      ],
+      "scientificName": "Mycobacterium tuberculosis",
+      "sourceIds": [
+        "SRC23",
+        "SRC55"
+      ]
+    },
+    "BAC16": {
+      "commonNames": [
+        "Salmonelle"
+      ],
+      "scientificName": "Salmonella enterica",
+      "sourceIds": [
+        "SRC31",
+        "SRC35",
+        "SRC36"
+      ]
+    },
+    "BAC17": {
+      "commonNames": [],
+      "scientificName": "Listeria monocytogenes",
+      "sourceIds": [
+        "SRC32"
+      ]
+    },
+    "BAC18": {
+      "commonNames": [
+        "Vibrion cholérique"
+      ],
+      "scientificName": "Vibrio cholerae",
+      "sourceIds": [
+        "SRC33"
+      ]
+    },
+    "BAC19": {
+      "commonNames": [],
+      "scientificName": "Shigella sonnei",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    "BAC20": {
+      "commonNames": [],
+      "scientificName": "Shigella flexneri",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    "BAC21": {
+      "commonNames": [],
+      "scientificName": "Shigella dysenteriae",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    "BAC22": {
+      "commonNames": [],
+      "scientificName": "Shigella boydii",
+      "sourceIds": [
+        "SRC34"
+      ]
+    },
+    "BAC23": {
+      "commonNames": [],
+      "scientificName": "Campylobacter jejuni",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    "BAC24": {
+      "commonNames": [],
+      "scientificName": "Campylobacter coli",
+      "sourceIds": [
+        "SRC37"
+      ]
+    },
+    "BAC25": {
+      "commonNames": [
+        "C. difficile",
+        "Clostridium difficile"
+      ],
+      "scientificName": "Clostridioides difficile",
+      "sourceIds": [
+        "SRC38"
+      ]
+    },
+    "BAC26": {
+      "commonNames": [
+        "H. pylori"
+      ],
+      "scientificName": "Helicobacter pylori",
+      "sourceIds": [
+        "SRC39"
+      ]
+    },
+    "BAC27": {
+      "commonNames": [],
+      "scientificName": "Staphylococcus saprophyticus",
+      "sourceIds": [
+        "SRC40",
+        "SRC10"
+      ]
+    },
+    "BAC28": {
+      "commonNames": [
+        "Tréponème pâle"
+      ],
+      "scientificName": "Treponema pallidum",
+      "sourceIds": [
+        "SRC41",
+        "SRC42"
+      ]
+    },
+    "BAC29": {
+      "commonNames": [
+        "Gonocoque"
+      ],
+      "scientificName": "Neisseria gonorrhoeae",
+      "sourceIds": [
+        "SRC43",
+        "SRC53",
+        "SRC54",
+        "SRC59"
+      ]
+    },
+    "BAC30": {
+      "commonNames": [],
+      "scientificName": "Chlamydia trachomatis",
+      "sourceIds": [
+        "SRC44",
+        "SRC59"
+      ]
+    },
+    "BAC31": {
+      "commonNames": [
+        "Méningocoque"
+      ],
+      "scientificName": "Neisseria meningitidis",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    "BAC32": {
+      "commonNames": [
+        "Streptocoque du groupe B"
+      ],
+      "scientificName": "Streptococcus agalactiae",
+      "sourceIds": [
+        "SRC45",
+        "SRC04"
+      ]
+    },
+    "BAC33": {
+      "commonNames": [],
+      "scientificName": "Borrelia burgdorferi",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    "BAC34": {
+      "commonNames": [],
+      "scientificName": "Borrelia afzelii",
+      "sourceIds": [
+        "SRC46",
+        "SRC47",
+        "SRC48"
+      ]
+    },
+    "BAC35": {
+      "commonNames": [
+        "Bacille de la peste"
+      ],
+      "scientificName": "Yersinia pestis",
+      "sourceIds": [
+        "SRC49"
+      ]
+    },
+    "BAC36": {
+      "commonNames": [
+        "Bacille du charbon"
+      ],
+      "scientificName": "Bacillus anthracis",
+      "sourceIds": [
+        "SRC50"
+      ]
+    },
+    "BAC37": {
+      "commonNames": [
+        "Bacille de Hansen"
+      ],
+      "scientificName": "Mycobacterium leprae",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    "BAC38": {
+      "commonNames": [],
+      "scientificName": "Mycobacterium lepromatosis",
+      "sourceIds": [
+        "SRC51",
+        "SRC52"
+      ]
+    },
+    "BAC39": {
+      "commonNames": [],
+      "scientificName": "Streptococcus sanguinis",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    "BAC40": {
+      "commonNames": [],
+      "scientificName": "Enterococcus faecalis",
+      "sourceIds": [
+        "SRC56",
+        "SRC57",
+        "SRC58"
+      ]
+    },
+    "BAC41": {
+      "commonNames": [
+        "Bacille pyocyanique"
+      ],
+      "scientificName": "Pseudomonas aeruginosa",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    "BAC42": {
+      "commonNames": [],
+      "scientificName": "Proteus vulgaris",
+      "sourceIds": [
+        "SRC60"
+      ]
+    },
+    "BAC43": {
+      "commonNames": [],
+      "scientificName": "Brucella melitensis",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    "BAC44": {
+      "commonNames": [],
+      "scientificName": "Brucella abortus",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    "BAC45": {
+      "commonNames": [],
+      "scientificName": "Brucella suis",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    "BAC46": {
+      "commonNames": [],
+      "scientificName": "Brucella canis",
+      "sourceIds": [
+        "SRC63",
+        "SRC64"
+      ]
+    },
+    "BAC47": {
+      "commonNames": [],
+      "scientificName": "Leptospira interrogans",
+      "sourceIds": [
+        "SRC65"
+      ]
+    },
+    "BAC48": {
+      "commonNames": [],
+      "scientificName": "Clostridium botulinum",
+      "sourceIds": [
+        "SRC66"
+      ]
+    }
+  }
+}
