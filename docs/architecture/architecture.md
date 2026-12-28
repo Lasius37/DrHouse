@@ -185,8 +185,12 @@ data/
 Les classeurs de conception conservés dans GDD constituent
 les sources de référence.
 
-Les données destinées à l'exécution du jeu seront converties
-en fichiers JSON et contrôlées avant leur intégration.
+Les données destinées à l'exécution du jeu sont converties
+en fichiers JSON par `tools/data/convert_data.py`, puis contrôlées
+par `tools/validation/validate_data.py`.
+
+Le [guide des données](../guides/donnees.md) décrit les sept exports,
+leurs métadonnées, les commandes et les limites des contrôles.
 
 Les données publiées avec le jeu sont accessibles depuis
 le navigateur. Elles ne doivent contenir aucune information
@@ -258,7 +262,13 @@ L'ordre général d'initialisation est le suivant :
 6. Initialisation de BootScene.
 7. Démarrage des autres composants du jeu.
 
-Les étapes postérieures à BootScene seront définies lors
+BootScene charge les cinq JSON du jeu via
+`assets/js/core/DataLoader.js`. Après réussite complète, les données
+sont disponibles dans le registre Phaser sous la clé `gameData`.
+La scène affiche un message de réussite ou d'échec. Les fichiers de
+tests ne sont pas chargés dans le navigateur.
+
+Le lancement des scènes et activités suivantes sera défini lors
 des prochains chantiers.
 
 ## 10. Configuration graphique initiale
@@ -367,3 +377,8 @@ l'architecture cible.
 
 Ils seront implémentés progressivement lors des prochains
 chantiers de développement.
+
+À l'issue de D02.08, la conversion des trois classeurs, la validation
+des sept JSON et le chargement des cinq fichiers du jeu sont également
+opérationnels pour PAT001 v6. Les 17 verdicts sont vérifiés sur les
+données ; les 20 parcours restent à exécuter dans le futur jeu.

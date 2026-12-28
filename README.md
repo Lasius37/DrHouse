@@ -23,6 +23,10 @@ Projet en cours de développement.
 
 Version actuelle : 0.1.0.
 
+Le chantier D02 de structuration et d'intégration des données est
+clôturé techniquement : conversion, validation et chargement de PAT001 v6.
+Les chapitres et le parcours jouable complet restent à développer.
+
 ## Technologies
 
 - HTML5
@@ -67,7 +71,10 @@ http://127.0.0.1:4000/DrMaison/
 
 - [Architecture du projet](docs/architecture/architecture.md)
 - [Décisions techniques initiales](docs/decisions/D01_initialisation.md)
+- [Bilan du chantier D02 — Données](docs/decisions/D02_donnees.md)
+- [Cadrage du chantier D03 — Prototype d'exploration](docs/decisions/D03_exploration.md)
 - [Environnement de développement](docs/guides/environnement.md)
+- [Conversion, validation et chargement des données](docs/guides/donnees.md)
 
 ## Compatibilité
 

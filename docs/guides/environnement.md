@@ -43,8 +43,10 @@ Installer les outils suivants :
 - Bundler.
 - Un environnement de développement adapté.
 
-Python sera nécessaire pour certains futurs outils
-de traitement et de validation des données.
+Python est nécessaire pour les outils de conversion et de validation
+des données du chantier D02. Il n'est pas requis dans le navigateur.
+L'installation de l'environnement virtuel et les commandes sont décrites
+dans le [guide des données](donnees.md).
 
 ### 3.2. Récupération du dépôt
 
