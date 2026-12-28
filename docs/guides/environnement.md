@@ -20,6 +20,10 @@ Versions utilisées à la clôture du chantier D01.
 
 Node.js et npm ne sont pas nécessaires à ce stade.
 
+Depuis D03, Node.js peut être utilisé pour les tests facultatifs de
+logique décrits dans le [guide du prototype](prototype-exploration.md).
+Aucun paquet npm n'est requis ; le jeu et Jekyll fonctionnent sans Node.
+
 Les versions indiquées constituent l'environnement de
 référence et ne correspondent pas nécessairement aux
 versions minimales requises.

@@ -1,4 +1,5 @@
 import { BootScene } from "../scenes/BootScene.js";
+import { HospitalScene } from "../scenes/HospitalScene.js";
 
 // Configuration du moteur graphique
 
@@ -16,5 +17,13 @@ export const PHASER_CONFIG = {
         autoCenter: Phaser.Scale.CENTER_BOTH
     },
 
-    scene: [BootScene]
+    physics: {
+        default: "arcade",
+        arcade: {
+            gravity: { x: 0, y: 0 },
+            debug: false
+        }
+    },
+
+    scene: [BootScene, HospitalScene]
 };

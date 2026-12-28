@@ -29,6 +29,63 @@ body {
     inset: 0;
 }
 
+/* Le dialogue HTML modal est affiché au-dessus du monde Phaser. */
+
+.game-dialogue {
+    pointer-events: auto;
+    width: min(42rem, calc(100vw - 2rem));
+    max-height: calc(100vh - 2rem);
+    overflow: auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 2px solid #64748b;
+    border-radius: 0.75rem;
+    background: #f8fafc;
+    color: #0f172a;
+    font: 1.125rem / 1.6 system-ui, sans-serif;
+}
+
+.game-dialogue::backdrop {
+    background: rgb(15 23 42 / 70%);
+    pointer-events: auto;
+}
+
+.game-dialogue h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.dialogue-progress {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.dialogue-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.dialogue-actions button {
+    padding: 0.65rem 1rem;
+    border: 1px solid #334155;
+    border-radius: 0.35rem;
+    background: #1e293b;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.dialogue-actions button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.dialogue-actions button:focus-visible {
+    outline: 3px solid #0284c7;
+    outline-offset: 3px;
+}
+
 #game-world {
     z-index: 0;
 }

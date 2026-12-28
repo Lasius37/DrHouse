@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dr Maison — Essai de sauvegarde externe</title>
+    <style>
+        body { max-width: 54rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.6 system-ui, sans-serif; color: #172033; }
+        button { padding: .7rem 1rem; margin: .4rem .4rem .4rem 0; font: inherit; cursor: pointer; }
+        button:disabled { cursor: default; }
+        pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; background: #eef2f6; }
+        .notice { padding: 1rem; border-left: .3rem solid #2563eb; background: #eff6ff; }
+    </style>
+    <script type="module" src="./save-access.js"></script>
+</head>
+<body>
+    <h1>D04.01 — Essai de sauvegarde externe</h1>
+    <p class="notice">Choisissez un dossier réservé aux essais. Cette page crée un sous-dossier
+        distinct et des fichiers fictifs non chiffrés. Ils ne sont pas des parties du jeu.
+        Le renommage retire uniquement le fichier provisoire créé par cet essai,
+        après vérification de sa copie.</p>
+    <h2>1. Disponibilité</h2>
+    <p id="capabilities"></p>
+    <h2>2. Écriture et renommage</h2>
+    <p>Exécutez les trois boutons dans l’ordre. Vous pouvez d’abord annuler le choix
+        du dossier pour vérifier que l’essai reste disponible.</p>
+    <button id="create" type="button">Créer un fichier d’essai</button>
+    <button id="update" type="button" disabled>Écrire la révision 2 et relire</button>
+    <button id="rename" type="button" disabled>Vérifier la collision et renommer</button>
+    <h2>3. Reprise après fermeture</h2>
+    <p>Après le renommage, notez l’emplacement indiqué, fermez le navigateur,
+        puis revenez sur cette page. Sélectionnez le fichier PAT001 créé par l’essai.
+        Cette vérification le lit sans demander d’écriture ni le modifier.</p>
+    <button id="read" type="button">Relire un fichier d’essai existant</button>
+    <h2>Résultats</h2>
+    <pre id="results" role="status" aria-live="polite">Aucun essai exécuté.</pre>
+</body>
+</html>

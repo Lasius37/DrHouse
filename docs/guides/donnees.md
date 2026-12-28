@@ -147,8 +147,9 @@ const patient = data.patientCase;
 
 Les cinq propriétés sont `encyclopedia`, `references`, `simulation`,
 `patientCase` et `patientInternal`. Attendre la fin de l'initialisation
-avant de les utiliser. Le démarrage d'autres scènes n'est pas encore
-implémenté.
+avant de les utiliser. Depuis D03, BootScene démarre HospitalScene après
+chargement réussi. Le [guide du prototype](prototype-exploration.md)
+décrit l'exploration.
 
 Une erreur réseau, HTTP, JSON ou de version affiche un message d'échec
 dans BootScene et un diagnostic dans la console. Le navigateur effectue

@@ -268,8 +268,19 @@ sont disponibles dans le registre Phaser sous la clé `gameData`.
 La scène affiche un message de réussite ou d'échec. Les fichiers de
 tests ne sont pas chargés dans le navigateur.
 
-Le lancement des scènes et activités suivantes sera défini lors
-des prochains chantiers.
+Depuis D03, BootScene démarre HospitalScene après chargement réussi.
+Cette scène héberge les deux pièces du prototype et utilise Arcade
+Physics sans gravité. Elle est redémarrée lors d'un changement de pièce,
+en conservant le registre des données du jeu.
+
+InteractionSystem choisit les cibles à portée, indépendamment de Phaser.
+DialoguePanel affiche une modale HTML native dans `#game-ui`.
+HospitalScene suspend la physique et les commandes pendant le dialogue,
+puis les rétablit après relâchement des touches. Les écouteurs HTML sont
+retirés à l'arrêt de la scène.
+
+Le [guide du prototype](../guides/prototype-exploration.md) décrit le
+contrôle de ce socle. Le déroulement des chapitres reste à implémenter.
 
 ## 10. Configuration graphique initiale
 
@@ -382,3 +393,10 @@ chantiers de développement.
 des sept JSON et le chargement des cinq fichiers du jeu sont également
 opérationnels pour PAT001 v6. Les 17 verdicts sont vérifiés sur les
 données ; les 20 parcours restent à exécuter dans le futur jeu.
+
+À la clôture de D03, HospitalScene fournit un prototype local à deux
+pièces : déplacements à quatre directions, collisions Arcade Physics,
+porte automatique, interactions de proximité et dialogue HTML modal.
+Les sept tests de logique complètent les essais locaux confirmés par
+Guillaume. Le [bilan D03](../decisions/D03_exploration.md) précise les
+limites ; progression, archives et sauvegarde restent à implémenter.
