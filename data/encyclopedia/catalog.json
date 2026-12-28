@@ -3444,6 +3444,7 @@
     "MAL01": {
       "complications": "Difficultés respiratoires graves ; infection généralisée.",
       "contamination": "Voies respiratoires : des bactéries atteignent les poumons.",
+      "description": "Infection du tissu pulmonaire due à des bactéries. Les zones atteintes peuvent être inflammatoires et gêner la respiration.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable selon la bactérie et le contexte ; pas de durée unique.",
       "name": "Pneumonie bactérienne",
@@ -3467,6 +3468,7 @@
     "MAL02": {
       "complications": "Extension vers l’œil ou, plus rarement, vers le cerveau.",
       "contamination": "Muqueuse du nez et des sinus.",
+      "description": "Infection bactérienne des cavités aériennes situées dans les os du visage, souvent après un rhume.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique : souvent une surinfection après un rhume.",
       "name": "Sinusite bactérienne",
@@ -3486,6 +3488,7 @@
     "MAL03": {
       "complications": "Perforation du tympan ; extension de l’infection.",
       "contamination": "Remontée vers l’oreille moyenne par la trompe auditive.",
+      "description": "Infection de la cavité située derrière le tympan, souvent après une infection respiratoire.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable ; souvent après un rhume.",
       "name": "Otite moyenne aiguë bactérienne",
@@ -3504,6 +3507,7 @@
     "MAL04": {
       "complications": "Abcès près des amygdales ; complications inflammatoires possibles.",
       "contamination": "Muqueuse de la gorge.",
+      "description": "Infection des amygdales et de la gorge par une bactérie, le plus souvent un streptocoque du groupe A.",
       "geographicDistribution": "Mondiale",
       "incubation": "Environ 2 à 5 jours pour le streptocoque A.",
       "name": "Angine bactérienne",
@@ -3523,6 +3527,7 @@
     "MAL05": {
       "complications": "Difficultés respiratoires graves, surtout chez le nourrisson.",
       "contamination": "Voies respiratoires.",
+      "description": "Infection respiratoire très contagieuse, caractérisée par une toux prolongée et des accès de toux répétés.",
       "geographicDistribution": "Mondiale",
       "incubation": "7 jours à 3 semaines, souvent autour de 10 jours.",
       "name": "Coqueluche",
@@ -3539,6 +3544,7 @@
     "MAL06": {
       "complications": "Obstruction respiratoire ; atteintes cardiaques ou nerveuses.",
       "contamination": "Muqueuse des voies respiratoires.",
+      "description": "Infection pouvant produire une toxine. Elle atteint surtout la gorge et peut gêner la respiration.",
       "geographicDistribution": "Mondiale ; foyers surtout dans les populations insuffisamment vaccinées.",
       "incubation": "Habituellement 2 à 5 jours.",
       "name": "Diphtérie",
@@ -3557,6 +3563,7 @@
     "MAL07": {
       "complications": "Lésions pulmonaires ; dissémination dans d’autres organes.",
       "contamination": "Voies respiratoires.",
+      "description": "Infection due au bacille de la tuberculose. Une infection peut rester silencieuse longtemps avant de devenir une maladie.",
       "geographicDistribution": "Mondiale ; charge particulièrement élevée dans certaines régions d’Asie et d’Afrique.",
       "incubation": "Très variable : la maladie peut apparaître des mois ou des années après l’infection.",
       "name": "Tuberculose pulmonaire",
@@ -3575,6 +3582,7 @@
     "MAL08": {
       "complications": "Difficultés respiratoires graves.",
       "contamination": "Voies respiratoires.",
+      "description": "Forme pulmonaire d’une infection par des légionelles, provoquant une pneumonie.",
       "geographicDistribution": "Mondiale",
       "incubation": "Habituellement 2 à 10 jours pour la forme pulmonaire.",
       "name": "Légionellose",
@@ -3594,6 +3602,7 @@
     "MAL09": {
       "complications": "Extension locale ; récidive ; infection généralisée.",
       "contamination": "Rupture de la barrière cutanée.",
+      "description": "Infection bactérienne de la peau et des tissus situés juste en dessous, sans destruction tissulaire dans la forme non nécrosante.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique.",
       "name": "Dermohypodermite bactérienne",
@@ -3614,6 +3623,7 @@
     "MAL10": {
       "complications": "Extension des lésions ; complications rénales rares.",
       "contamination": "Peau fragilisée ou lésée ; parfois peau intacte.",
+      "description": "Infection superficielle et contagieuse de la peau, souvent chez l’enfant.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable selon la bactérie et le contexte.",
       "name": "Impétigo",
@@ -3630,6 +3640,7 @@
     "MAL11": {
       "complications": "Propagation aux tissus voisins ; infection généralisée.",
       "contamination": "Lésion cutanée ou follicule pileux.",
+      "description": "Poche de pus dans la peau, due à une infection.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique.",
       "name": "Abcès cutané",
@@ -3649,6 +3660,7 @@
     "MAL12": {
       "complications": "Troubles respiratoires graves ; décès possible.",
       "contamination": "Entrée par une lésion de la peau.",
+      "description": "Maladie due à une bactérie qui produit une toxine perturbant le fonctionnement des nerfs et des muscles.",
       "geographicDistribution": "Mondiale ; davantage de cas là où la vaccination est insuffisante.",
       "incubation": "Habituellement 3 à 21 jours.",
       "name": "Tétanos",
@@ -3669,6 +3681,7 @@
     "MAL13": {
       "complications": "Déshydratation ; infection généralisée.",
       "contamination": "Voie digestive.",
+      "description": "Infection digestive provoquée par des salmonelles non responsables de la fièvre typhoïde.",
       "geographicDistribution": "Mondiale",
       "incubation": "6 à 72 heures, souvent 12 à 36 heures.",
       "name": "Salmonellose non typhique",
@@ -3687,6 +3700,7 @@
     "MAL14": {
       "complications": "Infection généralisée, méningite ; complications de grossesse.",
       "contamination": "Voie digestive ; passage possible vers le fœtus.",
+      "description": "Infection souvent d’origine alimentaire. Le tableau des symptômes décrit la forme digestive non invasive ; les formes invasives, différentes, peuvent atteindre d’autres organes.",
       "geographicDistribution": "Mondiale",
       "incubation": "Quelques jours pour la forme digestive ; parfois plusieurs semaines pour la forme invasive.",
       "name": "Listériose",
@@ -3703,6 +3717,7 @@
     "MAL15": {
       "complications": "Déshydratation grave.",
       "contamination": "Voie digestive.",
+      "description": "Infection intestinale due à certaines souches toxinogènes de Vibrio cholerae. Elle peut provoquer une diarrhée aqueuse et une déshydratation rapide ; beaucoup d’infections restent sans symptôme.",
       "geographicDistribution": "Mondiale ; surtout régions où l’accès à l’eau potable et à l’assainissement est insuffisant.",
       "incubation": "12 heures à 5 jours.",
       "name": "Choléra",
@@ -3719,6 +3734,7 @@
     "MAL16": {
       "complications": "Déshydratation ; complications intestinales possibles.",
       "contamination": "Voie digestive.",
+      "description": "Infection intestinale qui provoque une diarrhée parfois sanglante.",
       "geographicDistribution": "Mondiale ; davantage de cas dans les contextes d’assainissement insuffisant.",
       "incubation": "Souvent quelques jours.",
       "name": "Shigellose",
@@ -3737,6 +3753,7 @@
     "MAL17": {
       "complications": "Hémorragie ou perforation intestinale ; infection grave.",
       "contamination": "Voie digestive.",
+      "description": "Infection bactérienne pouvant devenir générale, liée au sérotype Typhi de Salmonella enterica, distinct des salmonelles non typhiques.",
       "geographicDistribution": "Mondiale ; surtout régions où l’assainissement est insuffisant, notamment certaines régions d’Asie.",
       "incubation": "Habituellement 6 à 30 jours.",
       "name": "Fièvre typhoïde",
@@ -3756,6 +3773,7 @@
     "MAL18": {
       "complications": "Déshydratation ; rares troubles articulaires ou neurologiques.",
       "contamination": "Voie digestive.",
+      "description": "Infection digestive d’origine bactérienne.",
       "geographicDistribution": "Mondiale",
       "incubation": "Habituellement 2 à 5 jours.",
       "name": "Campylobactériose",
@@ -3774,6 +3792,7 @@
     "MAL19": {
       "complications": "Colite grave ; récidive.",
       "contamination": "Voie digestive.",
+      "description": "Infection du côlon par des souches productrices de toxines de Clostridioides difficile, favorisée par un déséquilibre du microbiote intestinal. La présence de la bactérie sans symptôme n’est pas une infection.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable ; survient souvent pendant ou après un traitement antibiotique.",
       "name": "Infection à Clostridioides difficile",
@@ -3792,6 +3811,7 @@
     "MAL20": {
       "complications": "Ulcère de l’estomac ; risque de cancer gastrique accru.",
       "contamination": "Voie digestive.",
+      "description": "Infection de la muqueuse gastrique par Helicobacter pylori, pouvant causer inflammation ou ulcère. Elle est souvent sans symptôme.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique ; l’infection peut durer des années sans symptôme.",
       "name": "Infection à Helicobacter pylori",
@@ -3810,6 +3830,7 @@
     "MAL21": {
       "complications": "Extension vers un rein.",
       "contamination": "Entrée par l’urètre puis remontée vers la vessie.",
+      "description": "Infection bactérienne de la vessie qui provoque souvent une gêne en urinant.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique.",
       "name": "Cystite bactérienne",
@@ -3829,6 +3850,7 @@
     "MAL22": {
       "complications": "Abcès du rein ; infection généralisée.",
       "contamination": "Voies urinaires : les bactéries remontent vers le rein, généralement depuis la vessie.",
+      "description": "Infection bactérienne touchant un rein, souvent après une infection de la vessie.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique : l’infection peut suivre une cystite, parfois passée inaperçue.",
       "name": "Pyélonéphrite",
@@ -3853,6 +3875,7 @@
     "MAL23": {
       "complications": "Atteintes neurologiques ou cardiaques ; complications pour le fœtus.",
       "contamination": "Muqueuse ou petites lésions cutanées.",
+      "description": "Infection sexuellement transmissible qui évolue par stades, parfois sans signe visible. Les manifestations présentées dépendent du stade.",
       "geographicDistribution": "Mondiale",
       "incubation": "Souvent autour de 3 semaines pour le premier stade.",
       "name": "Syphilis",
@@ -3870,6 +3893,7 @@
     "MAL24": {
       "complications": "Infection des organes reproducteurs ; infertilité.",
       "contamination": "Muqueuses.",
+      "description": "Infection sexuellement transmissible due au gonocoque, souvent sans symptôme chez les femmes. Le tableau décrit les formes symptomatiques.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable, souvent quelques jours chez les personnes symptomatiques.",
       "name": "Gonococcie",
@@ -3889,6 +3913,7 @@
     "MAL25": {
       "complications": "Atteintes des organes reproducteurs ; infertilité.",
       "contamination": "Muqueuses.",
+      "description": "Infection sexuellement transmissible souvent sans symptôme. Le tableau décrit les formes symptomatiques, variables selon la localisation.",
       "geographicDistribution": "Mondiale",
       "incubation": "Les signes, s’ils apparaissent, peuvent survenir jusqu’à trois semaines après le contact.",
       "name": "Chlamydiose",
@@ -3907,6 +3932,7 @@
     "MAL26": {
       "complications": "Séquelles neurologiques ou auditives ; infection grave.",
       "contamination": "Voies respiratoires, puis atteinte des méninges ; autres voies selon le contexte.",
+      "description": "Infection des membranes qui entourent le cerveau et la moelle épinière.",
       "geographicDistribution": "Mondiale ; certaines régions d’Afrique sont particulièrement exposées aux épidémies de méningite à méningocoque.",
       "incubation": "Variable selon l’espèce et le mode de contamination.",
       "name": "Méningite bactérienne",
@@ -3924,6 +3950,7 @@
     "MAL27": {
       "complications": "Atteintes articulaires ou neurologiques.",
       "contamination": "Peau lors de la morsure.",
+      "description": "Infection bactérienne transmise par certaines tiques ; elle peut affecter la peau, les articulations et le système nerveux.",
       "geographicDistribution": "Surtout régions tempérées de l’hémisphère Nord : Europe, Amérique du Nord et Asie.",
       "incubation": "Variable ; les premières manifestations peuvent survenir après quelques jours ou semaines.",
       "name": "Maladie de Lyme",
@@ -3944,6 +3971,7 @@
     "MAL28": {
       "complications": "Infection généralisée ou pulmonaire.",
       "contamination": "Peau dans la forme bubonique.",
+      "description": "Fiche consacrée à la forme bubonique de cette maladie bactérienne rare, qui touche principalement les ganglions.",
       "geographicDistribution": "Foyers dans plusieurs régions du monde, notamment certaines régions d’Afrique, d’Asie et d’Amérique.",
       "incubation": "Habituellement 1 à 7 jours.",
       "name": "Peste",
@@ -3962,6 +3990,7 @@
     "MAL29": {
       "complications": "Infection généralisée.",
       "contamination": "Principalement peau lésée dans la forme cutanée.",
+      "description": "Fiche consacrée à la forme cutanée de cette zoonose bactérienne rare ; les autres formes présentent des manifestations différentes.",
       "geographicDistribution": "Foyers dans plusieurs régions du monde où la maladie animale persiste.",
       "incubation": "Variable selon la forme ; de quelques jours à plusieurs semaines.",
       "name": "Maladie du charbon",
@@ -3981,6 +4010,7 @@
     "MAL30": {
       "complications": "Perte de sensibilité et incapacités en l’absence de soins.",
       "contamination": "Voies respiratoires principalement.",
+      "description": "Infection chronique, curable, qui touche principalement la peau et des nerfs.",
       "geographicDistribution": "Mondiale ; nouveaux cas plus nombreux en Asie du Sud-Est.",
       "incubation": "Très longue, parfois plusieurs années.",
       "name": "Lèpre",
@@ -4000,6 +4030,7 @@
     "MAL31": {
       "complications": "Destruction articulaire ; infection généralisée.",
       "contamination": "Articulation atteinte directement ou via le sang.",
+      "description": "Infection bactérienne à l’intérieur d’une articulation.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable selon la voie et la bactérie.",
       "name": "Arthrite septique",
@@ -4019,6 +4050,7 @@
     "MAL32": {
       "complications": "Lésion osseuse ; infection chronique.",
       "contamination": "Os atteint directement ou via le sang.",
+      "description": "Infection d’un os, le plus souvent due à une bactérie.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable ; certaines formes restent longtemps discrètes.",
       "name": "Ostéomyélite",
@@ -4035,6 +4067,7 @@
     "MAL33": {
       "complications": "Valve cardiaque endommagée ; embolie.",
       "contamination": "Circulation sanguine, puis valve cardiaque.",
+      "description": "Infection de la paroi interne du cœur, souvent au niveau d’une valve.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable ; évolution aiguë ou progressive.",
       "name": "Endocardite bactérienne",
@@ -4055,6 +4088,7 @@
     "MAL34": {
       "complications": "Atteinte de la cornée dans certains cas.",
       "contamination": "Muqueuse de l’œil.",
+      "description": "Infection de la membrane qui recouvre le blanc de l’œil et l’intérieur des paupières.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable selon l’agent.",
       "name": "Conjonctivite bactérienne",
@@ -4073,6 +4107,7 @@
     "MAL35": {
       "complications": "Extension de l’infection, surtout chez les personnes fragiles.",
       "contamination": "Peau du conduit auditif fragilisée.",
+      "description": "Infection de la peau du conduit auditif externe.",
       "geographicDistribution": "Mondiale",
       "incubation": "Variable.",
       "name": "Otite externe bactérienne",
@@ -4091,6 +4126,7 @@
     "MAL36": {
       "complications": "Abcès de la prostate ; infection généralisée.",
       "contamination": "Voies urinaires ; mécanisme exact variable.",
+      "description": "Infection bactérienne aiguë de la prostate. D’autres formes de prostatite ne sont pas bactériennes.",
       "geographicDistribution": "Mondiale",
       "incubation": "Pas de durée unique.",
       "name": "Prostatite bactérienne",
@@ -4109,6 +4145,7 @@
     "MAL37": {
       "complications": "Abcès de la gorge ; complications inflammatoires possibles.",
       "contamination": "Muqueuse de la gorge.",
+      "description": "Infection par un streptocoque du groupe A produisant des toxines ; elle associe typiquement angine et éruption cutanée.",
       "geographicDistribution": "Mondiale",
       "incubation": "Habituellement 1 à 4 jours.",
       "name": "Scarlatine",
@@ -4126,6 +4163,7 @@
     "MAL38": {
       "complications": "Infection prolongée ; atteintes articulaires ou d’autres organes.",
       "contamination": "Voie digestive ou contact d’exposition.",
+      "description": "Infection transmissible de l’animal à l’être humain, pouvant provoquer une fièvre persistante et une grande fatigue.",
       "geographicDistribution": "Mondiale ; surtout régions où la brucellose animale reste présente.",
       "incubation": "Variable : d’environ une semaine à plusieurs mois.",
       "name": "Brucellose",
@@ -4143,6 +4181,7 @@
     "MAL39": {
       "complications": "Atteintes rénales, hépatiques et parfois d’autres organes.",
       "contamination": "Peau lésée ou muqueuses.",
+      "description": "Infection bactérienne transmise de l’animal à l’être humain, qui peut parfois endommager plusieurs organes.",
       "geographicDistribution": "Mondiale ; plus fréquente en zones tropicales et humides.",
       "incubation": "Souvent 5 à 14 jours.",
       "name": "Leptospirose",
@@ -4159,6 +4198,7 @@
     "MAL40": {
       "complications": "Paralysie des muscles respiratoires.",
       "contamination": "Voie digestive dans la forme alimentaire.",
+      "description": "Intoxication alimentaire par une toxine déjà présente dans un aliment contaminé. Elle perturbe les nerfs et peut provoquer une paralysie ; ce n’est pas une infection classique.",
       "geographicDistribution": "Mondiale ; maladie rare.",
       "incubation": "Variable, généralement de quelques heures à quelques jours.",
       "name": "Botulisme",

@@ -304,6 +304,7 @@ def convert_diseases(records):
         diseases[disease_id] = {
             "name": record["Nom"],
             "synonyms": split_synonyms(record["Synonymes"]),
+            "description": record["Description"],
             "organsAndSystems": record["Organes / systèmes"],
             "transmission": record["Transmission"],
             "contamination": record["Contamination"],
