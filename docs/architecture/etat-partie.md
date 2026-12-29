@@ -2,7 +2,7 @@
 
 ## 1. Statut et responsabilités
 
-Contrat validé par Guillaume à D04.02, avant implémentation de GameState.
+Contrat validé par Guillaume à D04.02 ; socle implémenté à D04.04.
 Références : GDD_03, ensemble conceptuel D07 ; GDD_05, MC05 et MC08.
 
 Trois ensembles restent distincts :
@@ -14,7 +14,7 @@ Trois ensembles restent distincts :
 3. La session : accès au fichier, état de l'écriture, fenêtres ouvertes,
    commandes, brouillons et réglages. Elle n'est pas sauvegardée.
 
-GameState portera le deuxième ensemble. Le gestionnaire de sauvegarde
+GameState porte le deuxième ensemble. Le gestionnaire de sauvegarde
 écrira un instantané de cet état ; les scènes et interfaces ne modifieront
 pas directement les données D02 ni un objet de partie partagé librement.
 Ce document décrit le contenu logique, pas l'enveloppe chiffrée D04.03.
@@ -45,17 +45,16 @@ Sa fin technique sera identifiée comme telle, sans fabriquer de bilan
 PAT001. Le temps médical reste à zéro dans ce prototype.
 
 D04 ne collecte pas de prénoms dans le prototype. Leur ajout facultatif
-attendra la confirmation de la
-politique de l'établissement prévue par le GDD.
+attendra la confirmation de la politique de l'établissement prévue par le GDD.
 
 ## 3. Quatre versions distinctes
 
 | Dimension | Proposition initiale | Règle |
 |---|---|---|
-| `versions.game` | `"0.1.0"`, valeur actuelle de APP_CONFIG | Version exacte du code diffusé ; réviser avant une diffusion incompatible, puis geler pendant un cycle de séances |
+| `versions.game` | `"0.2.0"`, depuis D04.09 | Version exacte du code diffusé ; réviser avant une diffusion incompatible, puis geler pendant un cycle de séances |
 | `versions.saveFormat` | `"1.0"` | Contrat de structure de la partie et de son enveloppe ; distinct du schemaVersion des JSON D02 |
 | `versions.references` | `"1.0"` | Version explicite du corpus commun D02, indépendante de la version de structure JSON |
-| `versions.scenario` | `{ id: "PROTO_D04", version: 1 }` avant confirmation dans le prototype | Identifie le socle technique ; ne prétend pas être le prologue pédagogique définitif |
+| `versions.scenario` | `{ id: "PROTO_D04", version: 2 }` avant confirmation, depuis D04.09 | Identifie le socle technique ; ne prétend pas être le prologue pédagogique définitif |
 
 À la confirmation de PAT001 : `patient` devient
 `{ id: "PAT001", difficulty: "intermediate" }` et `versions.scenario`
@@ -140,6 +139,112 @@ obligation non acquittée est réaffichée depuis son début. Une partie
 4. Ne jamais annoncer une sauvegarde réussie avant confirmation ; une
    nouvelle tentative d'écriture ne rejoue pas les effets métier.
 
-Ce document ne remplit pas encore GameState.js ou EventBus.js et ne
-modifie ni les données D02 ni les réglages du navigateur. Les décisions
-de protection du fichier seront traitées séparément à D04.03.
+Les décisions de protection du fichier sont documentées séparément
+dans le [format de sauvegarde](format-sauvegarde.md). Les données D02
+et les réglages du navigateur restent inchangés.
+
+## 7. D04.04 — Implémentation du socle
+
+### API et isolation
+
+`assets/js/core/GameState.js` exporte :
+
+- `createInitialState(group, options)` : construit un état initial avant
+  attribution du patient ; les options facultatives sont `gameId` et
+  `createdAt`, générés automatiquement si absents ;
+- `GameState` : conserve une copie interne inaccessible directement ;
+- `validateGameState(state)` : contrôle la structure et la cohérence
+  interne de l'état du prototype ;
+- `validateSavedState(state)` : ajoute l'obligation d'un `savedAt` daté
+  pour un instantané de fichier.
+
+La classe propose `getSnapshot()`, `subscribe(listener)`,
+`applyEvent({ id, type }, updateState)` et `createSaveSnapshot(savedAt)`.
+Les instantanés sont des copies : les modifier ne change pas la partie.
+Le producteur d'un événement reçoit lui aussi une copie temporaire,
+et sa référence n'est pas réutilisée comme état interne.
+
+Avant la première écriture, `metadata.savedAt` vaut `null`. Un instantané
+de fichier impose une date ISO UTC, au moins égale à la création.
+`createSaveSnapshot()` ne modifie ni la révision ni la date de réussite
+en mémoire. Le futur gestionnaire confirmera l'écriture séparément.
+
+### Champs internes retenus
+
+| Bloc | Champs |
+|---|---|
+| `progression` | `chapterId`, `missionId`, `objectiveId`, `completedChapterIds`, `completedMissionIds`, `completedObjectiveIds`, `pendingTransition`, `pendingDialogueId` |
+| `world` | `discoveredLocationIds`, `lastLocationId` |
+| `acquisitions` | `rightIds`, `resourceIds`, `clueIds`, `itemIds`, `sampleTypeIds` |
+| Une entrée de journal | `id`, `chapterId`, `text`, `resourceIds` |
+| Une transition en attente | `fromChapterId`, `toChapterId` |
+| `medicalTime` | `consumedHours`, `frozenHours` |
+
+Les listes d'identifiants refusent les doublons. Un dernier lieu doit
+être découvert ; une ressource consultée ou liée au journal doit être
+acquise. L'objectif actif exige une mission et ne peut pas être déjà
+accompli. Une transition de chapitre part d'un chapitre accompli.
+
+L'état initial précède le lancement du scénario : chapitre `P`, mission
+et objectif `null`, aucun lieu enregistré. Le scénario technique et
+ses conditions seront raccordés aux étapes suivantes. Aucune partie
+jouable ne démarre en contournant la sauvegarde obligatoire.
+
+Les références aux catalogues externes, les droits d'accès aux actions
+et les conditions pédagogiques seront contrôlés par les gestionnaires
+correspondants avant d'appeler GameState. La validation actuelle ne
+prétend pas que chaque identifiant de ressource existe déjà dans un
+catalogue de scénario qui reste à produire.
+
+### Événements et protections
+
+Le producteur vérifie les conditions métier puis utilise une clé stable
+pour une même validation. GameState prépare tous les effets en une
+copie, protège l'identité, incrémente la révision et valide l'ensemble
+avant de remplacer son état interne. Un événement déjà appliqué ne
+réexécute pas le producteur et ne notifie pas les abonnés.
+
+L'identifiant de partie, la date de création, le nom du groupe et le
+patient confirmé sont protégés. La révision, la date de l'instantané
+et la liste d'événements ne se modifient pas dans le producteur.
+Les acquisitions définitives ne peuvent pas être retirées et les
+entrées existantes du journal ne peuvent pas être réécrites.
+
+Une modification asynchrone ou imbriquée est refusée. Une erreur de
+validation laisse la partie intacte, sans notification. Après réussite,
+EventBus notifie les abonnés synchrones avec `{ id, type, revision }`.
+Les erreurs d'abonnés sont renvoyées dans `listenerErrors` sans annuler
+la modification déjà validée ni empêcher les autres notifications.
+Les abonnés ne doivent pas modifier la partie pendant cette notification.
+La mise en file des écritures asynchrones est réalisée par le
+[gestionnaire de sauvegarde D04.05](gestion-sauvegarde.md).
+`subscribe()` renvoie une fonction de désabonnement.
+
+Une fin technique est représentée par le statut `completed` et
+`outcome: { kind: "technicalCompletion" }`, sans obligation active.
+GameState refuse ensuite tout nouvel événement. Ce n'est pas le verdict
+médical de PAT001 : `decisions` reste vide, `results` vide et le temps
+médical nul. Les autres structures métier sont explicitement refusées
+tant que leur contrat n'est pas implémenté.
+
+### Vérifications et limites
+
+```powershell
+node --test tests/unit/game-state.test.mjs tests/unit/save-codec.test.mjs
+```
+
+Les 13 tests du socle couvrent création, copies, états invalides,
+modifications groupées, idempotence, refus sans effet partiel, identité,
+acquisitions, notifications, asynchronisme, fin et instantanés. Les
+neuf tests du codec restent réussis, avec un aller-retour d'un instantané
+complet via `new SaveCodec(validateSavedState)`.
+
+La logique de validation commune est regroupée dans
+`assets/js/core/stateValidation.js`, également utilisée par SaveCodec
+pour éviter une divergence des versions ou des règles JSON.
+Le socle ne dépend ni de Phaser ni du DOM. Le gestionnaire D04.05 utilise
+les instantanés ; depuis D04.06, le menu crée l'état de groupe et sa
+première sauvegarde avant de démarrer l'exploration. Depuis D04.09,
+la [progression technique](progression-technique.md) démarre sur la mission
+P_WELCOME et l'objectif WELCOME, sans acquis préalable. Les descriptions
+de l'état initial vide ci-dessus décrivent l'étape D04.04 antérieure.

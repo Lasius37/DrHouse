@@ -33,7 +33,7 @@ export class BootScene extends Phaser.Scene {
             this.registry.set("gameData", data);
             status.setText("Données chargées — PAT001 v6 prêt.");
             console.info("Données du jeu chargées : PAT001 v6.");
-            this.scene.start("HospitalScene");
+            this.scene.start("MenuScene");
         } catch (error) {
             status.setColor("#fca5a5");
             status.setText(`Impossible de démarrer le jeu.\n${error.message}`);

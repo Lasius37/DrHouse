@@ -1,25 +1,18 @@
 // Vérification fonctionnelle du format avec Web Crypto, sans fichier sur disque.
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { loadProjectModule } from "../helpers/modules.mjs";
 
-const root = new URL("../../", import.meta.url);
-const encodeModule = source => `data:text/javascript;base64,${Buffer.from(source).toString("base64")}`;
-const appUrl = encodeModule(await readFile(new URL("assets/js/config/appConfig.js", root), "utf8"));
-const configUrl = encodeModule(await readFile(new URL("assets/js/config/saveFormatConfig.js", root), "utf8"));
-const { APP_CONFIG } = await import(appUrl);
-const { SAVE_FORMAT_CONFIG: CONFIG } = await import(configUrl);
-const source = (await readFile(new URL("assets/js/systems/SaveCodec.js", root), "utf8"))
-    .replace("../config/appConfig.js", appUrl)
-    .replace("../config/saveFormatConfig.js", configUrl);
-const { SaveCodec } = await import(encodeModule(source));
+const { APP_CONFIG } = await loadProjectModule("assets/js/config/appConfig.js");
+const { SAVE_FORMAT_CONFIG: CONFIG } = await loadProjectModule("assets/js/config/saveFormatConfig.js");
+const { SaveCodec } = await loadProjectModule("assets/js/systems/SaveCodec.js");
 
 function fixture() {
     // Fixture du codec uniquement : le schéma métier complet viendra avec GameState.
     return {
         versions: {
             game: APP_CONFIG.version, saveFormat: "1.0", references: "1.0",
-            scenario: { id: "PROTO_D04", version: 1 }
+            scenario: { id: "PROTO_D04", version: 2 }
         },
         patient: null,
         metadata: { revision: 1, status: "inProgress" },

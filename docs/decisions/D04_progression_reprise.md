@@ -2,9 +2,10 @@
 
 ## 1. D04.00 — Cadrage validé
 
-Statut : cadrage validé par Guillaume. D03 est clôturé. D04.01 est
-éprouvé localement sous Edge et Chrome ; les essais sur les supports
-et postes du collège restent à réaliser.
+Statut : D04 clôturé techniquement à D04.14 ; voir le
+[bilan de clôture](D04_cloture.md) et les [vérifications](D04_verifications.md).
+Le cadrage et les étapes locales sont validés par Guillaume. Les essais
+sur les supports et postes du collège restent à réaliser.
 
 Ce chantier correspond au lot L2 de GDD_03 section 6 : devenir capable
 de jouer sur plusieurs séances. Les références fonctionnelles sont
@@ -158,12 +159,78 @@ Le prototype à deux pièces sert à éprouver le socle technique ; les
   et les interruptions restent à documenter ou tester. Aucun fichier de
   partie réel ni réglage de navigateur modifié par l'assistant.
 - D04.02 : [modèle de partie et contrat de versions](../architecture/etat-partie.md)
-  validés par Guillaume. GameState.js et EventBus.js restent vides.
+  validés par Guillaume.
 - D04.03 : [format et protection](../architecture/format-sauvegarde.md)
   définis ; Guillaume accepte la limite d'une clé distribuée avec le
   jeu. SaveCodec utilise AES-GCM via Web Crypto et une configuration
   de format versionnée. Neuf tests fonctionnels réussis, sans écriture
-  de partie réelle. Le raccordement au validateur GameState et aux
-  fichiers externes reste à faire aux étapes suivantes.
-- D04.04 à D04.14 : non commencés.
-- Aucun code de sauvegarde intégré au jeu. Aucun commit ni push.
+  de partie réelle. Le validateur GameState est raccordé à D04.04 et
+  les flux de fichier sont coordonnés à D04.05 ; l'interface reste à venir.
+- D04.04 : GameState, EventBus et validation commune implémentés,
+  indépendants de Phaser et du DOM. Copie interne, événements groupés,
+  dédoublonnage, protections d'identité et d'acquisitions, lecture seule
+  après fin technique. Treize tests du socle et neuf du codec réussis.
+  L'instantané complet est validé à travers le codec chiffré.
+  Aucun raccordement aux scènes ni écriture de fichier de partie.
+- D04.05 : [gestionnaire de sauvegarde](../architecture/gestion-sauvegarde.md)
+  implémenté ; écritures sérialisées, relecture vérifiée, permissions,
+  conflits, réessais sans effets rejoués, lecture seule et fermeture.
+  Douze tests du gestionnaire réussis, soit 34 avec le socle et le codec.
+  Fichiers simulés en mémoire : aucun raccordement aux menus ni essai
+  réel du gestionnaire sur disque à cette étape.
+- D04.06 : [menu, groupe et création](../guides/creation-partie.md)
+  implémentés. Première écriture chiffrée vérifiée avant exploration,
+  patient non attribué, formulaire conservé après annulation, collision
+  de nom résolue sans écrasement et réessai du même fichier. Onze tests
+  du service et du parcours réussis. Guillaume confirme l'essai local ;
+  le bouton Charger reste désactivé comme prévu jusqu'à D04.08.
+- D04.07 : [confirmation du patient et renommage](../guides/confirmation-patient.md)
+  implémentés au QG provisoire. Choix explicite PAT001 intermédiaire,
+  événement unique, copie vérifiée puis retrait de Debut, sans changer
+  la date initiale. Conflits et échecs conservent les fichiers et le
+  choix verrouillé ; réessai sans effets dupliqués. Onze tests dédiés
+  réussis. Guillaume confirme l'essai local de la sélection et du renommage.
+- D04.08 : [chargement et reprise](../guides/chargement-partie.md)
+  implémentés. Résumé avant ouverture, validation stricte, autorisation
+  explicite, contrôle du fichier inchangé et initialisation sans réécriture.
+  Reprise au lieu connu, accueil en repli et base de consultation sans
+  écriture pour les parties terminées. Douze tests dédiés réussis avec
+  fichiers simulés ; Guillaume confirme l'essai local de reprise.
+  Les obligations de progression futures sont refusées jusqu'à D04.09.
+- D04.09 : [parcours technique](../architecture/progression-technique.md)
+  et changement de version validés par Guillaume. Implémentation de
+  l'objectif unique, des droits, des missions successives, de la note
+  factice, des dialogues et de la transition obligatoires, puis de la
+  fin technique. Treize tests dédiés réussis ; 95 tests au total.
+  Versions : jeu 0.2.0, socle PROTO_D04 v2, PAT001 v6 inchangé.
+  Anciennes sauvegardes refusées sans conversion. Guillaume confirme l'essai local.
+- D04.10 : [interfaces communes](../guides/interfaces-communes.md)
+  implémentées : HUD à quatre zones, objectif et notification, aide
+  contextuelle sans effet de partie, commandes techniques, confort en
+  mémoire, état passif de sauvegarde et retour menu attendant les flux.
+  Aide et sortie disponibles dans les obligations, sans seconde modale.
+  Onze tests dédiés réussis ; 106 tests au total. Guillaume confirme le
+  fonctionnement local. À sa demande : plein écran uniquement dans le
+  HUD, son uniquement dans les paramètres. Les archives restent à D04.11.
+- D04.11 : [lecteur, inventaire et journal](../guides/archives-ressources.md)
+  implémentés. Acquis seuls, catégories progressives, séquences connues,
+  liens vers un lecteur partagé, retour à la même entrée, première
+  consultation enregistrée une seule fois et notification d'acquisition
+  transitoire. Accès pendant les obligations sans les valider. Dix tests
+  dédiés réussis ; 116 tests au total. Guillaume confirme l'essai local.
+  La note reste facultative ; aucune modification des exports D02.
+- D04.12 : [consultation après la fin technique](../guides/consultation-fin.md)
+  raccordée au journal, à l'inventaire et au lecteur partagés. Accès
+  après dernière écriture confirmée seulement, sans action d'aventure
+  ni modification d'une note non lue avant la fin. Même accès après
+  chargement d'un fichier terminé. Cinq tests dédiés réussis ; 121 tests
+  au total. Guillaume confirme l'essai local.
+- D04.13 : [contrôle de régression et bilan](D04_verifications.md)
+  terminés. 121 tests réussis, données D02 identiques à la reconversion
+  en mémoire, validation des sept exports et génération Jekyll réussies.
+  Correction de publication : AGENTS.md explicitement exclu. Critères
+  GDD et essais restants sur supports/postes réels consignés.
+- D04.14 : [clôture technique documentée](D04_cloture.md). Acquis,
+  versions, validations et limites consignés. Aucun chantier suivant
+  commencé, aucun commit ni push effectué par l'assistant.
+- Création de sauvegarde raccordée au jeu ; aucun commit ni push.

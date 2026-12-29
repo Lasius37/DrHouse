@@ -268,8 +268,15 @@ sont disponibles dans le registre Phaser sous la clé `gameData`.
 La scène affiche un message de réussite ou d'échec. Les fichiers de
 tests ne sont pas chargés dans le navigateur.
 
-Depuis D03, BootScene démarre HospitalScene après chargement réussi.
-Cette scène héberge les deux pièces du prototype et utilise Arcade
+Depuis D04.06, BootScene démarre MenuScene après chargement réussi.
+Le menu HTML crée le groupe et attend la première sauvegarde vérifiée
+avant de démarrer HospitalScene. Les autorisations sont demandées par
+une action explicite du joueur ; aucun démarrage sans fichier confirmé.
+Depuis D04.08, le menu peut aussi vérifier un fichier existant, présenter
+son résumé puis demander confirmation et autorisation avant reprise,
+sans réécriture à l'ouverture. Une partie terminée est orientée vers
+ConsultationScene en lecture seule ; voir le [guide de chargement](../guides/chargement-partie.md).
+HospitalScene héberge les deux pièces du prototype et utilise Arcade
 Physics sans gravité. Elle est redémarrée lors d'un changement de pièce,
 en conservant le registre des données du jeu.
 
@@ -400,3 +407,9 @@ porte automatique, interactions de proximité et dialogue HTML modal.
 Les sept tests de logique complètent les essais locaux confirmés par
 Guillaume. Le [bilan D03](../decisions/D03_exploration.md) précise les
 limites ; progression, archives et sauvegarde restent à implémenter.
+
+À la clôture de D04, GameState, progression technique, menus, sauvegarde
+externe et reprise sont raccordés aux deux pièces. Le HUD, les aides,
+le journal et l'inventaire donnent accès aux acquis ; une partie terminée
+ouvre la consultation seule. Les versions et limites de ce socle sont
+consignées dans le [bilan D04](../decisions/D04_cloture.md).

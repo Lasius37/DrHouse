@@ -34,6 +34,12 @@ export class DialoguePanel {
             this.heldKeys.add(event.code);
             // Le clavier du dialogue ne doit pas parvenir au monde Phaser.
             event.stopImmediatePropagation();
+            // Les boutons d'aide et Précédent gardent leur activation native.
+            if (event.code === "Space" && event.target?.closest?.("button")
+                && event.target !== this.nextButton) {
+                if (event.repeat) event.preventDefault();
+                return;
+            }
             if (event.code === "Space") {
                 event.preventDefault();
                 if (!event.repeat) {
@@ -79,7 +85,7 @@ export class DialoguePanel {
     }
 
     move(step) {
-        if (!this.isOpen || this.actionLocked) {
+        if (!this.isOpen || this.actionLocked || this.busy) {
             return;
         }
         if (this.index + step < 0) {

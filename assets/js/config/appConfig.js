@@ -2,5 +2,5 @@
 
 export const APP_CONFIG = {
     name: "Dr Maison",
-    version: "0.1.0"
+    version: "0.2.0"
 };

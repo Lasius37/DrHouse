@@ -147,9 +147,9 @@ const patient = data.patientCase;
 
 Les cinq propriétés sont `encyclopedia`, `references`, `simulation`,
 `patientCase` et `patientInternal`. Attendre la fin de l'initialisation
-avant de les utiliser. Depuis D03, BootScene démarre HospitalScene après
-chargement réussi. Le [guide du prototype](prototype-exploration.md)
-décrit l'exploration.
+avant de les utiliser. Depuis D04.06, BootScene démarre MenuScene après
+chargement réussi ; HospitalScene démarre après création vérifiée d'une
+partie. Le [guide du prototype](prototype-exploration.md) décrit l'exploration.
 
 Une erreur réseau, HTTP, JSON ou de version affiche un message d'échec
 dans BootScene et un diagnostic dans la console. Le navigateur effectue
@@ -165,7 +165,7 @@ bundle exec jekyll serve --livereload
 
 Ouvrir `http://127.0.0.1:4000/DrMaison/` et vérifier :
 
-1. Le message « Données chargées — PAT001 v6 prêt. ».
+1. L'apparition du menu après chargement des données.
 2. L'absence d'erreur de chargement dans la console.
 3. La présence des cinq requêtes JSON dans l'onglet Réseau.
 

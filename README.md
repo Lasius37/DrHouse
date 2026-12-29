@@ -21,13 +21,18 @@ https://lasius37.github.io/DrMaison/
 
 Projet en cours de développement.
 
-Version actuelle : 0.1.0.
+Version actuelle : 0.2.0.
 
 Le chantier D02 de structuration et d'intégration des données est
 clôturé techniquement : conversion, validation et chargement de PAT001 v6.
 Le chantier D03 est également clôturé techniquement : prototype local
 à deux pièces, déplacements, collisions, interactions et dialogue HTML.
 Les chapitres et le parcours jouable complet restent à développer.
+Le chantier D04 est clôturé techniquement : progression, sauvegarde externe,
+reprise, interfaces communes et archives consultables après la fin.
+La recette sur les postes et supports du collège reste à réaliser.
+Les sauvegardes d'essai
+0.1.0 sont incompatibles avec 0.2.0 ; commencer une nouvelle partie.
 
 ## Technologies
 
@@ -76,8 +81,18 @@ http://127.0.0.1:4000/DrMaison/
 - [Bilan du chantier D02 — Données](docs/decisions/D02_donnees.md)
 - [Bilan du chantier D03 — Prototype d'exploration](docs/decisions/D03_exploration.md)
 - [Cadrage du chantier D04 — Progression et reprise](docs/decisions/D04_progression_reprise.md)
+- [Vérifications du socle D04](docs/decisions/D04_verifications.md)
+- [Clôture technique du chantier D04](docs/decisions/D04_cloture.md)
 - [État de partie et versions](docs/architecture/etat-partie.md)
 - [Format et protection des sauvegardes](docs/architecture/format-sauvegarde.md)
+- [Gestionnaire de sauvegarde](docs/architecture/gestion-sauvegarde.md)
+- [Menu et création d'une partie](docs/guides/creation-partie.md)
+- [Confirmation du patient et renommage](docs/guides/confirmation-patient.md)
+- [Chargement et reprise d'une partie](docs/guides/chargement-partie.md)
+- [Scénario technique de progression](docs/architecture/progression-technique.md)
+- [HUD et interfaces communes](docs/guides/interfaces-communes.md)
+- [Lecteur, inventaire et journal](docs/guides/archives-ressources.md)
+- [Consultation après la fin technique](docs/guides/consultation-fin.md)
 - [Environnement de développement](docs/guides/environnement.md)
 - [Conversion, validation et chargement des données](docs/guides/donnees.md)
 - [Commandes et vérification du prototype d'exploration](docs/guides/prototype-exploration.md)

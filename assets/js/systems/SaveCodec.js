@@ -1,17 +1,8 @@
-import { APP_CONFIG } from "../config/appConfig.js";
 import { SAVE_FORMAT_CONFIG as CONFIG } from "../config/saveFormatConfig.js";
+import { assertJsonData, hasExactKeys, validateCompatibility } from "../core/stateValidation.js";
 
 const encoder = new TextEncoder();
 const decoder = new TextDecoder("utf-8", { fatal: true });
-
-function isObject(value) {
-    return value !== null && typeof value === "object" && !Array.isArray(value);
-}
-
-function hasExactKeys(object, keys) {
-    return isObject(object) && Object.keys(object).length === keys.length
-        && keys.every(key => Object.hasOwn(object, key));
-}
 
 function toBase64(bytes) {
     let binary = "";
@@ -40,55 +31,8 @@ function authenticatedHeader(header) {
     ]));
 }
 
-function validateCompatibility(state) {
-    if (!isObject(state)
-        || !hasExactKeys(state.versions, ["game", "saveFormat", "references", "scenario"])) {
-        throw new Error("Versions de la partie absentes ou invalides.");
-    }
-    const versions = state.versions;
-    if (versions.game !== APP_CONFIG.version
-        || versions.saveFormat !== CONFIG.formatVersion
-        || versions.references !== CONFIG.referencesVersion) {
-        throw new Error("Versions de la partie incompatibles avec ce jeu.");
-    }
-    if (!hasExactKeys(versions.scenario, ["id", "version"])) {
-        throw new Error("Version du scénario invalide.");
-    }
-    const beforePatient = versions.scenario.id === "PROTO_D04"
-        && versions.scenario.version === 1 && state.patient === null;
-    const withPatient = versions.scenario.id === "PAT001"
-        && versions.scenario.version === 6
-        && hasExactKeys(state.patient, ["id", "difficulty"])
-        && state.patient.id === "PAT001" && state.patient.difficulty === "intermediate";
-    if (!beforePatient && !withPatient) {
-        throw new Error("Patient ou scénario incompatible.");
-    }
-}
-
 function serializeState(state) {
-    const ancestors = new Set();
-    function check(value) {
-        if (value === null || typeof value === "string" || typeof value === "boolean") return;
-        if (typeof value === "number" && Number.isFinite(value)) return;
-        if (typeof value !== "object" || ancestors.has(value)
-            || Object.getOwnPropertySymbols(value).length > 0) {
-            throw new Error("La partie contient une valeur non sérialisable en JSON.");
-        }
-        const prototype = Object.getPrototypeOf(value);
-        if (typeof value.toJSON === "function"
-            || (!Array.isArray(value) && prototype !== Object.prototype && prototype !== null)) {
-            throw new Error("La partie contient une valeur non sérialisable en JSON.");
-        }
-        ancestors.add(value);
-        for (const descriptor of Object.values(Object.getOwnPropertyDescriptors(value))) {
-            if (descriptor.get || descriptor.set) {
-                throw new Error("La partie contient une propriété calculée non sérialisable en JSON.");
-            }
-        }
-        for (const item of Array.isArray(value) ? value : Object.values(value)) check(item);
-        ancestors.delete(value);
-    }
-    check(state);
+    assertJsonData(state);
     return JSON.stringify(state);
 }
 

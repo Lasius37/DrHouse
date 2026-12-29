@@ -29,6 +29,69 @@ body {
     inset: 0;
 }
 
+/* Menu HTML : les contrôles du formulaire gardent leur fonctionnement natif. */
+
+.main-menu {
+    position: absolute;
+    inset: 0;
+    overflow: auto;
+    pointer-events: auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: #1e293b;
+    color: #0f172a;
+    font: 1rem / 1.5 system-ui, sans-serif;
+}
+
+.menu-card {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 0.75rem;
+    background: #f8fafc;
+}
+
+.menu-card h1 { margin: 0; font-size: 2rem; }
+.consultation-screen { font-size: calc(1rem * var(--game-text-scale, 1)); }
+.menu-subtitle { margin-top: 0; color: #475569; }
+.menu-actions { display: grid; gap: 0.75rem; }
+.menu-card fieldset { border: 0; margin: 0; padding: 0; }
+.menu-card label { display: grid; gap: 0.3rem; margin-block: 0.75rem; }
+.menu-card input { padding: 0.65rem; min-width: 0; font: inherit; }
+.menu-card button {
+    padding: 0.7rem 1rem;
+    margin-block: 0.3rem;
+    border: 1px solid #334155;
+    border-radius: 0.35rem;
+    background: #1e293b;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+.menu-card button:disabled { opacity: 0.5; cursor: default; }
+.menu-card :focus-visible { outline: 3px solid #0284c7; outline-offset: 3px; }
+.menu-card [role="status"] { min-height: 1.5rem; }
+
+.patient-choice {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid #64748b;
+    border-radius: 0.4rem;
+}
+
+.patient-choice input { width: 1.25rem; height: 1.25rem; }
+
+.save-summary {
+    display: grid;
+    grid-template-columns: minmax(7rem, 1fr) minmax(0, 2fr);
+    gap: 0.4rem 1rem;
+    overflow-wrap: anywhere;
+}
+.save-summary[hidden] { display: none; }
+.save-summary dt { font-weight: 600; }
+.save-summary dd { margin: 0; }
+
 /* Le dialogue HTML modal est affiché au-dessus du monde Phaser. */
 
 .game-dialogue {
@@ -41,7 +104,7 @@ body {
     border-radius: 0.75rem;
     background: #f8fafc;
     color: #0f172a;
-    font: 1.125rem / 1.6 system-ui, sans-serif;
+    font: calc(1.125rem * var(--game-text-scale, 1)) / 1.6 system-ui, sans-serif;
 }
 
 .game-dialogue::backdrop {
@@ -51,7 +114,7 @@ body {
 
 .game-dialogue h2 {
     margin-top: 0;
-    font-size: 1.4rem;
+    font-size: calc(1.4rem * var(--game-text-scale, 1));
 }
 
 .dialogue-progress {
@@ -93,4 +156,52 @@ body {
 #game-ui {
     z-index: 1;
     pointer-events: none;
+}
+
+/* Quatre zones du HUD, indépendantes du redimensionnement du canevas. */
+.game-hud { position: absolute; inset: 0; color: #f8fafc; font: calc(1rem * var(--game-text-scale, 1)) / 1.4 system-ui, sans-serif; }
+.hud-objective, .hud-technical, .hud-actions, .hud-map { position: absolute; }
+.hud-objective { top: 0.75rem; left: 0.75rem; width: min(45%, 36rem); padding: 0.5rem 0.75rem; border-radius: 0.4rem; background: #0f172a; }
+.hud-technical { top: 0.75rem; right: 0.75rem; display: flex; gap: 0.4rem; }
+.hud-actions { right: 0.75rem; bottom: 0.75rem; display: flex; gap: 0.4rem; }
+.game-hud button, .hud-save { width: 2.75rem; height: 2.75rem; padding: 0.65rem; border: 1px solid #94a3b8; border-radius: 0.4rem; background: #0f172a; color: #f8fafc; }
+.game-hud button { pointer-events: auto; cursor: pointer; }
+.game-hud button:hover:not(:disabled) { background: #334155; }
+.game-hud button:focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
+.game-hud button:disabled { opacity: 0.55; cursor: default; }
+.game-hud button[aria-pressed="true"] { border: 2px solid #38bdf8; background: #334155; }
+.game-hud img { width: 100%; height: 100%; filter: invert(1); }
+.hud-save { position: relative; pointer-events: auto; }
+.hud-save::after { position: absolute; right: -0.3rem; bottom: -0.3rem; min-width: 1.15rem; text-align: center; font: bold 0.85rem / 1.15rem system-ui; border-radius: 50%; background: #e2e8f0; color: #0f172a; }
+.hud-save[data-state="saved"]::after { content: "✓"; background: #86efac; }
+.hud-save[data-state="saving"]::after { content: "…"; }
+.hud-save[data-state="dirty"]::after { content: "!"; background: #fde68a; }
+.hud-save[data-state="error"]::after { content: "!"; background: #fca5a5; }
+.hud-save[data-state="readOnly"]::after { content: "L"; }
+.hud-map { bottom: 0.75rem; left: 0.75rem; padding: 0.4rem; background: #0f172a; border-radius: 0.4rem; font-size: 0.75rem; }
+.hud-map > span { display: block; margin-bottom: 0.25rem; }
+.hud-map-room { display: inline-block; vertical-align: middle; position: relative; width: 5rem; height: 2.7rem; margin-right: 0.25rem; border: 1px solid #94a3b8; padding: 0.2rem; background: #334155; }
+.hud-map-position { position: absolute; width: 0.5rem; height: 0.5rem; border: 1px solid #f8fafc; border-radius: 50%; background: #38bdf8; transform: translate(-50%, -50%); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.common-panel { position: fixed; }
+.common-panel label { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-block: 0.85rem; }
+.common-panel input, .common-panel select, .common-panel button { font: inherit; }
+.common-close, .context-help-button { padding: 0.4rem 0.7rem; cursor: pointer; font: inherit; }
+.common-close { float: right; }
+.context-help-button { margin-top: 0.75rem; }
+.context-help-content { margin-top: 0.5rem; padding: 0.75rem; border-left: 4px solid #0284c7; background: #e0f2fe; }
+.common-panel details { margin-block: 1rem; }
+.archive-layout { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr); gap: 1rem; }
+.archive-layout nav { display: flex; flex-direction: column; gap: 0.4rem; }
+.archive-layout button, .resource-reader + button { font: inherit; padding: 0.4rem; cursor: pointer; }
+.archive-layout button[aria-current="true"] { font-weight: bold; border: 2px solid #0284c7; }
+.archive-list { max-height: 48vh; overflow: auto; padding: 0.25rem; }
+.archive-list article { border-bottom: 1px solid #cbd5e1; padding-block: 0.5rem; }
+.resource-reader { overflow-wrap: anywhere; }
+.hud-notice { position: absolute; top: 4.5rem; left: 50%; transform: translateX(-50%); padding: 0.5rem; background: #0f172a; border: 1px solid #86efac; border-radius: 0.4rem; max-width: 40%; }
+@media (max-width: 600px) { .archive-layout { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+    .hud-actions { max-width: 55%; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; }
+    .game-hud button, .hud-save { width: 2.4rem; height: 2.4rem; padding: 0.5rem; }
+    .hud-objective { width: 46%; padding: 0.4rem; }
 }

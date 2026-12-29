@@ -5,7 +5,8 @@
 Le chantier D03 réalise le lot L1 du GDD : deux pièces techniques,
 un avatar, des collisions, une porte et un dialogue. Les graphismes
 et répliques sont provisoires. Ce prototype ne constitue pas un
-chapitre jouable de PAT001 et ne comporte pas de sauvegarde.
+chapitre jouable de PAT001. Le socle D03 initial ne comportait pas de sauvegarde ;
+D04 ajoute la persistance du groupe et de la confirmation du patient.
 
 Depuis la racine du projet :
 
@@ -14,7 +15,10 @@ bundle exec jekyll serve --livereload
 ```
 
 Ouvrir `http://127.0.0.1:4000/DrMaison/`. BootScene charge les cinq
-fichiers du jeu, puis démarre HospitalScene. En cas d'erreur de données,
+fichiers du jeu, puis démarre le menu. Depuis D04.06, créer un groupe
+et sa première sauvegarde avant d'entrer dans HospitalScene ; voir le
+[guide de création](creation-partie.md). Depuis D04.08, on peut aussi
+[charger une partie existante](chargement-partie.md). En cas d'erreur de données,
 le diagnostic reste dans BootScene et l'exploration ne démarre pas.
 
 ## 2. Commandes
@@ -34,11 +38,18 @@ Le clic ne déplace jamais l'avatar.
 
 ## 3. Parcours de contrôle manuel
 
-1. Vérifier l'arrivée dans « Accueil — pièce 1 », avec le message de
-   chargement réussi et l'avatar bleu.
+Le protocole ci-dessous décrit les contrôles du socle D03. Depuis D04.09,
+le dialogue d'accueil est obligatoire avant de franchir le passage vers
+le QG, et les interactions accomplies ne rejouent pas leurs effets.
+Pour le parcours actuel complet, suivre le
+[protocole de progression technique](../architecture/progression-technique.md#7-vérifications-et-essai-local).
+
+1. Après création de la partie, vérifier l'arrivée dans « Accueil —
+   pièce 1 », avec l'indication de patient non attribué et l'avatar bleu.
 2. Tester les quatre flèches et leur relâchement. Longer les murs et
    contourner le mobilier gris et le PNJ orange, sans les traverser.
-3. Franchir le passage vert à droite : arriver dans « Bureau — pièce 2 ».
+3. Franchir le passage vert à droite : arriver dans « QG provisoire — pièce 2 »
+   (ancien Bureau du prototype D03).
    Revenir par le passage à gauche. Répéter plusieurs allers-retours :
    pas de rebond automatique ni d'accélération des commandes.
 4. Cliquer sur le PNJ à distance : « Rapprochez-vous », sans déplacement
@@ -95,7 +106,7 @@ bundle exec jekyll build
 
 | Fichier | Responsabilité |
 |---|---|
-| `assets/js/scenes/BootScene.js` | Charger les données et démarrer HospitalScene après réussite |
+| `assets/js/scenes/BootScene.js` | Charger les données et démarrer MenuScene après réussite |
 | `assets/js/scenes/HospitalScene.js` | Pièces, avatar, corps physiques, transitions et coordination des interfaces |
 | `assets/js/systems/InteractionSystem.js` | Portée et sélection des cibles, sans dépendance à Phaser |
 | `assets/js/ui/DialoguePanel.js` | Dialogue HTML, navigation et nettoyage des événements |

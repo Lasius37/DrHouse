@@ -1,5 +1,7 @@
 import { BootScene } from "../scenes/BootScene.js";
 import { HospitalScene } from "../scenes/HospitalScene.js";
+import { MenuScene } from "../scenes/MenuScene.js";
+import { ConsultationScene } from "../scenes/ConsultationScene.js";
 
 // Configuration du moteur graphique
 
@@ -25,5 +27,5 @@ export const PHASER_CONFIG = {
         }
     },
 
-    scene: [BootScene, HospitalScene]
+    scene: [BootScene, MenuScene, HospitalScene, ConsultationScene]
 };

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { getEventListeners } from "node:events";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { loadProjectModule } from "../helpers/modules.mjs";
 
 const root = new URL("../../", import.meta.url);
 const encode = source => `data:text/javascript;base64,${Buffer.from(source).toString("base64")}`;
@@ -67,10 +68,7 @@ const interactionUrl = await moduleUrl("assets/js/systems/InteractionSystem.js")
 const dialogueUrl = await moduleUrl("assets/js/ui/DialoguePanel.js");
 const { InteractionSystem } = await import(interactionUrl);
 const { DialoguePanel } = await import(dialogueUrl);
-const { HospitalScene } = await import(await moduleUrl("assets/js/scenes/HospitalScene.js", {
-    "../systems/InteractionSystem.js": interactionUrl,
-    "../ui/DialoguePanel.js": dialogueUrl
-}));
+const { HospitalScene } = await loadProjectModule("assets/js/scenes/HospitalScene.js");
 
 function makeScene() {
     const scene = new HospitalScene();
@@ -259,7 +257,7 @@ test("Démarrage : données réelles chargées avant la scène, erreur HTTP bloq
         scene.registry = new Map();
         let starts = 0;
         scene.scene = { start(name) {
-            assert.equal(name, "HospitalScene");
+            assert.equal(name, "MenuScene");
             assert.equal(scene.registry.get("gameData").patientCase.metadata.patientVersion, 6);
             starts++;
         } };

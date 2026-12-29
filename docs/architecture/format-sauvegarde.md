@@ -15,8 +15,9 @@ protection anti-triche absolue. Aucune donnée confidentielle ne doit
 être placée dans la partie. Le contrat D04.02 exclut les prénoms.
 
 Le module réalise uniquement le codage et le décodage en mémoire.
-L'écriture sur disque, les autorisations, les menus et le raccordement
-à GameState appartiennent aux étapes suivantes. Les fichiers fictifs
+Le [gestionnaire D04.05](gestion-sauvegarde.md) coordonne désormais les
+instantanés de GameState et les flux de fichier. Les autorisations
+interactives et les menus restent à raccorder. Les fichiers fictifs
 non chiffrés de D04.01 ne sont pas convertis en parties du jeu.
 
 ## 2. Enveloppe externe
@@ -84,15 +85,19 @@ par le fichier de partie.
 - `decode(serialized)` : vérifie l'enveloppe, déchiffre, contrôle les
   versions et l'état métier, puis renvoie l'objet logique validé.
 
-Le validateur complet de GameState sera fourni à D04.04. Aucun état
+Depuis D04.04, `validateSavedState` est exporté par GameState pour
+contrôler un instantané complet du prototype et sa date de sauvegarde.
+Le raccordement prévu est `new SaveCodec(validateSavedState)`. Aucun état
 ne doit être utilisé par l'application sans ce contrôle. Les tests
-du codec utilisent une fixture minimale et leur propre validateur,
-sans prétendre implémenter tout le schéma métier.
+propres au codec utilisent une fixture minimale ; les tests de GameState
+vérifient en complément l'aller-retour d'un instantané complet.
 
 Le module refuse les champs supplémentaires de l'enveloppe, les
 encodages base64 non canoniques, les tailles incorrectes, les versions
 incompatibles et les incohérences scénario/patient. Il accepte le socle
-`PROTO_D04` v1 sans patient ou PAT001 v6 de difficulté intermédiaire.
+`PROTO_D04` v2 sans patient ou PAT001 v6 de difficulté intermédiaire,
+avec la version de jeu 0.2.0 depuis D04.09. Les anciennes parties 0.1.0
+ne sont pas migrées.
 Les valeurs JavaScript non JSON sont refusées au codage au lieu d'être
 silencieusement omises ou transformées.
 
