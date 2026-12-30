@@ -12,6 +12,12 @@ export function createClinicalInitialState(group, options = {}) {
     return { ...base, ...domain, metadata: { ...base.metadata, ...metadata } };
 }
 
+export function createClinicalCodec(inputData) {
+    const data = prepareClinicalData(inputData);
+    return new SaveCodec(value => validateClinicalSavedState(value, data),
+        { configuration: CLINICAL_SAVE_CONFIG, validateVersions: validateClinicalCompatibility });
+}
+
 export class ClinicalGameState extends GameState {
     #data;
     constructor(state, inputData) {
@@ -72,8 +78,7 @@ export class ClinicalGameState extends GameState {
     }
 
     createCodec() {
-        return new SaveCodec(value => validateClinicalSavedState(value, this.#data),
-            { configuration: CLINICAL_SAVE_CONFIG, validateVersions: validateClinicalCompatibility });
+        return createClinicalCodec(this.#data);
     }
 }
 

@@ -1,3 +1,6 @@
+import { CLINICAL_ROOMS, OPPOSITE_SIDE, getArrivalPoint, getPortalGeometry, canTravelClinical, resolveClinicalRoom } from "../config/hospitalRooms.js";
+import { CLINICAL_OBJECTIVES } from "../config/clinicalScenario.js";
+import { isClinicalSession, confirmClinicalPatient, performClinicalProgression } from "../systems/ClinicalSessionService.js";
 import { InteractionSystem } from "../systems/InteractionSystem.js";
 import { DialoguePanel } from "../ui/DialoguePanel.js";
 import { PatientSelectionPanel } from "../ui/PatientSelectionPanel.js";
@@ -52,8 +55,10 @@ export class HospitalScene extends Phaser.Scene {
         this.input.keyboard.enabled = true;
         this.input.keyboard.enableGlobalCapture();
         this.session = session;
-        this.roomId = data.roomId ?? "reception";
-        this.room = ROOMS[this.roomId];
+        this.clinical = isClinicalSession(session);
+        this.roomId = this.clinical ? resolveClinicalRoom(session.gameState.getSnapshot(), data.roomId) : data.roomId ?? "reception";
+        this.room = this.clinical ? CLINICAL_ROOMS[this.roomId] : ROOMS[this.roomId];
+        this.portals = this.clinical ? this.room.portals : [{ side: this.room.doorSide, destination: this.room.destination }];
         this.transitioning = false;
         this.lastInteractionFrame = null;
         this.controlsBlocked = false;
@@ -64,10 +69,10 @@ export class HospitalScene extends Phaser.Scene {
         this.commonPanel = new CommonPanel(document.getElementById("game-ui"), session, {
             onComfortChange: () => this.updateComfort(),
             onReturn: () => this.returnToMenu(),
-            onRetry: () => persistProgression(session)
+            onRetry: () => persistProgression(session), data: this.registry.get("gameData")
         });
         for (const panel of [this.dialogue, this.patientPanel, this.progressionPanel]) {
-            attachContextHelp(panel.element, () => getHelpText(session.gameState.getSnapshot()));
+            attachContextHelp(panel.element, () => getHelpText(session.gameState.getSnapshot(), this.registry.get("gameData")));
             attachSessionExit(panel, () => this.returnToMenu(), () => persistProgression(session));
             attachArchiveAccess(panel, this.commonPanel);
         }
@@ -91,20 +96,21 @@ export class HospitalScene extends Phaser.Scene {
 
         // Corps statiques : les éléments bloquants ne peuvent pas être poussés.
         this.solids = this.physics.add.staticGroup();
-        this.addSolidRectangle(640, 176, 1120, 24, 0x64748b);
-        this.addSolidRectangle(640, 652, 1120, 24, 0x64748b);
+        for (const [side, y] of [["top", 176], ["bottom", 652]]) {
+            if (this.portals.some(portal => portal.side === side)) {
+                this.addSolidRectangle(328, y, 496, 24, 0x64748b);
+                this.addSolidRectangle(952, y, 496, 24, 0x64748b);
+            } else this.addSolidRectangle(640, y, 1120, 24, 0x64748b);
+        }
         for (const [side, x] of [["left", 92], ["right", 1188]]) {
-            if (side === this.room.doorSide) {
-                // Ouverture entre y=350 et y=478, assez large pour l'avatar.
+            if (this.portals.some(portal => portal.side === side)) {
                 this.addSolidRectangle(x, 269, 24, 162, 0x64748b);
                 this.addSolidRectangle(x, 559, 24, 162, 0x64748b);
-            } else {
-                this.addSolidRectangle(x, 414, 24, 452, 0x64748b);
-            }
+            } else this.addSolidRectangle(x, 414, 24, 452, 0x64748b);
         }
 
         this.addSolidRectangle(440, 380, 160, 90, 0x94a3b8);
-        this.add.text(396, 370, "Mobilier", {
+        this.add.text(396, 370, this.clinical && this.roomId === "ward" ? "Lit" : "Mobilier", {
             fontSize: "18px",
             color: "#0f172a"
         });
@@ -141,16 +147,34 @@ export class HospitalScene extends Phaser.Scene {
         this.player.body.setCollideWorldBounds(true);
         this.physics.add.collider(this.player, this.solids);
 
-        const doorX = this.room.doorSide === "right" ? 1180 : 100;
-        this.door = this.add.rectangle(doorX, 414, 40, 100, 0x4ade80, 0.6);
-        this.physics.add.existing(this.door, true);
-        // Une porte accessible est un déclencheur, pas un obstacle.
-        this.physics.add.overlap(this.player, this.door, this.changeRoom, null, this);
+        this.doorTargets = [];
+        this.doorRecords = [];
+        for (const portal of this.portals) {
+            const [x, y, width, height] = getPortalGeometry(portal.side);
+            const door = this.add.rectangle(x, y, width, height, 0x4ade80, 0.6);
+            door.portal = portal;
+            this.physics.add.existing(door, true);
+            if (this.clinical) {
+                this.physics.add.collider(this.player, door, null, () => !this.canUsePortal(portal), this);
+                door.setInteractive({ useHandCursor: true });
+                door.on("pointerdown", pointer => { if (pointer.leftButtonDown() && !this.canUsePortal(portal)) this.tryInteract(door); });
+                this.doorTargets.push(door);
+            }
+            this.physics.add.overlap(this.player, door, () => {
+                if (!this.clinical || this.canUsePortal(portal)) this.changeRoom(portal);
+            }, null, this);
+            const labelX = portal.side === "left" ? 200 : portal.side === "right" ? 1080 : 640;
+            const labelY = portal.side === "top" ? 216 : portal.side === "bottom" ? 605 : 330;
+            const label = this.clinical ? this.add.text(labelX, labelY, "", { fontSize: "14px", color: "#ffffff" }).setOrigin(0.5) : null;
+            this.doorRecords.push({ portal, door, label });
+        }
+        this.updateDoors();
 
         this.cursors = this.input.keyboard.createCursorKeys();
         this.interactions = new InteractionSystem(this.player);
         if (data.roomId) {
-            const spawn = this.room.spawn;
+            const entrySide = this.clinical && this.portals.some(portal => portal.side === data.entrySide) ? data.entrySide : this.room.entrySide;
+            const spawn = this.clinical ? getArrivalPoint(entrySide) : this.room.spawn;
             this.player.body.reset(spawn.x, spawn.y);
             this.facing = spawn.facing;
             this.cameras.main.fadeIn(150);
@@ -168,21 +192,44 @@ export class HospitalScene extends Phaser.Scene {
         return rectangle;
     }
 
-    changeRoom() {
+    canUsePortal(portal, state = this.session.gameState.getSnapshot()) {
+        return this.clinical ? canTravelClinical(state, this.roomId, portal.destination) : canEnterLocation(state, portal.destination);
+    }
+
+    updateDoors() {
+        if (!this.clinical) return;
+        const state = this.session.gameState.getSnapshot();
+        for (const { portal, door, label } of this.doorRecords) {
+            const allowed = this.canUsePortal(portal, state);
+            door.setFillStyle(allowed ? 0x4ade80 : 0xf59e0b, 0.7);
+            label.setText(`${CLINICAL_ROOMS[portal.destination].label}${allowed ? "" : " — Fermé"}`);
+        }
+    }
+
+    accessMessage(destination) {
+        if (destination === "office") return "Terminez le dialogue d’accueil pour accéder au QG.";
+        if (destination === "ward") return "Confirmez le patient au QG puis poursuivez la transition vers C1.";
+        return "La première consultation du dossier en chambre est nécessaire pour accéder aux lieux documentaires.";
+    }
+
+    changeRoom(portal = null) {
         if (this.transitioning || this.dialogue.isOpen || this.patientPanel?.isOpen
             || this.progressionPanel?.isOpen || this.commonPanel?.isOpen || this.controlsBlocked) {
             return;
         }
 
+        const selected = portal ?? { side: this.room.doorSide, destination: this.room.destination };
         if (this.session) {
             const state = this.session.gameState.getSnapshot();
-            if (!canEnterLocation(state, this.room.destination)) {
-                this.interactionMessage.setText("Accès au QG fermé : terminez le dialogue d’accueil.");
+            if (!this.canUsePortal(selected, state)) {
+                this.interactionMessage.setText(this.clinical ? this.accessMessage(selected.destination)
+                    : "Accès au QG fermé : terminez le dialogue d’accueil.");
                 return;
             }
             if (state.progression.pendingTransition || state.progression.pendingDialogueId
                 || this.session.saveManager.getStatus().state === "error") return;
-            discoverLocation(this.session.gameState, this.room.destination);
+            if (this.clinical) this.session.gameState.dispatch("discover", { location: selected.destination });
+            else discoverLocation(this.session.gameState, selected.destination);
         }
 
         this.transitioning = true;
@@ -190,17 +237,22 @@ export class HospitalScene extends Phaser.Scene {
         this.cameras.main.once("camerafadeoutcomplete", () => {
             // Le redémarrage nettoie les corps, collisions et objets de la pièce.
             // Le registre des données du jeu reste conservé.
-            this.scene.restart({ roomId: this.room.destination });
+            this.scene.restart(this.clinical ? { roomId: selected.destination, entrySide: OPPOSITE_SIDE[selected.side] }
+                : { roomId: selected.destination });
         });
         this.cameras.main.fadeOut(150);
     }
 
     updateInteractionTarget() {
-        this.interactionTarget = this.interactions.selectTarget([this.npc], this.facing);
+        this.updateDoors();
+        const targets = [this.npc, ...(this.doorTargets ?? []).filter(door => !this.canUsePortal(door.portal))];
+        this.interactionTarget = this.interactions.selectTarget(targets, this.facing);
         const inRange = this.interactionTarget === this.npc;
         this.npcIndicator.setAlpha(inRange ? 1 : 0.3);
         this.npcLabel.setAlpha(inRange ? 1 : 0.5);
-        this.npcLabel.setText(inRange ? "PNJ • Espace / clic" : "PNJ");
+        const name = this.clinical ? this.room.actor : "PNJ";
+        this.npcLabel.setText(inRange ? `${name} • Espace / clic` : name);
+        for (const door of this.doorTargets ?? []) door.setStrokeStyle(this.interactionTarget === door ? 2 : 0, 0xfef08a);
         this.npc.setStrokeStyle(inRange ? 2 : 0, 0xfef08a);
     }
 
@@ -220,12 +272,21 @@ export class HospitalScene extends Phaser.Scene {
             return;
         }
 
+        if (this.clinical && target?.portal) {
+            this.openCommonPanel("information", this.accessMessage(target.portal.destination));
+            return;
+        }
         if (this.roomId === "office" && this.session
             && (this.session.gameState.getSnapshot().patient === null || this.session.needsPatientRename)) {
             this.openPatientSelection();
         } else if (this.session) {
-            const objective = getCurrentObjective(this.session.gameState.getSnapshot());
+            const objective = this.currentObjective();
             if (objective?.lines && objective.location === this.roomId) this.openProgressionDialogue();
+            else if (this.clinical) this.openCommonPanel("information", this.roomId === "ward"
+                ? "La consultation du dossier et l’examen du patient ne sont pas encore disponibles dans ce prototype."
+                : ["library", "laboratory"].includes(this.roomId)
+                    ? "La consultation de cet ouvrage n’est pas encore disponible dans ce prototype."
+                    : "Aucune nouvelle action ici. Suivez l’objectif courant.");
             else this.interactionMessage.setText("Aucune nouvelle action ici. Suivez l’objectif courant.");
         } else this.openDialogue();
     }
@@ -267,7 +328,7 @@ export class HospitalScene extends Phaser.Scene {
                     const selected = await window.showDirectoryPicker({ mode: "readwrite" });
                     this.session.directoryHandle = await findSaveDirectory(selected, this.session.fileHandle);
                 }
-                return confirmPatient(this.session, this.roomId);
+                return this.clinical ? confirmClinicalPatient(this.session, this.roomId) : confirmPatient(this.session, this.roomId);
             },
             isConfirmed: () => this.session.gameState.getSnapshot().patient !== null,
             onClose: keys => {
@@ -320,12 +381,20 @@ export class HospitalScene extends Phaser.Scene {
         return this.dialogue?.isOpen || this.patientPanel?.isOpen || this.progressionPanel?.isOpen || this.commonPanel?.isOpen;
     }
 
+    currentObjective() {
+        const state = this.session.gameState.getSnapshot();
+        return this.clinical ? CLINICAL_OBJECTIVES[state.progression.objectiveId] : getCurrentObjective(state);
+    }
+
     openProgressionDialogue() {
         const state = this.session.gameState.getSnapshot();
-        const objective = getCurrentObjective(state);
+        const objective = this.currentObjective();
         const id = state.progression.objectiveId;
-        performProgressionAction(this.session.gameState, `BEGIN_${id}`, this.roomId);
-        this.openProgressionAction("Dialogue technique", objective.lines, id);
+        if (this.clinical) {
+            if (id === "WELCOME") performClinicalProgression(this.session, "BEGIN_WELCOME", this.roomId);
+        } else performProgressionAction(this.session.gameState, `BEGIN_${id}`, this.roomId);
+        this.openProgressionAction(this.clinical ? id === "C1_CONCLUSION" ? "Dr Maison" : "Dialogue d’accueil"
+            : "Dialogue technique", objective.lines, id);
     }
 
     openProgressionAction(title, lines, action = null, onClosed = null) {
@@ -354,6 +423,22 @@ export class HospitalScene extends Phaser.Scene {
             this.openPatientSelection();
             return true;
         }
+        if (this.clinical && state.progression.pendingTransition?.toChapterId === "C2") {
+            const heldKeys = this.suspendForInterface();
+            this.progressionPanel.openAction({ title: "C1 achevé — suite indisponible",
+                lines: ["C2 n’est pas encore disponible dans ce prototype. Vous pouvez consulter les archives ou revenir au menu."],
+                heldKeys, onConfirm: async () => {}, onClose: () => {} });
+            this.progressionPanel.blocked = true;
+            this.progressionPanel.previousButton.hidden = true;
+            this.progressionPanel.nextButton.hidden = true;
+            this.progressionPanel.progress.textContent = "";
+            return true;
+        }
+        if (this.clinical && state.progression.pendingTransition?.toChapterId === "C1") {
+            this.openProgressionAction("Entrer dans C1", ["PAT001 est confirmé. Vous allez commencer la première investigation.",
+                "La première consultation du dossier se fait en chambre."], "TRANSITION");
+            return true;
+        }
         if (state.progression.pendingTransition) {
             this.openProgressionAction("Accueil technique achevé", [
                 "La séquence d’accueil est terminée.",
@@ -367,7 +452,7 @@ export class HospitalScene extends Phaser.Scene {
         }
         const objectiveId = state.progression.objectiveId;
         if (objectiveId && this.session.announcedObjectiveId !== objectiveId) {
-            this.openProgressionAction("Objectif actuel", [getCurrentObjective(state).text], null,
+            this.openProgressionAction("Objectif actuel", [this.currentObjective().text], null,
                 () => { this.session.announcedObjectiveId = objectiveId; });
             return true;
         }

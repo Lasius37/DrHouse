@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { loadProjectModule } from "../helpers/modules.mjs";
 
-const { APP_CONFIG } = await loadProjectModule("assets/js/config/appConfig.js");
+const { TECHNICAL_VERSIONS } = await loadProjectModule("assets/js/config/technicalScenario.js");
 const { SAVE_FORMAT_CONFIG: CONFIG } = await loadProjectModule("assets/js/config/saveFormatConfig.js");
 const { SaveCodec } = await loadProjectModule("assets/js/systems/SaveCodec.js");
 
@@ -11,7 +11,7 @@ function fixture() {
     // Fixture du codec uniquement : le schéma métier complet viendra avec GameState.
     return {
         versions: {
-            game: APP_CONFIG.version, saveFormat: "1.0", references: "1.0",
+            game: TECHNICAL_VERSIONS.game, saveFormat: "1.0", references: "1.0",
             scenario: { id: "PROTO_D04", version: 2 }
         },
         patient: null,

@@ -1,4 +1,4 @@
-import { APP_CONFIG } from "../config/appConfig.js";
+import { TECHNICAL_VERSIONS } from "../config/technicalScenario.js";
 import { SAVE_FORMAT_CONFIG as CONFIG } from "../config/saveFormatConfig.js";
 
 export function isObject(value) {
@@ -39,7 +39,7 @@ function isIdList(value) {
 
 export function createInitialVersions() {
     return {
-        game: APP_CONFIG.version,
+        game: TECHNICAL_VERSIONS.game,
         saveFormat: CONFIG.formatVersion,
         references: CONFIG.referencesVersion,
         scenario: { id: "PROTO_D04", version: 2 }
@@ -52,7 +52,7 @@ export function validateCompatibility(state) {
         throw new Error("Versions de la partie absentes ou invalides.");
     }
     const versions = state.versions;
-    if (versions.game !== APP_CONFIG.version
+    if (versions.game !== TECHNICAL_VERSIONS.game
         || versions.saveFormat !== CONFIG.formatVersion
         || versions.references !== CONFIG.referencesVersion) {
         throw new Error("Versions de la partie incompatibles avec ce jeu.");

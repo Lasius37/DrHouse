@@ -109,7 +109,12 @@ sont pas absorbés dans ce chantier.
   142 au total. La configuration visible reste D04 0.2.0 jusqu'au
   raccordement des contrôleurs et interfaces C1. Aucun fichier existant
   de partie n'est converti.
-- D05.04 à D05.10 : non commencés.
+- D05.04 : [lieux et accès](../guides/lieux-c1.md) raccordés au menu
+  C1 actif 0.3.0/1.1, cinq pièces techniques, portes conditionnelles,
+  confirmation et reprise. Dix tests dédiés réussis ; 152 au total.
+  Essai local du rendu et des déplacements à confirmer. Les interfaces
+  cliniques ne sont pas encore raccordées et n'accordent aucun acquis.
+- D05.05 à D05.10 : non commencés.
 - Aucun changement du code jouable, des classeurs ou des exports dans
   ces deux premières étapes. Le commit et le push D04 sont effectués
   par Guillaume ; l'assistant n'effectue aucune opération Git d'écriture.

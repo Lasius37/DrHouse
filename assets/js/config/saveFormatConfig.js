@@ -1,5 +1,6 @@
 // Clé commune distribuée avec le jeu : elle n'est pas un secret.
 // Préserver cette configuration pour relire les parties de cette version.
+// Profil D04 historique ; le menu actif utilise CLINICAL_SAVE_CONFIG (1.1).
 export const SAVE_FORMAT_CONFIG = Object.freeze({
     format: "drmaison",
     formatVersion: "1.0",

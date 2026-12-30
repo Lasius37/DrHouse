@@ -178,9 +178,9 @@ body {
 .hud-save[data-state="dirty"]::after { content: "!"; background: #fde68a; }
 .hud-save[data-state="error"]::after { content: "!"; background: #fca5a5; }
 .hud-save[data-state="readOnly"]::after { content: "L"; }
-.hud-map { bottom: 0.75rem; left: 0.75rem; padding: 0.4rem; background: #0f172a; border-radius: 0.4rem; font-size: 0.75rem; }
+.hud-map { bottom: 0.75rem; left: 0.75rem; max-width: 45%; padding: 0.4rem; background: #0f172a; border-radius: 0.4rem; font-size: 0.75rem; }
 .hud-map > span { display: block; margin-bottom: 0.25rem; }
-.hud-map-room { display: inline-block; vertical-align: middle; position: relative; width: 5rem; height: 2.7rem; margin-right: 0.25rem; border: 1px solid #94a3b8; padding: 0.2rem; background: #334155; }
+.hud-map-room { display: inline-block; vertical-align: middle; position: relative; width: 5rem; height: 2.7rem; margin-right: 0.25rem; border: 1px solid #94a3b8; padding: 0.2rem; background: #334155; overflow-wrap: anywhere; }
 .hud-map-position { position: absolute; width: 0.5rem; height: 0.5rem; border: 1px solid #f8fafc; border-radius: 50%; background: #38bdf8; transform: translate(-50%, -50%); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .common-panel { position: fixed; }

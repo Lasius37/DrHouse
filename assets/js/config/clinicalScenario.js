@@ -12,13 +12,19 @@ export const CLINICAL_RESOURCES = Object.freeze({
     ANALYSIS_GUIDE: Object.freeze({ title: "Guide des analyses", location: "laboratory", category: "medicalBooks" })
 });
 export const CLINICAL_OBJECTIVES = Object.freeze({
-    WELCOME: Object.freeze({ chapter: "P", mission: "P_WELCOME", location: "reception", text: "Terminer le dialogue d’accueil." }),
+    WELCOME: Object.freeze({ chapter: "P", mission: "P_WELCOME", location: "reception", text: "Terminer le dialogue d’accueil.",
+        lines: Object.freeze(["Bienvenue dans le prototype de Dr Maison.", "Cette entrée provisoire permet de rejoindre le QG et de choisir le cas.",
+            "Terminez cet échange pour obtenir l’accès au QG."]) }),
     PATIENT: Object.freeze({ chapter: "P", mission: "P_PATIENT", location: "office", text: "Confirmer PAT001 au QG." }),
     C1_DOSSIER: Object.freeze({ chapter: "C1", mission: "C1_RECORD", location: "ward", text: "Consulter le dossier en chambre." }),
     C1_DOCUMENTATION: Object.freeze({ chapter: "C1", mission: "C1_RESEARCH", text: "Consulter les ouvrages de référence." }),
     C1_HYPOTHESES: Object.freeze({ chapter: "C1", mission: "C1_REASONING", location: "office", text: "Valider trois hypothèses au QG." }),
-    C1_CONCLUSION: Object.freeze({ chapter: "C1", mission: "C1_REASONING", location: "office", text: "Écouter la conclusion de Dr Maison." })
+    C1_CONCLUSION: Object.freeze({ chapter: "C1", mission: "C1_REASONING", location: "office", text: "Écouter la conclusion de Dr Maison.",
+        lines: Object.freeze(["Il va falloir trouver des preuves pour départager vos hypothèses.",
+            "Ah, un instant, j’ai été bippé… Allez, hop, tous aux urgences !"]) })
 });
+export const CLINICAL_MISSIONS = Object.freeze({ P_WELCOME: "Prise en main", P_PATIENT: "Attribution du cas",
+    C1_RECORD: "Premier dossier", C1_RESEARCH: "Ressources de référence", C1_REASONING: "Formuler des hypothèses" });
 
 export function initialClinicalProgression() {
     return { chapterId: "P", missionId: "P_WELCOME", objectiveId: "WELCOME",

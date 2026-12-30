@@ -61,11 +61,12 @@ async function nameExists(directory, name) {
     }
 }
 
-export async function prepareNewGame(group, selectedDirectory, options = {}) {
+export async function prepareNewGame(group, selectedDirectory, options = {}, factories = {}) {
     const normalized = normalizeGroup(group);
     if (selectedDirectory?.kind !== "directory") throw new Error("Choisissez un dossier de sauvegarde.");
-    const state = createInitialState(normalized, options);
-    const gameState = new GameState(state);
+    const gameState = factories.createGameState ? factories.createGameState(normalized, options)
+        : new GameState(createInitialState(normalized, options));
+    const state = gameState.getSnapshot();
     const gameDirectory = await selectedDirectory.getDirectoryHandle("Dr Maison", { create: true });
     const directoryHandle = await gameDirectory.getDirectoryHandle("Sauvegardes", { create: true });
 
@@ -74,7 +75,8 @@ export async function prepareNewGame(group, selectedDirectory, options = {}) {
         if (await nameExists(directoryHandle, fileName)
             || await nameExists(directoryHandle, buildPatientFileName(state, fileName))) continue;
         const fileHandle = await directoryHandle.getFileHandle(fileName, { create: true });
-        const saveManager = new SaveManager(gameState, fileHandle, { isNew: true });
+        const saveManager = factories.createSaveManager ? factories.createSaveManager(gameState, fileHandle, { isNew: true })
+            : new SaveManager(gameState, fileHandle, { isNew: true });
         // L'appelant doit attendre initialize() avant tout démarrage.
         return { gameState, saveManager, directoryHandle, fileHandle, fileName };
     }

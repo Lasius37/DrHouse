@@ -1,4 +1,4 @@
-import { getObjectiveContent, getSavePresentation } from "./interfaceContent.js";
+import { getObjectiveContent, getSavePresentation, isClinicalState } from "./interfaceContent.js";
 
 const COMMANDS = [
     ["fullscreen", "fullscreen", "Plein écran"], ["settings", "gear", "Paramètres"],
@@ -101,7 +101,9 @@ export class GameHud {
         const label = document.createElement("span");
         label.textContent = "Rez-de-chaussée technique";
         this.map.append(label);
-        for (const [id, name] of [["reception", "Accueil"], ["office", "QG"]]) {
+        const locations = [["reception", "Accueil"], ["office", "QG"]];
+        if (isClinicalState(state)) locations.push(["ward", "Chambre"], ["library", "Bibliothèque"], ["laboratory", "Labo"]);
+        for (const [id, name] of locations) {
             if (id !== this.location && !state.world.discoveredLocationIds.includes(id)) continue;
             const room = document.createElement("div");
             room.className = "hud-map-room";

@@ -18,6 +18,9 @@ export class ProgressionPanel extends DialoguePanel {
         this.onConfirm = onConfirm;
         this.busy = false;
         this.committing = false;
+        this.blocked = false;
+        this.previousButton.hidden = false;
+        this.nextButton.hidden = false;
         this.error.textContent = "";
         super.open(lines, heldKeys, onClose);
     }
@@ -28,7 +31,7 @@ export class ProgressionPanel extends DialoguePanel {
     }
 
     async move(step) {
-        if (!this.isOpen || this.actionLocked || this.busy || (this.committing && step < 0)) return;
+        if (!this.isOpen || this.actionLocked || this.busy || this.blocked || (this.committing && step < 0)) return;
         if (this.index + step < this.lines.length) { super.move(step); return; }
         this.busy = true;
         this.committing = true;

@@ -12,7 +12,7 @@ const node = (tag, text) => {
 };
 
 export class CommonPanel {
-    constructor(container, session, { onComfortChange, onReturn, onRetry }) {
+    constructor(container, session, { onComfortChange, onReturn, onRetry, data = null }) {
         this.session = session;
         this.onComfortChange = onComfortChange;
         this.onReturn = onReturn;
@@ -30,7 +30,8 @@ export class CommonPanel {
         this.message = node("p");
         this.message.setAttribute("role", "status");
         this.element.append(this.title, this.closeButton, this.body, this.message);
-        this.help = attachContextHelp(this.element, () => getHelpText(session.gameState.getSnapshot()));
+        this.data = data;
+        this.help = attachContextHelp(this.element, () => getHelpText(session.gameState.getSnapshot(), this.data));
         container.append(this.element);
         this.element.addEventListener("cancel", event => { event.preventDefault(); this.close(); });
         this.onKeyDown = event => {
@@ -65,7 +66,7 @@ export class CommonPanel {
         else if (view === "objectives") this.renderObjectives();
         else {
             this.title.textContent = view === "help" ? "Aide contextuelle" : "Information";
-            this.body.append(node("p", message ?? getHelpText(this.session.gameState.getSnapshot())));
+            this.body.append(node("p", message ?? getHelpText(this.session.gameState.getSnapshot(), this.data)));
         }
         this.element.showModal();
         this.closeButton.focus();
@@ -85,6 +86,7 @@ export class CommonPanel {
     async openResource(id, opener) {
         if (this.busy) return;
         const resource = getAcquiredResource(this.session.gameState.getSnapshot(), id);
+        if (resource.type === "clinicalPending") throw new Error("Cette interface de consultation n’est pas encore disponible.");
         this.viewStack.push({ title: this.title.textContent, nodes: [...this.body.children], opener,
             scrollers: [this.element, this.body, ...this.body.querySelectorAll("div")].map(element => [element, element.scrollTop]) });
         this.body.replaceChildren();

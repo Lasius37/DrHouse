@@ -48,10 +48,10 @@ function validatePrototypeProgression(state) {
     validateTechnicalProgression(state);
 }
 
-export async function inspectSaveFile(fileHandle) {
+export async function inspectSaveFile(fileHandle, profile = null) {
     const content = await readFileText(fileHandle);
-    const state = await new SaveCodec(validateSavedState).decode(content);
-    validatePrototypeProgression(state);
+    const state = await (profile ? profile.createCodec() : new SaveCodec(validateSavedState)).decode(content);
+    if (!profile) validatePrototypeProgression(state);
     const targetName = buildPatientFileName(state, fileHandle.name);
     if (state.patient === null && targetName === fileHandle.name) {
         throw new Error("Le nom du fichier ne correspond pas à un patient non attribué.");
@@ -69,14 +69,14 @@ export async function inspectSaveFile(fileHandle) {
         patientRenamePending: state.patient !== null && targetName !== fileHandle.name
     });
     const preview = Object.freeze({ summary });
-    previews.set(preview, { fileHandle, state, content });
+    previews.set(preview, { fileHandle, state, content, profile });
     return preview;
 }
 
 export async function prepareLoadedSession(preview) {
     const inspected = previews.get(preview);
     if (!inspected) throw new Error("Le fichier doit être vérifié avant reprise.");
-    const { fileHandle, state, content } = inspected;
+    const { fileHandle, state, content, profile } = inspected;
     if (state.metadata.status === "inProgress") {
         try {
             // Appel depuis le bouton Reprendre, avant toute lecture asynchrone.
@@ -87,14 +87,14 @@ export async function prepareLoadedSession(preview) {
         } catch (error) { throw new SaveAccessDeniedError(error); }
     }
     if (await readFileText(fileHandle) !== content) throw new SavePreviewChangedError();
-    const gameState = new GameState(state);
-    const saveManager = new SaveManager(gameState, fileHandle);
+    const gameState = profile ? profile.createGameState(state) : new GameState(state);
+    const saveManager = profile ? profile.createSaveManager(gameState, fileHandle) : new SaveManager(gameState, fileHandle);
     try { await saveManager.initialize(); }
     catch (error) { saveManager.dispose(); throw error; }
     return {
         gameState, saveManager, fileHandle, fileName: fileHandle.name,
         directoryHandle: null,
-        resumeLocationId: resumeLocation(state),
+        resumeLocationId: profile ? profile.resolveLocation(state) : resumeLocation(state),
         needsPatientRename: preview.summary.patientRenamePending
     };
 }

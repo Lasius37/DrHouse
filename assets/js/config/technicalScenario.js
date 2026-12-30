@@ -1,4 +1,5 @@
 // Parcours de vérification du socle ; aucun contenu clinique.
+export const TECHNICAL_VERSIONS = Object.freeze({ game: "0.2.0" });
 export const TECHNICAL_SCENARIO = Object.freeze({
     objectives: Object.freeze({
         WELCOME: Object.freeze({ chapter: "P", mission: "P_WELCOME", location: "reception",

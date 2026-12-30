@@ -1,7 +1,7 @@
 import { buildPatientFileName } from "./NewGameService.js";
 import { assertProgressionAction, applyProgressionEffects, validateTechnicalProgression } from "./ProgressionSystem.js";
 
-export async function confirmPatient(session, locationId) {
+export async function confirmPatient(session, locationId, applyConfirmation = null) {
     if (locationId !== "office") throw new Error("Le patient doit être confirmé au QG.");
     if (!session?.directoryHandle || !session.gameState || !session.saveManager) {
         throw new Error("Le dossier de sauvegarde doit être disponible pour confirmer le patient.");
@@ -15,17 +15,20 @@ export async function confirmPatient(session, locationId) {
     try {
         const before = session.gameState.getSnapshot();
         if (before.patient === null) {
-            assertProgressionAction(before, "PATIENT", locationId);
-            session.gameState.applyEvent({ id: "patient.confirm:PAT001", type: "patientConfirmed" }, state => {
-                state.patient = { id: "PAT001", difficulty: "intermediate" };
-                state.versions.scenario = { id: "PAT001", version: 6 };
-                state.world.discoveredLocationIds = [...new Set([
-                    ...state.world.discoveredLocationIds, "reception", "office"
-                ])];
-                state.world.lastLocationId = "office";
-                applyProgressionEffects(state, "PATIENT");
-                validateTechnicalProgression(state, "PATIENT");
-            });
+            if (applyConfirmation) applyConfirmation();
+            else {
+                assertProgressionAction(before, "PATIENT", locationId);
+                session.gameState.applyEvent({ id: "patient.confirm:PAT001", type: "patientConfirmed" }, state => {
+                    state.patient = { id: "PAT001", difficulty: "intermediate" };
+                    state.versions.scenario = { id: "PAT001", version: 6 };
+                    state.world.discoveredLocationIds = [...new Set([
+                        ...state.world.discoveredLocationIds, "reception", "office"
+                    ])];
+                    state.world.lastLocationId = "office";
+                    applyProgressionEffects(state, "PATIENT");
+                    validateTechnicalProgression(state, "PATIENT");
+                });
+            }
         } else if (before.patient.id !== "PAT001" || before.patient.difficulty !== "intermediate") {
             throw new Error("Un autre patient est déjà confirmé.");
         }

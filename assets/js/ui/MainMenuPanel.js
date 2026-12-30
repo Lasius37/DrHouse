@@ -3,8 +3,9 @@ import { inspectSaveFile, prepareLoadedSession } from "../systems/LoadGameServic
 import { renderSaveSummary } from "./saveSummary.js";
 
 export class MainMenuPanel {
-    constructor(container, onStart) {
+    constructor(container, onStart, services = null) {
         this.onStart = onStart;
+        this.services = services;
         this.busy = false;
         this.pendingSession = null;
         this.loadPreview = null;
@@ -22,7 +23,7 @@ export class MainMenuPanel {
         this.element.innerHTML = `
             <div class="menu-card">
                 <h1>Dr Maison</h1>
-                <p class="menu-subtitle">Prototype d’exploration</p>
+                <p class="menu-subtitle">Prototype d’investigation</p>
                 <div data-view="home">
                     <div class="menu-actions">
                         <button type="button" data-action="new">Nouvelle partie</button>
@@ -57,7 +58,7 @@ export class MainMenuPanel {
                 </div>
                 <div data-view="controls" hidden>
                     <h2>Contrôles</h2>
-                    <p>Flèches : se déplacer. Passage vert : changer de pièce.</p>
+                    <p>Flèches : se déplacer. Passage vert : changer de pièce. Porte orange : accès fermé, explication par interaction à proximité.</p>
                     <p>Espace ou clic gauche près du PNJ : interagir.</p>
                     <p>Dans un dialogue : Espace ou Continuer. Relâchez les touches pour reprendre l’exploration.</p>
                     <button type="button" data-action="back">Retour au menu</button>
@@ -140,7 +141,7 @@ export class MainMenuPanel {
             // Appel direct depuis la validation du formulaire : activation utilisateur conservée.
             const directory = await window.showDirectoryPicker({ mode: "readwrite" });
             this.message.textContent = "Création et vérification de la sauvegarde…";
-            this.pendingSession = await prepareNewGame(group, directory);
+            this.pendingSession = await (this.services?.prepareNewGame ?? prepareNewGame)(group, directory);
             if (this.destroyed) { this.pendingSession.saveManager.cancelCreation(); return; }
             await this.pendingSession.saveManager.initialize();
             this.start();
@@ -215,7 +216,7 @@ export class MainMenuPanel {
             this.loadPreview = null;
             this.renderLoadPreview();
             this.message.textContent = "Vérification du fichier…";
-            const preview = await inspectSaveFile(file);
+            const preview = await (this.services?.inspectSaveFile ?? inspectSaveFile)(file);
             if (this.destroyed) return;
             this.loadPreview = preview;
             this.renderLoadPreview();

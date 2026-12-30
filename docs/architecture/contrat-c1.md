@@ -2,7 +2,8 @@
 
 Statut : raccordements, conditions pédagogiques, contrat technique et
 versions validés par Guillaume. Le socle est implémenté hors rendu à
-D05.03 ; le raccordement des lieux et interfaces reste aux étapes suivantes.
+D05.03 ; les lieux et le menu sont raccordés à D05.04. Les interfaces
+cliniques restent aux étapes suivantes.
 
 Références : [cadrage D05](../decisions/D05_investigation_C1.md),
 [audit C1](../decisions/D05_C1_audit.md),
@@ -207,10 +208,10 @@ au rechargement et ne sont plus modifiables.
 | Scénario après confirmation | PAT001 v6, inchangé | Cas officiel conservé ; le jeu 0.3.0 distingue les nouvelles parties |
 
 Ces valeurs sont définies ensemble dans `clinicalScenario.js` et
-utilisées par le modèle et le codec C1 à D05.03. La configuration du
-prototype visible reste temporairement D04 0.2.0 pendant la construction
-indépendante du modèle C1 ; sa bascule sera faite au raccordement des
-contrôleurs, lieux et écrans. L'enveloppe reste du JSON utilisant le mécanisme établi
+utilisées par le modèle et le codec C1 à D05.03. Depuis D05.04, le menu
+visible et les contrôleurs utilisent ce profil 0.3.0/1.1 ; les primitives
+historiques D04 ne sont pas un mode de secours du menu actif.
+L'enveloppe reste du JSON utilisant le mécanisme établi
 SaveCodec ; aucun changement d'algorithme ou de clé n'est proposé.
 
 Les sauvegardes D04 0.2.0 ne seront pas migrées, converties, écrasées

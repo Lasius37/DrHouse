@@ -1,5 +1,6 @@
 import { performProgressionAction } from "./ProgressionSystem.js";
 import { buildPatientFileName } from "./NewGameService.js";
+import { isClinicalSession, performClinicalProgression } from "./ClinicalSessionService.js";
 
 export async function persistProgression(session, action = null, location = null) {
     const manager = session.saveManager;
@@ -15,7 +16,10 @@ export async function persistProgression(session, action = null, location = null
             throw new Error("Autorisation d’écriture refusée.");
         }
     }
-    if (action) performProgressionAction(session.gameState, action, location);
+    if (action) {
+        if (isClinicalSession(session)) performClinicalProgression(session, action, location);
+        else performProgressionAction(session.gameState, action, location);
+    }
     try {
         if (manager.getStatus().state === "error") await manager.retry();
         else await manager.flush();

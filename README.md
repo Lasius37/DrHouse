@@ -21,7 +21,7 @@ https://lasius37.github.io/DrMaison/
 
 Projet en cours de développement.
 
-Version actuelle : 0.2.0.
+Version actuelle : 0.3.0 — prototype C1 en construction.
 
 Le chantier D02 de structuration et d'intégration des données est
 clôturé techniquement : conversion, validation et chargement de PAT001 v6.
@@ -31,8 +31,10 @@ Les chapitres et le parcours jouable complet restent à développer.
 Le chantier D04 est clôturé techniquement : progression, sauvegarde externe,
 reprise, interfaces communes et archives consultables après la fin.
 La recette sur les postes et supports du collège reste à réaliser.
-Les sauvegardes d'essai
-0.1.0 sont incompatibles avec 0.2.0 ; commencer une nouvelle partie.
+Le chantier D05 raccorde progressivement l'investigation C1 : menu,
+socle clinique et lieux sont disponibles ; les interfaces cliniques
+restent en construction. Les sauvegardes d'essai 0.1.0 et 0.2.0 sont
+incompatibles avec 0.3.0 ; commencer une nouvelle partie.
 
 ## Technologies
 
@@ -83,6 +85,9 @@ http://127.0.0.1:4000/DrMaison/
 - [Cadrage du chantier D04 — Progression et reprise](docs/decisions/D04_progression_reprise.md)
 - [Vérifications du socle D04](docs/decisions/D04_verifications.md)
 - [Clôture technique du chantier D04](docs/decisions/D04_cloture.md)
+- [Cadrage du chantier D05 — Investigation C1](docs/decisions/D05_investigation_C1.md)
+- [Contrat du scénario C1](docs/architecture/contrat-c1.md)
+- [Lieux et accès C1](docs/guides/lieux-c1.md)
 - [État de partie et versions](docs/architecture/etat-partie.md)
 - [Format et protection des sauvegardes](docs/architecture/format-sauvegarde.md)
 - [Gestionnaire de sauvegarde](docs/architecture/gestion-sauvegarde.md)

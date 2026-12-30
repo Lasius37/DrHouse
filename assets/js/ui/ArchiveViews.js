@@ -24,7 +24,7 @@ export function renderInventory(container, state, onResource) {
         for (const item of items.filter(value => value.category === category)) {
             const card = node("article");
             card.append(node("h3", item.title));
-            if (item.type === "right") card.append(node("p", item.description));
+            if (["right", "clinicalPending"].includes(item.type)) card.append(node("p", item.description));
             else {
                 card.append(node("p", `Document technique — version ${item.version}`),
                     button("Lire la ressource", opener => onResource(item.id, opener)));
@@ -42,7 +42,7 @@ export function renderInventory(container, state, onResource) {
 
 export function renderJournal(container, state, onResource) {
     const chapters = [...new Set([...state.progression.completedChapterIds, state.progression.chapterId])];
-    const labels = { P: "Accueil technique", D04_TEST: "Vérification technique" };
+    const labels = { P: "Accueil technique", D04_TEST: "Vérification technique", C1: "Un diagnostic incertain" };
     const layout = node("div"); layout.className = "archive-layout";
     const navigation = node("nav"); navigation.setAttribute("aria-label", "Chapitres du journal");
     const list = node("div"); list.className = "archive-list";
@@ -57,7 +57,7 @@ export function renderJournal(container, state, onResource) {
             article.append(node("p", entry.text));
             for (const id of entry.resourceIds) {
                 const resource = getAcquiredResource(state, id);
-                article.append(button(`Lire : ${resource.title}`, opener => onResource(id, opener)));
+                if (resource.type !== "clinicalPending") article.append(button(`Lire : ${resource.title}`, opener => onResource(id, opener)));
             }
             list.append(article);
         }

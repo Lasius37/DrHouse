@@ -73,7 +73,7 @@ export class SaveCodec {
             Promise.resolve(versions).catch(() => {});
             throw new Error("Le contrôle des versions doit être synchrone.");
         }
-        // Le contrat métier sera fourni par GameState à D04.04.
+        // Le validateur du profil applique les invariants de l'état de partie.
         const result = this.validateState(state);
         if (result === false || result?.then) {
             Promise.resolve(result).catch(() => {});
