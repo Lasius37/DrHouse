@@ -45,36 +45,44 @@ function parseJson(text) {
 }
 
 export class SaveCodec {
-    constructor(validateState) {
-        if (typeof validateState !== "function") {
+    constructor(validateState, { configuration = CONFIG, validateVersions = validateCompatibility } = {}) {
+        if (typeof validateState !== "function" || typeof validateVersions !== "function") {
             throw new Error("Un validateur de l'état de partie est obligatoire.");
         }
         if (!globalThis.crypto?.subtle) {
             throw new Error("Le chiffrement des parties n'est pas disponible dans ce contexte.");
         }
         this.validateState = validateState;
+        this.configuration = Object.freeze({ ...configuration });
+        this.validateVersions = validateVersions;
         this.keyPromise = null;
     }
 
     getKey() {
         if (!this.keyPromise) {
             this.keyPromise = crypto.subtle.importKey(
-                "raw", fromBase64(CONFIG.keyBase64), "AES-GCM", false, ["encrypt", "decrypt"]
+                "raw", fromBase64(this.configuration.keyBase64), "AES-GCM", false, ["encrypt", "decrypt"]
             );
         }
         return this.keyPromise;
     }
 
     validate(state) {
-        validateCompatibility(state);
+        const versions = this.validateVersions(state);
+        if (versions === false || versions?.then) {
+            Promise.resolve(versions).catch(() => {});
+            throw new Error("Le contrôle des versions doit être synchrone.");
+        }
         // Le contrat métier sera fourni par GameState à D04.04.
         const result = this.validateState(state);
         if (result === false || result?.then) {
+            Promise.resolve(result).catch(() => {});
             throw new Error("Le validateur doit accepter l'état sans traitement asynchrone.");
         }
     }
 
     async encode(state) {
+        const CONFIG = this.configuration;
         this.validate(state);
         const plainText = encoder.encode(serializeState(state));
         if (plainText.length > CONFIG.maxFileBytes) {
@@ -101,6 +109,7 @@ export class SaveCodec {
     }
 
     async decode(serialized) {
+        const CONFIG = this.configuration;
         if (typeof serialized !== "string"
             || encoder.encode(serialized).length > CONFIG.maxFileBytes) {
             throw new Error("Fichier de partie invalide ou trop volumineux.");

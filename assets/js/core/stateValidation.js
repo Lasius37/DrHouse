@@ -14,6 +14,15 @@ function requireCondition(condition, message) {
     if (!condition) throw new Error(`État de partie invalide : ${message}.`);
 }
 
+function requireSynchronousValidation(validator, ...arguments_) {
+    requireCondition(typeof validator === "function", "validateur absent");
+    const result = validator(...arguments_);
+    if (result === false || result?.then) {
+        Promise.resolve(result).catch(() => {});
+        throw new Error("Le validateur doit être synchrone et accepter l’état.");
+    }
+}
+
 function isText(value) {
     return typeof value === "string" && value.trim().length > 0;
 }
@@ -86,14 +95,14 @@ export function assertJsonData(state) {
     check(state);
 }
 
-export function validateGameState(state) {
+export function validateGameState(state, { extraKeys = [], validateVersions = validateCompatibility, validateDecisions = null } = {}) {
     assertJsonData(state);
     requireCondition(hasExactKeys(state, [
         "metadata", "versions", "group", "patient", "progression", "world",
         "acquisitions", "consultedResourceIds", "journal", "appliedEventIds",
-        "decisions", "results", "medicalTime", "outcome"
+        "decisions", "results", "medicalTime", "outcome", ...extraKeys
     ]), "blocs racine manquants ou inconnus");
-    validateCompatibility(state);
+    requireSynchronousValidation(validateVersions, state);
 
     const meta = state.metadata;
     requireCondition(hasExactKeys(meta, ["gameId", "createdAt", "revision", "status", "savedAt"]), "métadonnées");
@@ -160,7 +169,8 @@ export function validateGameState(state) {
     }
 
     // Les mécaniques médicales ne font pas partie du prototype D04.
-    requireCondition(hasExactKeys(state.decisions, []), "décisions métier non prises en charge");
+    if (validateDecisions) requireSynchronousValidation(validateDecisions, state, requireCondition);
+    else requireCondition(hasExactKeys(state.decisions, []), "décisions métier non prises en charge");
     requireCondition(Array.isArray(state.results) && state.results.length === 0, "résultats métier non pris en charge");
     requireCondition(hasExactKeys(state.medicalTime, ["consumedHours", "frozenHours"])
         && state.medicalTime.consumedHours === 0 && state.medicalTime.frozenHours === null, "temps du prototype");
@@ -174,7 +184,7 @@ export function validateGameState(state) {
     }
 }
 
-export function validateSavedState(state) {
-    validateGameState(state);
+export function validateSavedState(state, options = {}) {
+    validateGameState(state, options);
     requireCondition(state.metadata.savedAt !== null, "instantané de sauvegarde non daté");
 }

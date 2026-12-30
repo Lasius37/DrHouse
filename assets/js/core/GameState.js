@@ -6,6 +6,14 @@ import {
 
 export { validateGameState, validateSavedState } from "./stateValidation.js";
 
+function assertValidation(validator, state) {
+    const result = validator(state);
+    if (result === false || result?.then) {
+        Promise.resolve(result).catch(() => {});
+        throw new Error("Le validateur d’état doit être synchrone et accepter l’état.");
+    }
+}
+
 export function createInitialState(group, options = {}) {
     const state = {
         metadata: {
@@ -52,6 +60,12 @@ function preserveIdentity(before, after) {
             .map(key => [before.progression[key], after.progression?.[key]]),
         ...Object.keys(before.acquisitions).map(key => [before.acquisitions[key], after.acquisitions?.[key]])
     ];
+    if (before.patientRecord) for (const key of ["manifestationIds", "interviewTopicIds"]) {
+        lists.push([before.patientRecord[key], after.patientRecord?.[key]]);
+    }
+    if (before.decisions.hypotheses && JSON.stringify(before.decisions.hypotheses) !== JSON.stringify(after.decisions?.hypotheses)) {
+        throw new Error("Les hypothèses validées sont immuables.");
+    }
     for (const [previous, next] of lists) {
         if (!Array.isArray(next) || !previous.every(id => next.includes(id))) {
             throw new Error("Une acquisition ou progression définitive ne peut pas être retirée.");
@@ -71,9 +85,14 @@ export class GameState {
     #state;
     #applying = false;
     #events = new EventBus();
+    #validateState;
+    #validateSnapshot;
 
-    constructor(state) {
-        validateGameState(state);
+    constructor(state, { validateState = validateGameState, validateSnapshot = validateSavedState } = {}) {
+        if (typeof validateState !== "function" || typeof validateSnapshot !== "function") throw new Error("Contrat d’état invalide.");
+        this.#validateState = validateState;
+        this.#validateSnapshot = validateSnapshot;
+        assertValidation(this.#validateState, state);
         this.#state = structuredClone(state);
     }
 
@@ -112,7 +131,7 @@ export class GameState {
             preserveIdentity(this.#state, candidate);
             candidate.metadata.revision++;
             candidate.appliedEventIds.push(id);
-            validateGameState(candidate);
+            assertValidation(this.#validateState, candidate);
             // Une copie détache l'état interne de toute référence gardée par le producteur.
             this.#state = structuredClone(candidate);
             const revision = this.#state.metadata.revision;
@@ -126,7 +145,7 @@ export class GameState {
     createSaveSnapshot(savedAt = new Date().toISOString()) {
         const snapshot = this.getSnapshot();
         snapshot.metadata.savedAt = savedAt;
-        validateSavedState(snapshot);
+        assertValidation(this.#validateSnapshot, snapshot);
         return snapshot;
     }
 }

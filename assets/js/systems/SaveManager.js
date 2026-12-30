@@ -43,7 +43,7 @@ export class SaveManager {
     #renaming = null;
     #renameContext = null;
 
-    constructor(game, fileHandle, { isNew = false, clock = () => new Date().toISOString() } = {}) {
+    constructor(game, fileHandle, { isNew = false, clock = () => new Date().toISOString(), codec = null } = {}) {
         if (!(game instanceof GameState) || fileHandle?.kind !== "file"
             || typeof fileHandle.getFile !== "function" || typeof fileHandle.createWritable !== "function"
             || typeof isNew !== "boolean" || typeof clock !== "function") {
@@ -51,7 +51,8 @@ export class SaveManager {
         }
         this.#game = game;
         this.#handle = fileHandle;
-        this.#codec = new SaveCodec(validateSavedState);
+        if (codec !== null && !(codec instanceof SaveCodec)) throw new Error("Codec de sauvegarde invalide.");
+        this.#codec = codec ?? new SaveCodec(validateSavedState);
         this.#clock = clock;
         this.#isNew = isNew;
         this.#initialState = game.getSnapshot();
